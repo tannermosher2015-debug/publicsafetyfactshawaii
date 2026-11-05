@@ -9,7 +9,7 @@ export default function ActionCta() {
           This one is settled, but the next contract cycle and the next county
           budget are already coming, and the officials who shape them still
           answer to you. If the public record changed how you see it, say so: to
-          your Maui County Council member, your state legislator, and the
+          your county council member, your state legislator, and the
           Mayor&rsquo;s office. Facts move decisions when the public repeats
           them.
         </p>

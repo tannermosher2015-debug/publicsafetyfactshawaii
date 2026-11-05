@@ -140,6 +140,13 @@ export const POST_META: Record<string, PostMeta> = {
     photo: 'dusk-shift.jpg',
     alt: 'Two Marine Corps firefighters in proximity suits, silhouetted against the sky at dusk',
   },
+  honolulu_firefighter_recruitment_pipeline: {
+    topic: 'Recruitment',
+    stat: '3',
+    statLabel: 'days the Honolulu recruit application was open in June 2026, about 2,400 applied',
+    photo: 'honolulu-recruitment.jpg',
+    alt: 'A firefighter in breathing apparatus pulls a rescue mannequin along a training tower balcony beside a burning doorway',
+  },
 }
 
 export function getPostMeta(slug: string): PostMeta | undefined {
