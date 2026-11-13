@@ -229,13 +229,20 @@ export default function BlogPosts({
       <div id="main">
         {showFeatured && (
           <section className="psf-hook-band" aria-label="What this site is about">
-            <p className="psf-hook">
-              In Hawaii, a firefighter can be required to work a 53-hour week
-              before earning a single dollar of overtime.
-              <span className="psf-hook-tag">
-                That&rsquo;s one story in the public record. We tell the rest.
-              </span>
-            </p>
+            <div className="psf-hook-grid">
+              <p className="psf-hook">
+                In Hawaii, a firefighter can be required to work a 53-hour week
+                before earning a single dollar of overtime.
+                <span className="psf-hook-tag">
+                  That&rsquo;s one story in the public record. We tell the rest.
+                </span>
+              </p>
+              <NewsletterSignup
+                inline
+                heading="Get the next one by email"
+                blurb="A short note when a new article is published. No spam, unsubscribe anytime."
+              />
+            </div>
           </section>
         )}
 

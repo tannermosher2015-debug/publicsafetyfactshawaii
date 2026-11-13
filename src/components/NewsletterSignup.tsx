@@ -5,10 +5,14 @@ type Status = 'idle' | 'submitting' | 'success' | 'error'
 export default function NewsletterSignup({
   heading = 'Get the updates',
   blurb = 'One short email when a new article is published, no spam, unsubscribe anytime.',
+  inline = false,
 }: {
   heading?: string
   blurb?: string
+  /** compact variant for the homepage hook band; ids get an -inline prefix so the page keeps unique ids */
+  inline?: boolean
 }) {
+  const idp = inline ? 'newsletter-inline' : 'newsletter'
   const [email, setEmail] = useState('')
   const [status, setStatus] = useState<Status>('idle')
 
@@ -41,9 +45,9 @@ export default function NewsletterSignup({
 
   if (status === 'success') {
     return (
-      <section className="newsletter" aria-labelledby="newsletter-heading">
+      <section className={inline ? 'newsletter newsletter-inline' : 'newsletter'} aria-labelledby={`${idp}-heading`}>
         <div className="newsletter-kicker">Stay in the loop</div>
-        <h2 id="newsletter-heading" className="newsletter-heading">
+        <h2 id={`${idp}-heading`} className="newsletter-heading">
           You&rsquo;re on the list.
         </h2>
         <p className="newsletter-blurb">
@@ -55,9 +59,9 @@ export default function NewsletterSignup({
   }
 
   return (
-    <section className="newsletter" aria-labelledby="newsletter-heading">
+    <section className={inline ? 'newsletter newsletter-inline' : 'newsletter'} aria-labelledby={`${idp}-heading`}>
       <div className="newsletter-kicker">Stay in the loop</div>
-      <h2 id="newsletter-heading" className="newsletter-heading">
+      <h2 id={`${idp}-heading`} className="newsletter-heading">
         {heading}
       </h2>
       <p className="newsletter-blurb">{blurb}</p>
@@ -69,12 +73,12 @@ export default function NewsletterSignup({
           </label>
         </p>
 
-        <label htmlFor="newsletter-email" className="newsletter-label">
+        <label htmlFor={`${idp}-email`} className="newsletter-label">
           Email address
         </label>
         <div className="newsletter-row">
           <input
-            id="newsletter-email"
+            id={`${idp}-email`}
             type="email"
             name="email"
             required
