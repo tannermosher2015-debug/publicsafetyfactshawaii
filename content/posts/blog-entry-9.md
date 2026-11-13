@@ -28,7 +28,7 @@ masthead: "Community Education · State of Hawaii · May 2026 · Public Safety C
   <p>That the hardest part is not the shift. It is the moment they walk back through the door and you can see it on their face, that something happened out there. And even though they cannot always tell you what it was, you absorb it anyway. You become the safe place for everything they carry.</p>
 </div>
 
-<p>In a 30-year career, a firefighter working 24-hour shifts spends roughly <strong>one out of every three days away from home</strong>. Over 30 years that is about a decade of nights, carried by a partner who never gets a title, a line item in a budget, or a place in a bargaining agreement, on any island in this state.</p>
+<p>In a 30-year career, a firefighter working 24-hour shifts spends roughly <strong>one out of every three days away from home</strong>. Over 30 years that is about a decade of nights, carried by a partner who never gets a title, a line item in a budget, or a say in a bargaining agreement, on any island in this state.</p>
 
 <div class="stat-row">
   <div class="stat-box featured">
@@ -40,8 +40,8 @@ masthead: "Community Education · State of Hawaii · May 2026 · Public Safety C
     <div class="stat-label">of nights away, over a<br>30-year career</div>
   </div>
   <div class="stat-box">
-    <div class="stat-num">0</div>
-    <div class="stat-label">lines in the contract<br>for the partner at home</div>
+    <div class="stat-num">Little</div>
+    <div class="stat-label">in the contract for the partner<br>at home beyond health coverage<br>and funeral leave</div>
   </div>
 </div>
 
@@ -82,11 +82,11 @@ masthead: "Community Education · State of Hawaii · May 2026 · Public Safety C
   </div>
 </div>
 
-<p>None of this is a separate subject from the family. It is the reason the schedule stays heavy, year after year, in the one household that never appears in the contract.</p>
+<p>None of this is a separate subject from the family. It is the reason the schedule stays heavy, year after year, in the one household that has no seat at the bargaining table.</p>
 
 <div class="callout-dark">
   <span class="callout-label">Plain English</span>
-  <p>A firefighter on 24-hour shifts is away from home about one day in three, about a decade of nights over a 30-year career. The person at home carries the sick days, the school runs, and the household, sometimes while their partner works a second job to keep up with Hawaii's cost of living. None of that appears in a budget or a contract. This article is here to say it out loud.</p>
+  <p>A firefighter on 24-hour shifts is away from home about one day in three, about a decade of nights over a 30-year career. The person at home carries the sick days, the school runs, and the household, sometimes while their partner works a second job to keep up with Hawaii's cost of living. None of that is counted in a budget or a contract. This article is here to say it out loud.</p>
 </div>
 
 <div class="divider">· ◆ ·</div>
@@ -94,10 +94,11 @@ masthead: "Community Education · State of Hawaii · May 2026 · Public Safety C
 <h3 class="section-head">Sources & References</h3>
 
 <ul>
-  <li>Shift-schedule and days-away figures: the 2021 to 2025 statewide firefighter agreement, Section 20, sets an average 56-hour week on 24-hour shifts (56 hours of a 168-hour week is one day in three), as quoted in <a href="/posts/hawaii_firefighter_overtime_68_hour_ceiling">Sixty-Eight Hours</a>. One in three over 30 years is about 10 years.</li>
+  <li>Shift-schedule and days-away figures: the 2021 to 2025 statewide firefighter agreement, Section 20, sets a maximum average 56-hour week for fire fighting employees on 24-hour shifts, scheduled as 72 hours (three shifts) in each nine-day work period, which is one day in three, as quoted in <a href="/posts/hawaii_firefighter_overtime_68_hour_ceiling">Sixty-Eight Hours</a>. One in three over 30 years is about 10 years.</li>
   <li>Second-job and cost-of-living context: see <a href="/posts/cost_of_living_gap_hawaii_firefighter_pay">The Cost-of-Living Gap</a> and <a href="/posts/recognition_without_compensation_is_just_words">The Distance Between Recognition and Compensation</a></li>
   <li>Length of the pay scale, and the 37-department comparison: <a href="/posts/the_slowest_firefighter_step_ladder_in_the_nation">The Slowest Step Ladder in the Nation</a></li>
   <li>Maui entrance-exam application figures (1,041 in 2017, 424 in 2025, Department of Personnel Services records): <a href="/posts/hawaii_firefighter_recruitment_collapse">Fewer People Are Applying to Be Firefighters on Maui</a></li>
   <li>Haʻikū site purchase (December 2007), the four station locations named in the county's study, and coverage distance: <a href="/posts/haiku_fire_station_east_maui_coverage_gap">Two Hours From Pāʻia</a></li>
+  <li>What the contract does reach for a spouse: the 2021 to 2025 statewide firefighter agreement's death-in-family leave (Section 36, which lists spouses) and its health-plan dependent-beneficiary contributions. We found no term that addresses the partner's workload at home.</li>
   <li>Part of the PublicSafetyFactsHawaii Public Safety Compensation Series</li>
 </ul>

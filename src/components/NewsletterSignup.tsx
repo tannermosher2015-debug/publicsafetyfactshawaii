@@ -4,7 +4,7 @@ type Status = 'idle' | 'submitting' | 'success' | 'error'
 
 export default function NewsletterSignup({
   heading = 'Get the updates',
-  blurb = 'One short email when there is real news to share, no spam, unsubscribe anytime.',
+  blurb = 'One short email when a new article is published, no spam, unsubscribe anytime.',
 }: {
   heading?: string
   blurb?: string
@@ -47,7 +47,7 @@ export default function NewsletterSignup({
           You&rsquo;re on the list.
         </h2>
         <p className="newsletter-blurb">
-          Thank you. When there&rsquo;s news worth sharing, it will land in your
+          Thank you. When a new article is published, it will land in your
           inbox.
         </p>
       </section>

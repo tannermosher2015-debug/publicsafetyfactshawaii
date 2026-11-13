@@ -37,12 +37,12 @@ masthead: "Community Education · Recognition · Public Safety"
 
 <div class="stat-row">
   <div class="stat-box featured">
-    <div class="stat-num">$43K</div>
-    <div class="stat-label">Where an account clerk (state pay grade SR-11) starts, before Hawaii's cost of living</div>
+    <div class="stat-num">$47K</div>
+    <div class="stat-label">Where an account clerk (Maui County pay grade SR-13) starts, before Hawaii's cost of living</div>
   </div>
   <div class="stat-box">
-    <div class="stat-num">$23K</div>
-    <div class="stat-label">Its real mainland buying power once Hawaii housing is counted (about $39K on the conservative federal basis)</div>
+    <div class="stat-num">$25K</div>
+    <div class="stat-label">Its real mainland buying power once Hawaii housing is counted (about $43K on the conservative federal basis)</div>
   </div>
   <div class="stat-box">
     <div class="stat-num">None</div>
@@ -50,7 +50,7 @@ masthead: "Community Education · Recognition · Public Safety"
   </div>
 </div>
 
-<p>Here is the part that should sit with us. On Maui, the cost of living is among the highest in the nation. On the state pay scale, an account clerk who keeps a department's books (grade SR-11) starts at around $43,000 a year. Measured against what things actually cost in Hawaii, that paycheck carries the real buying power of roughly $23,000 to $39,000 on the mainland, depending on how you count housing. On an island where the median single-family home price runs past a million dollars and rent swallows a whole check, that is not a wage a family can build a life on. And these are among the lowest-paid positions in a fire department. A support clerk can start even lower.</p>
+<p>Here is the part that should sit with us. On Maui, the cost of living is among the highest in the nation. On the Maui County pay scale, an account clerk who keeps a department's books (grade SR-13) starts at around $47,000 a year. Measured against what things actually cost in Hawaii, that paycheck carries the real buying power of roughly $25,000 to $43,000 on the mainland, depending on how you count housing. On an island where the median single-family home price runs past a million dollars and rent swallows a whole check, that is not a wage a family can build a life on. And these are among the lowest-paid positions in a fire department. A support clerk can start even lower.</p>
 
 <div class="data-callout">
   <div class="callout-label">The quieter injustice</div>
@@ -77,8 +77,8 @@ masthead: "Community Education · Recognition · Public Safety"
 <div class="sources">
   <h3>Primary sources</h3>
   <ul>
-    <li><strong>Job classifications and salary ranges.</strong> State of Hawaii Department of Human Resources Development, Compensation Plan 2025 (class-to-salary-range assignments) and the Bargaining Unit 03 salary schedule effective July 1, 2025 (unchanged on the July 1, 2026 schedule). On the state scale, Account Clerk III is salary range SR-11, which runs $43,272 to $64,056 a year; several support classifications start lower. Maui County's own job postings list Account Clerk III at a higher grade, SR-13, and we did not find the county's own pay range for it, so the $43,272 here is the state scale's SR-11 starting step.</li>
-    <li><strong>Cost-of-living adjustment.</strong> C2ER/MERIC Cost of Living Index, Hawaii statewide composite (housing-inclusive; 186.0 in the third quarter of 2026) and BEA Regional Price Parities, Hawaii all-items (109.7 for 2023, federal basis). A $43,272 salary equals roughly $23,300 to $39,400 in mainland buying power on those two measures. BEA's Kahului-Wailuku-Lahaina parity (107.2 for 2023) gives about $40,400.</li>
+    <li><strong>Job classifications and salary ranges.</strong> County of Maui job postings list Account Clerk III at salary range SR-13; the postings we opened for that class do not state a salary. Other Maui SR-13 clerk postings (for example Human Resource Clerk II, 2026) list a starting rate of $3,900 a month (SR-13-C), which matches Step C of SR-13 on the State of Hawaii Department of Human Resources Development Bargaining Unit 03 salary schedule effective July 1, 2026 ($46,800 a year; the schedule runs to $69,216 at Step M). We therefore use $46,800 as the starting rate for an account clerk; that is an inference from the grade and the matching schedule, not a posted figure for this class. For comparison, the state classifies Account Clerk III lower, at SR-11 ($43,272 at Step C), and Senior Clerk is SR-10 ($41,652), so some support classifications start lower.</li>
+    <li><strong>Cost-of-living adjustment.</strong> C2ER/MERIC Cost of Living Index, Hawaii statewide composite (housing-inclusive; 186.0 in the third quarter of 2026) and BEA Regional Price Parities, Hawaii all-items (110.0 for 2024, the latest year; 109.7 for 2023; federal basis). A $46,800 salary equals roughly $25,200 to $42,600 in mainland buying power on those two measures. BEA's Kahului-Wailuku-Lahaina parity (109.4 for 2024) gives about $42,800.</li>
     <li><strong>Confidential, excluded status.</strong> Hawaii Revised Statutes section 89-6(f)(5) excludes from collective bargaining any "individual concerned with confidential matters affecting employee-employer relations." Section 89C-2(4) provides that adjustments for excluded employees under the same classification systems "shall be not less than those provided under collective bargaining agreements for employees hired on a comparable basis."</li>
   </ul>
 </div>

@@ -70,7 +70,10 @@ function HowWeSourcePage() {
           </p>
 
           <h2>The records we rely on</h2>
-          <p>Our claims come from primary, public sources, including:</p>
+          <p>
+            Our claims come mainly from primary, public sources, and from news
+            reports where an article cites them, including:
+          </p>
           <ul>
             <li>
               <strong>Federal law and regulation</strong> for the overtime rules:
@@ -100,7 +103,7 @@ function HowWeSourcePage() {
             </li>
             <li>
               <strong>National safety standards and research</strong> for
-              staffing, such as NFPA 1710 and federal crew-size studies.
+              staffing, such as NFPA 1710 (now part of NFPA 1750) and federal crew-size studies.
             </li>
           </ul>
 
@@ -124,8 +127,9 @@ function HowWeSourcePage() {
 
           <h2>Check it yourself</h2>
           <p>
-            Every article ends with a Sources and References list identifying the
-            documents behind its claims. Most of those records are public: county
+            Every article includes a list of sources (headed Sources &amp;
+            References or Where this comes from) identifying the documents behind
+            its claims. Most of those records are public: county
             budgets and studies through the{' '}
             <a href="https://www.mauicounty.gov" rel="noopener noreferrer">
               County of Maui

@@ -5,7 +5,7 @@ title: "The Slowest Step Ladder in the Nation"
 titleHtml: "The Slowest Step Ladder <em>in the Nation</em>"
 slug: "the_slowest_firefighter_step_ladder_in_the_nation"
 metaDescription: "A Hawaii firefighter takes 28 years to reach top base pay, the longest of the 37 U.S. departments that publish a conventional step ladder."
-summary: "Hawaii's fire departments climb the slowest step ladder in the nation. A base-rank firefighter takes 28 years to reach the top of the pay scale, the longest of the 37 U.S. departments that publish a conventional step ladder, and grows base pay slower per year than any of them."
+summary: "Hawaii's fire departments climb the slowest step ladder of any department in our 50-state survey. A base-rank firefighter takes 28 years to reach the top of the pay scale, the longest of the 37 U.S. departments that publish a conventional step ladder, and grows base pay slower per year than any of them."
 categories:
   - Pay Equity
   - Hawaii
@@ -16,7 +16,7 @@ byline: "Based on a 50-State Primary-Source Survey of Firefighter Step-Pay Sched
 masthead: "Community Education · Firefighter Pay Progression · Public Safety"
 ---
 
-<p class="lead-p">Hawaii's fire departments climb the slowest step ladder in the nation. A firefighter here signs up knowing the work: the calls in the middle of the night, the shifts away from home, the risk that comes with running toward what the rest of us run from. What they do not always see, on the day they are hired, is the quieter number the job hands them. The pay schedule already spells out how long the climb to the top of the base rank will take, and in Hawaii that climb takes twenty-eight years, longer than in any other department in our survey that publishes a comparable pay ladder.</p>
+<p class="lead-p">Hawaii's fire departments climb the slowest step ladder of any department in our 50-state survey. A firefighter here signs up knowing the work: the calls in the middle of the night, the shifts away from home, the risk that comes with running toward what the rest of us run from. What they do not always see, on the day they are hired, is the quieter number the job hands them. The pay schedule already spells out how long the climb to the top of the base rank will take, and in Hawaii that climb takes twenty-eight years, longer than in any other department in our survey that publishes a comparable pay ladder.</p>
 
 <div class="stat-row">
   <div class="stat-box featured">
@@ -153,7 +153,7 @@ masthead: "Community Education · Firefighter Pay Progression · Public Safety"
       <tr><td class="bold highlight">Hawaii, full ladder</td><td class="center highlight gold">28</td></tr>
     </tbody>
   </table>
-  <p class="table-note">Counted either way, its merit steps alone or its full ladder, Hawaii tops out later than every peer's conventional ladder above.</p>
+  <p class="table-note">Counted either way, its merit steps alone or its full ladder, Hawaii tops out later than every peer's conventional ladder above. Spokane and San Jose come from our wider peer review and are not among the 37 ranked departments.</p>
 </div>
 
 <p>The longevity steps are not what put Hawaii last. Remove them entirely and it still is.</p>
@@ -180,8 +180,8 @@ masthead: "Community Education · Firefighter Pay Progression · Public Safety"
 <div class="sources">
   <h3>Primary sources</h3>
   <ul>
-    <li><strong>Hawaii firefighter schedule.</strong> State of Hawaii Department of Human Resources Development, Bargaining Unit 11 salary schedule, range SR-17, effective July 1, 2024 ($69,060 at entry to $98,328 at step L6), and the 2021 to 2025 HFFA collective bargaining agreement, section 32-A(O). The schedule in force since July 1, 2025 (a 3% across-the-board wage adjustment, posted by DHRD as the Bargaining Unit 11 salary schedule effective 7/1/2025) runs 3% higher, $71,136 to $101,280, with an identical step count, band width, and 28-year timeline, so the ranking and every finding here are unchanged. A proposed 2026 settlement, as written in Kaua'i County Bill No. 3002, refers to continuing the existing step movement plan and would add across-the-board increases in 2027 and 2028. We have seen nothing in it that changes the step schedule, so the findings here stand.</li>
-    <li><strong>Peer departments.</strong> Each peer figure is drawn from that department's own primary schedule, its collective bargaining agreement, pay ordinance, or official salary table. Thirty-seven departments publish a usable conventional step ladder and are ranked here. Figures for four departments (FDNY, Nashville, Minneapolis and Portland, Oregon) were updated in November 2026 after a recheck against current contracts or pay tables; for Boston, Philadelphia, Newark, Houston and Indianapolis no current dollar table was public, so the most recent published schedule is used. The full 50-state dataset and per-department sources are available on request.</li>
+    <li><strong>Hawaii firefighter schedule.</strong> State of Hawaii Department of Human Resources Development, Bargaining Unit 11 salary schedule, range SR-17, effective July 1, 2024 ($69,060 at entry to $98,328 at step L6), and the 2021 to 2025 HFFA collective bargaining agreement, section 32-A(O). The schedule posted by DHRD as the Bargaining Unit 11 salary schedule effective 7/1/2025 (a 3% across-the-board adjustment) runs $71,136 to $101,280, and the one effective 7/1/2026 (a further 3%, matching the March 30, 2026 arbitration award) runs $73,272 to $104,316, each with an identical step count, band width, and 28-year timeline, so the ranking and every finding here are unchanged. Settlements since the award differ by employer. Kaua'i County Bill No. 3002, a Bargaining Unit 11 settlement agreement for July 1, 2025 to June 30, 2029, was adopted on October 14, 2026 as Ordinance No. 1196; it continues the existing step movement plan and adds 1.50% across-the-board on July 1, 2027 and July 1, 2028. Maui County Council Resolution 26-133 (August 25, 2026) authorized settlement of the union's labor board cases, but we could not confirm its terms. We have seen nothing in these that changes the step schedule, so the findings here stand.</li>
+    <li><strong>Peer departments.</strong> Each peer figure is drawn from that department's own primary schedule, its collective bargaining agreement, pay ordinance, or official salary table. Thirty-seven departments publish a usable conventional step ladder and are ranked here. Figures for four departments (FDNY, Nashville, Minneapolis and Portland, Oregon) were updated in November 2026 after a recheck against current contracts or pay tables (FDNY's recruiting page labels its $54,122 to $105,146 table as excluding overtime, fringe and holiday pay, while text beneath it says the top figure includes overtime and holiday pay, so FDNY's growth rate is uncertain; its years and step count are unaffected); for Boston, Philadelphia, Newark, Houston and Indianapolis no current dollar table was public, so the most recent published schedule is used. The full 50-state dataset and per-department sources are available on request.</li>
     <li><strong>Scope.</strong> "Step movement" means the automatic longevity and merit steps within the base firefighter rank. Promotions, overtime, holiday, and specialty pay are excluded throughout. This is an argument about time and rate of progression only. It makes no cost-of-living or dollar-gap claim.</li>
   </ul>
 </div>

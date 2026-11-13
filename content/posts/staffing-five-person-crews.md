@@ -16,7 +16,7 @@ byline: "Based on NIST Technical Notes 1661 and 1797 and the earlier staffing st
 masthead: "Community Education · Fireground Staffing · Public Safety"
 ---
 
-<p class="lead-p">When a fire crew pulls up, the number of firefighters on it is not a budget line. It is a direct multiplier on how fast the fire is knocked down, how quickly a trapped person is reached, and how likely the crew is to go home. Here is what the federal research actually found.</p>
+<p class="lead-p">When a fire crew pulls up, the number of firefighters on it is not a budget line. In the research it moves how fast the fire is knocked down and how quickly a trapped person is reached, and in the older injury studies NIST reviews, how often crews are hurt. Here is what the federal research actually found.</p>
 
 <h2>What five firefighters buy you</h2>
 
@@ -31,7 +31,7 @@ masthead: "Community Education · Fireground Staffing · Public Safety"
   </div>
   <div class="stat-box">
     <div class="stat-num">21 min</div>
-    <div class="stat-label">Shorter overall scene time, five-person vs. three-person crews, in NIST's 2013 high-rise experiments</div>
+    <div class="stat-label">Shorter overall scene time, five-person vs. three-person crews, in NIST's 2013 high-rise experiments (our sum of NIST's two gaps)</div>
   </div>
 </div>
 
@@ -39,7 +39,7 @@ masthead: "Community Education · Fireground Staffing · Public Safety"
 
 <div class="data-callout">
   <div class="callout-label">NIST / DHS Federal Study, 2010 (Technical Note 1661)</div>
-  <p>More than 60 live-fire experiments in a 2,000 sq ft two-story house, 22 timed fireground tasks, crews of 2, 3, 4, and 5. <strong>Four-person crews finished all the tasks about 30% faster than two-person crews and about 25% faster than three-person crews.</strong> A fifth person did not shorten overall task time in this low-hazard house. It did put water on the fire faster (22% faster than a two-person crew, against 16% for four) and assembled NFPA 1710's 15-firefighter effective response force three minutes sooner than four-person crews. NIST says the benefit of a fifth firefighter has been documented as larger at medium- and high-hazard buildings, and that these results apply to low-hazard residential fires.</p>
+  <p>More than 60 live-fire experiments in a 2,000 sq ft two-story house, 22 timed fireground tasks, crews of 2, 3, 4, and 5. <strong>Four-person crews finished all the tasks about 30% faster than two-person crews and about 25% faster than three-person crews.</strong> A fifth person did not shorten overall task time in this low-hazard house. It did put water on the fire faster (22% faster than a two-person crew, against 16% for four) and assembled NFPA 1710's 15-firefighter effective response force three minutes sooner than four-person crews. NIST adds that the benefit of five-person crews has been documented in other evaluations as significant for medium- and high-hazard structures, and that these results apply to low-hazard residential fires.</p>
 </div>
 
 <div class="data-callout">
@@ -49,7 +49,7 @@ masthead: "Community Education · Fireground Staffing · Public Safety"
 
 <div class="data-callout">
   <div class="callout-label">Earlier studies, as summarized by NIST</div>
-  <p>NIST's literature review reports that Dallas Fire Department simulations (ninety-one runs each for a house, a high-rise office, and an apartment building) found larger crews coordinated and fought fire more effectively. It cites a Seattle analysis in which injury hours per hour on the fireground were 54% higher for three-person engine companies than four-person ones, while five-person companies had one-third the injury rate of four-person ones. It also cites an IAFF and Johns Hopkins review in which cities staffing crews of fewer than four had injury rates nearly twice those of cities with four or more. We read these through NIST's summary and did not locate the original reports.</p>
+  <p>NIST's literature review reports that Dallas Fire Department simulations (ninety-one runs each for a house, a high-rise office, and an apartment building) found larger crews coordinated and fought fire more effectively. It cites a Seattle analysis in which hours of disability per hour of fireground exposure were 54% greater for three-person engine companies than four-person ones, while five-person companies had one-third the injury rate of four-person ones. It also cites an IAFF and Johns Hopkins review in which cities of 150,000 or more that staffed crews of fewer than four had injury rates nearly twice those of cities with four or more. We read these through NIST's summary and did not locate the original reports.</p>
 </div>
 
 <h2>A smaller crew fights a bigger fire</h2>
@@ -127,7 +127,7 @@ masthead: "Community Education · Fireground Staffing · Public Safety"
       <tr><td class="bold">15-firefighter response force assembled</td><td class="center">Never reached 15</td><td class="center">Never reached 15</td><td class="center">Baseline</td><td class="center gold">3 minutes faster</td></tr>
     </tbody>
   </table>
-  <div class="table-note">NIST Technical Note 1661. Results are for a low-hazard residential structure fire. OSHA's two-in/two-out rule (29 CFR 1910.134(g)(4)) requires at least two firefighters inside and two outside before interior structural firefighting, which makes four the practical floor. NFPA 1710, as quoted in the NIST report, calls for five or six on-duty members per company where there are tactical hazards, high-hazard occupancies, high incident frequencies, or similar factors set by the local authority.</div>
+  <div class="table-note">NIST Technical Note 1661. Results are for a low-hazard residential structure fire. OSHA's two-in/two-out rule (29 CFR 1910.134(g)(4)) requires at least two firefighters inside and two outside before interior structural firefighting, which makes four the practical floor. NFPA 1710, as quoted in the NIST report, calls for five or six on-duty members per company where there are tactical hazards, high-hazard occupancies, high incident frequencies, or similar factors set by the local authority. NFPA has since combined 1710 into a consolidated standard, NFPA 1750 (2026); we have not compared 1750's staffing text.</div>
 </div>
 
 <h2>Where this comes from</h2>

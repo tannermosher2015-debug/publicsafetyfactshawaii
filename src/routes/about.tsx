@@ -90,10 +90,10 @@ function AboutPage() {
 
           <h2>How we source our facts</h2>
           <p>
-            Every factual claim is drawn from official government records,
+            Factual claims are drawn from official government records,
             federal statutes such as the FLSA Section 7(k) exemption, binding
             arbitration awards, professional compensation studies, national
-            standards like NFPA 1710, and established Hawaii news organizations.
+            standards like NFPA 1710 (now part of NFPA 1750), and established Hawaii news organizations.
             Where an article relies on someone with direct knowledge instead of
             a published record, it says so.
             Dollar figures for multi-year scenarios are clearly labeled as

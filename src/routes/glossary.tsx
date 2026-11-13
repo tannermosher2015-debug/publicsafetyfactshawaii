@@ -55,7 +55,7 @@ const TERMS: { term: string; def: string }[] = [
   },
   {
     term: 'NFPA 1710',
-    def: 'A national consensus standard from the National Fire Protection Association (not a law) for career fire departments: response times, how many firefighters arrive, and minimum crew sizes (four on duty per engine or ladder company, five or six in higher-risk areas). Often used as the benchmark for safe crew size.',
+    def: 'A national consensus standard from the National Fire Protection Association (not a law) for career fire departments: response times, how many firefighters arrive, and minimum crew sizes (four on duty per engine or ladder company, five or six in higher-risk areas). Often used as the benchmark for safe crew size. NFPA has since combined 1710 into a consolidated standard, NFPA 1750 (2026); the figures here are from the 2020 edition of 1710, its last stand-alone edition.',
   },
 ]
 

@@ -42,7 +42,7 @@ masthead: "Community Education · Overtime Law · Public Safety Compensation Ser
 
 <div class="data-callout">
   <div class="callout-label">Update, November 12, 2026: a newer contract exists</div>
-  <p>The 2021 to 2025 agreement this article quotes expired on June 30, 2025. According to the Honolulu City Council's report on Resolution 26-83, the union and the employers agreed on June 27, 2025 to extend its terms until a new agreement was approved. An arbitration decision dated March 30, 2026 sets a contract running July 1, 2025 through June 30, 2029, and the cost items filed with the Council list wage and health-fund changes only. A proposed settlement has since appeared in Kauaʻi County records (Bill No. 3002), so the final wage terms may differ from the award. We have not seen the text of the 2025 to 2029 agreement, so we cannot confirm that Section 20 is unchanged, and everything below describes the 2021 to 2025 text.</p>
+  <p>The 2021 to 2025 agreement this article quotes expired on June 30, 2025. According to the Honolulu City Council's report on Resolution 26-83, the union and the employers agreed on June 27, 2025 to extend its terms until a new agreement was approved. An arbitration decision dated March 30, 2026 sets a contract running July 1, 2025 through June 30, 2029, and the cost items filed with the Council list wage and health-fund changes only. Honolulu's Council approved the award's cost items on May 13, 2026 (Resolution 26-83, CD1, nine ayes). Kauaʻi County has since adopted its own settlement: Bill No. 3002, a Unit 11 settlement agreement for the same four years, passed second and final reading on October 14, 2026 and became Ordinance No. 1196. It continues step movement and adds 1.50 percent across-the-board raises on July 1, 2027 and July 1, 2028. Maui County's Council adopted Resolution 26-133 on August 25, 2026, authorizing settlement of the union's labor board cases; the minutes we read state no terms. As of November 12, 2026, the Honolulu Council had approved only the award's figures (Resolution 26-83 CD1, May 13, 2026), although the Fire Commission's August 19, 2026 minutes record the department describing 3, 3, 4 and 4 percent with step increases, and we found no comparable settlement approved for Hawaiʻi County or the State. We have not seen the text of the 2025 to 2029 agreement, so we cannot confirm that Section 20 is unchanged, and everything below describes the 2021 to 2025 text.</p>
 </div>
 
 <div class="divider">· ◆ ·</div>
@@ -135,16 +135,16 @@ masthead: "Community Education · Overtime Law · Public Safety Compensation Ser
 
 <p>There is a common assumption that 7(k) simply applies to firefighters, the way a law of nature applies. It does not. It is an exemption an employer takes, and in a dispute the employer carries the burden of showing it took it properly.</p>
 
-<p>The clearest illustration is a case from Tulsa, Oklahoma, and it is worth attention here because the schedule at issue was structurally the same as Hawaii's.</p>
+<p>The clearest illustration is a case from Tulsa, Oklahoma, and it is worth attention here because the schedule the City described was similar in shape to Hawaii's.</p>
 
-<p>Fifteen Tulsa fire officers, all District Fire Chiefs, sued the City for additional overtime under the FLSA. On appeal the City argued it "has adopted a nine-day work period of hours to accommodate its fire-fighting employees who work shifts of 24 hours on duty followed by 48 hours off duty." A nine-day period, 24 on and 48 off, three platoons. The same architecture Hawaii runs.</p>
+<p>Fifteen Tulsa fire officers, all District Fire Chiefs, sued the City for additional overtime under the FLSA. On appeal the City argued it "has adopted a nine-day work period of hours to accommodate its fire-fighting employees who work shifts of 24 hours on duty followed by 48 hours off duty." A nine-day period of 24-hour shifts, 24 on and 48 off, is three shifts, or 72 hours, which is the same count Hawaii's agreement schedules.</p>
 
 <div class="callout-dark">
   <span class="callout-label">Spradling v. City of Tulsa, 95 F.3d 1492 (10th Cir. 1996)</span>
   <p>"After a non-jury trial on the issue of damages, the district court found the City 'failed to sustain its burden of proof under 29 U.S.C. § 207(k) [of establishing a work period greater than 7 days],' and that plaintiffs' 'back overtime wages should be calculated under 29 U.S.C. § 207(a)(1), and the applicable work period is a [40-hour] workweek.'"</p>
 </div>
 
-<p>The Tenth Circuit affirmed. The plaintiffs won, and their back pay was calculated at the ordinary 40-hour standard. The court reached that result on a thin record: the City's own witness essentially admitted it had not established a work period for these employees, and the record shows no sign the nine-day argument was made in the district court.</p>
+<p>The Tenth Circuit affirmed. The plaintiffs won, and their back pay was calculated at the ordinary 40-hour standard. The court reached that result on a thin record: the City's own witness essentially admitted it had not established a work period for these employees, and the record shows no sign the nine-day argument was made in the district court. The ruling also addressed a different question, whether the chiefs were paid on a salary basis and so counted as exempt executives. In a 2000 decision on hours worked from March 1995 through June 1997, the Tenth Circuit found Tulsa's District Chiefs exempt after the Supreme Court's decision in <em>Auer v. Robbins</em>; that second ruling did not address the work-period question.</p>
 
 <p>Two things follow, and it is important to keep them separate.</p>
 
@@ -171,7 +171,7 @@ masthead: "Community Education · Overtime Law · Public Safety Compensation Ser
   <p>"All overtime shall be paid at the rate of one and one-half (1.5) times an employee's average straight time hourly rate. The average straight time hourly rate shall be computed as 1/42 times the average weekly wage."</p>
 </div>
 
-<p>A 42-hour average week, and an overtime rate calculated on a 1/42 divisor, meaning the contract's own arithmetic treats 42 hours as the standard week. Federal law would have permitted Burlington to go to roughly 53. It bargained to 42 instead.</p>
+<p>A 42-hour average week, and an overtime rate calculated on a 1/42 divisor, meaning the contract's own arithmetic treats 42 hours as the standard week. Section 7(k)'s ceiling for a work period of that kind works out to roughly 53 hours a week. This contract sets overtime at 42.</p>
 
 <h3>Rhode Island</h3>
 
@@ -179,7 +179,7 @@ masthead: "Community Education · Overtime Law · Public Safety Compensation Ser
 
 <div class="callout-dark">
   <span class="callout-label">R.I. Gen. Laws 28-12-4.1(c)</span>
-  <p>"No city, town, or fire district shall employ any 'firefighter,' as defined in § 28-9.1-3, excluding however civilian employees, for an average workweek longer than forty-two (42) hours unless the firefighter is compensated at the rate of one and one-half (1 1/2) times his or her regular rate for all hours worked in excess of forty-two (42) hours based upon an average workweek."</p>
+  <p>"No city, town, or fire district shall employ any 'firefighter,' as defined in § 28-9.1-3, excluding however civilian employees, for an average workweek longer than forty-two (42) hours unless the firefighter is compensated at the rate of one and one-half (1½) times his or her regular rate for all hours worked in excess of forty-two (42) hours based upon an average workweek."</p>
 </div>
 
 <p>The statute calculates that average over the prior eight weeks, and counts paid leave as hours worked. It phased in per department as each existing contract expired, so it was not universal on the day it passed.</p>
@@ -220,7 +220,7 @@ masthead: "Community Education · Overtime Law · Public Safety Compensation Ser
   <li>Hawaii has no state-law backstop. HRS 387-1 excludes the State and its political subdivisions from the definition of "employer," so the state wage and hour law does not reach county firefighters at all.</li>
 </ul>
 
-<p>The next contract cycle will come, as it always does. The question this article exists to make askable is a simple one, and it is not addressed to firefighters. Sixty-eight was the ceiling. Who decided it should also be the number?</p>
+<p>The next round of negotiations will come, as it always does; the current award runs through June 30, 2029. The question this article exists to make askable is a simple one, and it is not addressed to firefighters. Sixty-eight was the ceiling. Who decided it should also be the number?</p>
 
 <div class="data-callout">
   <div class="callout-label">How This Fits the Bigger Picture</div>
@@ -236,13 +236,13 @@ masthead: "Community Education · Overtime Law · Public Safety Compensation Ser
     <li>Fair Labor Standards Act, 29 U.S.C. § 207(a)(1) - the standard 40-hour overtime requirement</li>
     <li>Fair Labor Standards Act, 29 U.S.C. § 207(k) - the partial overtime exemption for fire protection and law enforcement employees</li>
     <li>29 C.F.R. 553.230 - maximum hours standards, including the proportional rule for work periods of at least 7 and fewer than 28 days, and the resulting table</li>
-    <li>29 C.F.R. 553.201 - the exemption as one available to qualifying public agencies</li>
-    <li><em>Spradling v. City of Tulsa</em>, 95 F.3d 1492 (10th Cir. 1996) - employer's burden to establish a 7(k) work period; affirmance of back overtime calculated at the 40-hour standard</li>
+    <li>29 C.F.R. 553.201 - describes Section 7(k) as a partial overtime pay exemption for fire protection and law enforcement personnel</li>
+    <li><em>Spradling v. City of Tulsa</em>, 95 F.3d 1492 (10th Cir. 1996) - employer's burden to establish a 7(k) work period; affirmance of back overtime calculated at the 40-hour standard; and <em>Spradling v. City of Tulsa</em>, 198 F.3d 1219 (10th Cir. 2000) - later ruling on Tulsa's District Chiefs, finding them exempt under <em>Auer v. Robbins</em></li>
     <li><em>Barefield v. Village of Winnetka</em>, 81 F.3d 704 (7th Cir. 1996), and <em>McGrath v. City of Philadelphia</em>, 864 F. Supp. 466 (E.D. Pa. 1994) - cited within <em>Spradling</em> for the burden standard and for the two routes by which a work period may be established</li>
     <li>Town of Burlington, Massachusetts, and IAFF Local 2313, Collective Bargaining Agreement, FY2023 to FY2025, Articles 9 and 15 - published by the Town of Burlington</li>
     <li>R.I. Gen. Laws § 28-12-4.1(c) - Rhode Island's 42-hour average workweek requirement for firefighters, enacted 2019. Statutory text confirmed against two independent published sources and the official Rhode Island General Assembly server, which hosts the section. The phase-in comes from Section 2 of P.L. 2019, ch. 20 (enacted May 17, 2019): conflicting terms of current firefighter contracts stay in effect until each contract expires</li>
     <li>Hawaii Revised Statutes Chapter 387 (Wage and Hour Law), read in full (§ 387-1 through § 387-18) - § 387-1 (definition of "Employer"), § 387-3 (maximum hours), and the absence of any firefighter or public safety overtime provision in the chapter</li>
-    <li>Honolulu City Council Resolution 26-83, Exhibit A (Report to City Council, Bargaining Unit 11), and the Governor's April 9, 2026 message to the Legislature on the Unit 11 award - the June 27, 2025 extension, the March 30, 2026 award date, and the July 1, 2025 to June 30, 2029 term; and Kauaʻi County Bill No. 3002 (a proposed settlement for Bargaining Unit 11)</li>
+    <li>Honolulu City Council Resolution 26-83, Exhibit A (Report to City Council, Bargaining Unit 11), and the Governor's April 9, 2026 message to the Legislature on the Unit 11 award - the June 27, 2025 extension, the March 30, 2026 award date, and the July 1, 2025 to June 30, 2029 term; Kauaʻi County Bill No. 3002 (a Bargaining Unit 11 settlement agreement, enacted as Ordinance No. 1196 in October 2026); and Maui County Council Resolution 26-133 (adopted August 25, 2026)</li>
     <li>Weekly-equivalent figures in the table above are arithmetic on the regulation's own values and are labeled as such</li>
   </ul>
 </div>

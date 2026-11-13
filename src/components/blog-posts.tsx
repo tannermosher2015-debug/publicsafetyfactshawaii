@@ -354,7 +354,7 @@ export default function BlogPosts({
                 {showFeatured ? 'The Facts' : title}
               </h2>
               <p className="psf-section-sub">
-                Plain-language, fully sourced reporting on Hawaii firefighter
+                Plain-language, sourced reporting on Hawaii firefighter
                 pay, staffing, and labor rights.
               </p>
             </div>
@@ -398,8 +398,8 @@ export default function BlogPosts({
             <div className="psf-cta-stat">
               <span className="psf-cta-num">5</span>
               <span className="psf-cta-cap">
-                firefighters per crew where federal research finds efficiency
-                peaks; NFPA&nbsp;1710 sets four as the minimum
+                firefighters per crew where NIST measured water on the fire
+                fastest in a house; NFPA&nbsp;1710 (2020) sets four as the minimum
               </span>
             </div>
           </Link>
@@ -415,7 +415,7 @@ export default function BlogPosts({
         <div id="newsletter">
           <NewsletterSignup
             heading="Get the updates"
-            blurb="People who read this site want to know what happens next. Leave your email and get a short note directly when there is real news to share, no spam, unsubscribe anytime."
+            blurb="People who read this site want to know what happens next. Leave your email and get a short note when a new article is published, no spam, unsubscribe anytime."
           />
         </div>
 

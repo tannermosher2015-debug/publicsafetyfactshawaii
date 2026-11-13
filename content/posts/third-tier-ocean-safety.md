@@ -5,14 +5,14 @@ title: "The Third Tier"
 titleHtml: "The <em>Third</em> Tier"
 slug: "the_third_tier_hawaii_ocean_safety_pay"
 seoTitle: "Hawaii Lifeguard Pay: The 33-Year Ladder in Bargaining Unit 15"
-metaDescription: "Police settled their 2025-2029 contract in September, firefighters in March. Hawaii's ocean safety officers got an arbitration award on July 1, 2026."
-summary: "Police settled their 2025 to 2029 contract in September. Firefighters settled theirs in March. Hawaii's ocean safety officers went more than a year without one, until a July 1, 2026 arbitration award. Their pay ladder has twelve steps and moves once every three years, and two arbitration panels in a row have told the parties to sit down and fix it."
+metaDescription: "Police won a 2025-2029 arbitration award in September, firefighters in March. Hawaii's ocean safety officers got theirs on July 1, 2026."
+summary: "Police won their 2025 to 2029 arbitration award in September. Firefighters won theirs in March. Hawaii's ocean safety officers went more than a year without one, until a July 1, 2026 arbitration award. Their pay ladder has twelve steps and moves once every three years, and two arbitration panels in a row have told the parties to sit down and fix it."
 categories:
   - Pay Equity
   - Hawaii
 image: placeholder.png
 kicker: "Ocean Safety"
-subtitle: "Hawaii's lifeguards sit in their own bargaining unit, recertify every year on a physical test no officer or firefighter has to pass, and climb a pay ladder that moves once every three years. Here is what the record shows."
+subtitle: "Hawaii's lifeguards sit in their own bargaining unit, recertify every year on a physical test the arbitration panel said no police officer or firefighter has to pass, and climb a pay ladder that moves once every three years. Here is what the record shows."
 byline: "Based on the Bargaining Unit 15 Interest Arbitration Award, County Resolutions & Council Testimony"
 masthead: "Community Education · Ocean Safety · Public Safety Compensation Series"
 ---
@@ -51,7 +51,7 @@ masthead: "Community Education · Ocean Safety · Public Safety Compensation Ser
 
 <div class="data-callout">
   <div class="callout-label">One correction to the public record</div>
-  <p>The state's own website still hosts a salary schedule page titled "BU 14, State Law Enforcement Officers and State and County Ocean Safety and Water Safety Officers." That title has been obsolete since 2020. Bargaining Unit 14 is law enforcement only now, and its published schedule does not cover a single lifeguard. Anyone looking up ocean safety pay from that page is reading the wrong document.</p>
+  <p>When we first checked, a state salary schedule link still carried the title "BU 14, State Law Enforcement Officers and State and County Ocean Safety and Water Safety Officers." That title has been obsolete since 2020. Bargaining Unit 14 is law enforcement only now, and its published schedule does not cover a single lifeguard. Anyone looking up ocean safety pay from that page is reading the wrong document.</p>
 </div>
 
 <div class="divider">· ◆ ·</div>
@@ -69,7 +69,7 @@ masthead: "Community Education · Ocean Safety · Public Safety Compensation Ser
   <cite>Interest Arbitration for Bargaining Unit 15, Amended Award, HLRB Case No. 21-I-15-193</cite>
 </div>
 
-<p>We say this as a site that has spent a year writing about firefighter pay, and we mean it plainly: the lifeguards are the only public safety classification in this state that has to prove, every single year, that their body can still do the job.</p>
+<p>We say this as a site that has spent months writing about firefighter pay, and we mean it plainly: of the three groups we have covered, the lifeguards are the only one that, per the panel, has to prove every single year that their body can still do the job.</p>
 
 <div class="divider">· ◆ ·</div>
 
@@ -109,7 +109,7 @@ masthead: "Community Education · Ocean Safety · Public Safety Compensation Ser
 
 <p>The employers argued the opposite, and we present that too: that lifeguards receive less training than firefighters, carry "far less risk and job complexity," and that because firefighters work a 56-hour week against ocean safety's 40, a Water Safety Officer II actually earns more per hour. The panel heard both. It did not adopt either side's comparison as a finding.</p>
 
-<p>These are 2022 figures and they are not current. The award that contains them granted across-the-board increases of 3% in 2022, 4% in 2023, and 4% in 2024, so today's numbers are higher. Maui's ocean safety bureau chief told the County Council in November 2025 that his officers start at roughly <strong>$56,000</strong> after probation.</p>
+<p>These are 2022 figures and they are not current. The award that contains them granted across-the-board increases of 3% in 2022, 4% in 2023, and 4% in 2024, so today's numbers are higher. Maui Now reported in November 2025 that an ocean safety officer's starting salary after probation is around <strong>$56,000</strong>.</p>
 
 <div class="divider">· ◆ ·</div>
 
@@ -132,11 +132,11 @@ masthead: "Community Education · Ocean Safety · Public Safety Compensation Ser
 
 <h2 class="section-head">The Contract Ran Out a Year Ago</h2>
 
-<p>The award produced a contract running <strong>July 1, 2021 through June 30, 2025</strong>. It granted no across-the-board increase in the first year, a one-time 1 percent lump sum, then 3 percent, 4 percent, and 4 percent. That contract has now been expired for more than a year.</p>
+<p>The award produced a contract running <strong>July 1, 2021 through June 30, 2025</strong>. It granted no across-the-board increase in the first year, a one-time 1 percent lump sum, then 3 percent, 4 percent, and 4 percent. That contract had been expired for more than a year when we first published.</p>
 
-<p>Set that against the two units we have covered before. Hawaii's police officers, Bargaining Unit 12, received their 2025 to 2029 arbitration award on <strong>September 24, 2025</strong>. Hawaii's firefighters, Bargaining Unit 11, received theirs on <strong>March 30, 2026</strong>. Both are public, documented, and final. We wrote about the distance between them.</p>
+<p>Set that against the two units we have covered before. Hawaii's police officers, Bargaining Unit 12, received their 2025 to 2029 arbitration award on <strong>September 24, 2025</strong>. Hawaii's firefighters, Bargaining Unit 11, received theirs on <strong>March 30, 2026</strong>. Both are public and documented. We wrote about the distance between them.</p>
 
-<p>For Bargaining Unit 15, we reviewed county resolution records, the Hawaii Labor Relations Board's public decisions index, and press coverage across the islands. <strong>We found no public record of a successor agreement, and no public record of a successor arbitration award, for Hawaii's ocean safety officers.</strong></p>
+<p>For Bargaining Unit 15, as of July 15, 2026, we reviewed county resolution records, the Hawaii Labor Relations Board's public decisions index, and press coverage across the islands. <strong>We found no public record of a successor agreement, and no public record of a successor arbitration award, for Hawaii's ocean safety officers.</strong></p>
 
 <div class="data-callout">
   <div class="callout-label">What that does and does not mean</div>
@@ -155,16 +155,16 @@ masthead: "Community Education · Ocean Safety · Public Safety Compensation Ser
 
 <div class="pull-quote">
   <p>"There's a lot of our guards that are considering going elsewhere because of the pay. It's tough living here in Hawaiʻi and what can you do? They gotta support their families."</p>
-  <cite>Zach Edlao, Maui Ocean Safety Bureau Chief, to the Maui County Council, November 17, 2025</cite>
+  <cite>Zach Edlao, Maui Ocean Safety Bureau Chief, to a Maui County Council committee, November 17, 2025</cite>
 </div>
 
-<p>In that same hearing, Edlao told the Council a December ocean safety recruit class had <strong>spots for eight new officers and drew four candidates</strong>. Council Chair Alice Lee urged the division to bring back a prioritized plan with specific funding requests ahead of the budget session: "We are more than willing to provide the adequate funding that is required and seems to be lacking, but we do need a plan."</p>
+<p>In that same hearing, Edlao said a December ocean safety recruit class had <strong>spots for eight new officers and drew four candidates</strong>. Council Chair Alice Lee urged the division to bring back a prioritized plan with specific funding requests ahead of the budget session: "We are more than willing to provide the adequate funding that is required and seems to be lacking, but we do need a plan."</p>
 
 <p>A twelve-step ladder that moves once every three years is a plan. It is just not a plan to keep anyone.</p>
 
 <div class="callout-dark">
   <span class="callout-label">A small ask, to the counties that employ them</span>
-  <p>Two arbitration panels have now pointed at the same thing, and it is not the size of the raises. It is the shape of the salary schedule. The 2020 panel directed the parties to negotiate it and, in the 2022 panel's words, they apparently did not. That schedule is being asked of career officers who average eleven years on the job, who requalify on a physical test every year that no officer or firefighter in this state has to pass, and who guard the water in a state second only to Alaska for drowning deaths. The panel called them first responders and said compensation recognizing that is in the public interest. The people who watch the water deserve the same thing the police and the firefighters have: a current contract, on the public record, that a resident can look up. As of the July 28 update, the 2026 award's cost items are public through Honolulu Resolution 26-166, though we have not found the award itself.</p>
+  <p>Two arbitration panels have now pointed at the same thing, and it is not the size of the raises. It is the shape of the salary schedule. The 2020 panel directed the parties to negotiate it and, in the 2022 panel's words, they apparently did not. That schedule is being asked of career officers who average eleven years on the job, who requalify on a physical test every year that, the panel said, no officer or firefighter has to pass, and who guard the water in a state second only to Alaska for drowning deaths. The panel called them first responders and said compensation recognizing that is in the public interest. The people who watch the water deserve the same thing the police and the firefighters have: a current contract, on the public record, that a resident can look up. As of the July 28 update, the 2026 award's cost items are public through Honolulu Resolution 26-166, adopted September 9, 2026, though we have not found the award itself.</p>
 </div>
 
 <h2 class="section-head">Where this comes from</h2>
@@ -177,8 +177,8 @@ masthead: "Community Education · Ocean Safety · Public Safety Compensation Ser
     <li><strong>Contract term and award terms.</strong> The Bargaining Unit 15 agreement ran July 1, 2021 to June 30, 2025. The enumerated cost items are: effective July 1, 2021, continued step movement and a one percent one-time lump sum, with no across-the-board increase listed; effective July 1, 2022, continued step movement and a 3.00% across-the-board increase; effective July 1, 2023, the same plus 4.00%; effective July 1, 2024, the same plus 4.00%. City and County of Honolulu Resolution No. 22-180, approving the Bargaining Unit 15 cost items, records that negotiations began September 30, 2020, that "negotiation and mediation efforts were unsuccessful and an arbitrator appointed by the parties rendered an award on July 22, 2022," and that the agreement is "effective from July 1, 2021, to and including June 30, 2025."</li>
     <li><strong>The bargaining unit.</strong> Act 031, Session Laws of Hawaii 2020, amending Hawaii Revised Statutes section 89-6. Hawaii Labor Relations Board Decision No. 500 (Case Nos. 20-RA-14-245a and 20-RA-15-245b), dated January 7, 2021, certifying HGEA/AFSCME Local 152 and ordering the transfer of positions out of Bargaining Unit 14. The state Department of Human Resources Development's list of exclusive representatives assigns Unit 15 to HGEA.</li>
     <li><strong>The comparison contracts.</strong> SHOPO / Bargaining Unit 12 2025 to 2029 arbitration award, Arbitrator Russell Higa, September 24, 2025. HFFA / Bargaining Unit 11 2025 to 2029 arbitration decision and award, March 30, 2026. Both are documented in our earlier article on Hawaii's two-tier public safety system.</li>
-    <li><strong>Maui staffing and testimony.</strong> Zach Edlao, Maui Ocean Safety Bureau Chief, and Council Chair Alice Lee, before the Maui County Council, November 17, 2025, as reported by Maui Now, November 19, 2025, which is also the source for the roughly $56,000 post-probation starting salary and the eight-spot recruit class that drew four candidates. Tower count and locations: Maui Now, June 8, 2025 ("About 87 lifeguards work at Maui's 12 towers"), corroborated by The Maui News, September 2025 ("12 lifeguard towers on Maui with 80 water safety personnel").</li>
-    <li><strong>Drowning data.</strong> Hawaii State Department of Health data presented to the Maui County Council, November 2025: 221 ocean drownings in Maui County from 2013 to 2022 (212 Maui, five Molokaʻi, four Lānaʻi), 69 percent visitors, averaging 22 a year, with Hawaii ranking second only to Alaska nationally. The Mākena Beach Park figures (eight drownings 2004 to 2008, tower added 2009, five since) are from KHON2, November 20, 2025.</li>
+    <li><strong>Maui staffing and testimony.</strong> Zach Edlao, Maui Ocean Safety Bureau Chief, and Council Chair Alice Lee, before the Maui County Council's Water Authority, Social Services and Parks Committee, November 17, 2025, as reported by Maui Now, November 19, 2025, which is also the source for the roughly $56,000 post-probation starting salary and the eight-spot recruit class that drew four candidates. Tower count and locations: Maui Now, June 8, 2025 ("About 87 lifeguards work at Maui's 12 towers"), corroborated by The Maui News, September 2025 ("12 lifeguard towers on Maui with 80 water safety personnel").</li>
+    <li><strong>Drowning data.</strong> Hawaii State Department of Health data presented to the Maui County Council committee, November 2025, as reported by Maui Now: 221 ocean drownings in Maui County from 2013 to 2022 (212 Maui, five Molokaʻi, four Lānaʻi), 69 percent visitors, averaging 22 a year, with Hawaii ranking second only to Alaska nationally. The Mākena Beach Park figures (eight drownings 2004 to 2008, tower added 2009, five since) are from KHON2 (the page we read shows no publication date).</li>
     <li><strong>What we could not establish.</strong> We could not locate the Bargaining Unit 15 collective bargaining agreement itself, which does not appear to be published anywhere, and no Unit 15 salary schedule is posted by the state. The award notes that its Temporary Hazard Pay article "does not refer to current hazard pay for beaches" and that the issue "is apparently linked to an ongoing grievance," which indicates a beach hazard pay premium exists for this unit; neither party opened it as an issue, the panel declined to consider it, and we could not verify its rate or terms. We found no public record of a successor contract or arbitration award after the June 30, 2025 expiration (superseded: see the July 28 update at the top of this article). Published counts of Maui's total ocean safety staffing conflict (about 87 in one 2025 account, 80 in another), so we cite the arbitration panel's Bargaining Unit 15 figure of approximately 58 County of Maui members and do not reconcile the others. Corrections and documents are welcome through our page.</li>
   </ul>
 </div>

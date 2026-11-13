@@ -3,7 +3,7 @@ import { useState } from 'react'
 const INSTAGRAM_PROFILE = 'https://www.instagram.com/publicsafetyfactshawaii/'
 
 // In-article share row. Removes friction from the channels this content already
-// travels through — Instagram is the biggest, so its button leans on the native
+// travels through: Instagram is the biggest, so its button leans on the native
 // share sheet (which lists Instagram on mobile) and falls back to copy + open.
 export default function ShareBar({
   url,
@@ -30,7 +30,7 @@ export default function ShareBar({
         await navigator.share({ title, url })
         return
       } catch {
-        // User dismissed the share sheet, or it is unavailable — fall through.
+        // User dismissed the share sheet, or it is unavailable. Fall through.
       }
     }
     await copyLink()
@@ -76,7 +76,7 @@ export default function ShareBar({
         type="button"
         className="share-btn"
         onClick={copyLink}
-        aria-label={copied ? 'Link copied' : 'Copy link'}
+        aria-label="Copy link"
       >
         {copied ? (
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
@@ -90,6 +90,13 @@ export default function ShareBar({
         )}
         <span>{copied ? 'Copied!' : 'Copy link'}</span>
       </button>
+      <span
+        role="status"
+        aria-live="polite"
+        style={{ position: 'absolute', width: 1, height: 1, overflow: 'hidden', clip: 'rect(0 0 0 0)', whiteSpace: 'nowrap' }}
+      >
+        {copied ? 'Link copied' : ''}
+      </span>
     </div>
   )
 }

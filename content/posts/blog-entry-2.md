@@ -4,14 +4,14 @@ updated: "2026-11-12"
 title: "The Distance Between Recognition and Compensation"
 slug: "recognition_without_compensation_is_just_words"
 seoTitle: "Hawaii Firefighter Pay: Recognition vs. the Contract"
-metaDescription: "Hawaii counties honored firefighters the same year they funded raises below police and below 2026 inflation. The gap between recognition and real pay."
-summary: "On International Firefighters' Day, counties across Hawaii honored their firefighters. In the same year, they funded a contract with raises below what police won and below 2026 price growth. Here is the difference between recognition and compensation."
+metaDescription: "Hawaii counties honored firefighters the same year an arbitration award set their raises below police and below 2026 inflation. Recognition versus pay."
+summary: "On International Firefighters' Day, counties across Hawaii honored their firefighters. In the same year, an arbitration award set firefighter raises below what police won and below 2026 price growth. Here is the difference between recognition and compensation."
 categories:
   - Recognition
   - Hawaii
 image: placeholder.png
 kicker: "The Human Cost Behind the Badge"
-subtitle: "On International Firefighters' Day, counties across Hawaii honored their firefighters. In the same year, they funded a contract with raises below what police won and below 2026 price growth. Here is the difference between recognition and compensation."
+subtitle: "On International Firefighters' Day, counties across Hawaii honored their firefighters. In the same year, an arbitration award set firefighter raises below what police won and below 2026 price growth. Here is the difference between recognition and compensation."
 byline: "PublicSafetyFactsHawaii · May 2026 · Public Safety Compensation Series"
 masthead: "Community Education · State of Hawaii · May 2026 · Public Safety Compensation Series"
 ---
@@ -20,7 +20,7 @@ masthead: "Community Education · State of Hawaii · May 2026 · Public Safety C
 
 <p>"All we ask is that our county acknowledges the sacrifices we are willing to make, because we love this community," one firefighter put it. "We ask that our good hearts not be used against us when we fight for fair pay."</p>
 
-<p>That framing matters, because it names something that rarely gets said out loud in public labor disputes: that the same qualities that make someone a great firefighter, the willingness to serve, to sacrifice, to stay, can quietly become leverage against them at the bargaining table. The size of the applicant pool has long been treated as a reason pay does not need to keep up. The data now tells a different story, and it has its own article: <a href="/posts/hawaii_firefighter_recruitment_collapse">Fewer People Are Applying to Be Firefighters on Maui</a>.</p>
+<p>That framing matters, because it names something that rarely gets said out loud in public labor disputes: that the same qualities that make someone a great firefighter, the willingness to serve, to sacrifice, to stay, can quietly become leverage against them at the bargaining table. The size of the applicant pool can be treated as a reason pay does not need to keep up. The data now tells a different story, and it has its own article: <a href="/posts/hawaii_firefighter_recruitment_collapse">Fewer People Are Applying to Be Firefighters on Maui</a>.</p>
 
 <div class="divider">· ◆ ·</div>
 
@@ -38,7 +38,7 @@ masthead: "Community Education · State of Hawaii · May 2026 · Public Safety C
   <p>A proclamation honors the work. A contract sustains the family. Firefighters and their families are asking for both.</p>
 </div>
 
-<p>We are grateful for the recognition of International Firefighters' Day. We honor what it represents. But a county's commitment to its firefighters has to extend beyond the proclamation. A formal acknowledgment of service, issued in the same year a statewide contract set firefighter raises at 3% in 2025 and 3% in 2026, while Urban Hawaii prices rose 5.2% in the 12 months ending September 2026 (U.S. Bureau of Labor Statistics), does not close the gap. It names it.</p>
+<p>We are grateful for the recognition of International Firefighters' Day. We honor what it represents. But a county's commitment to its firefighters has to extend beyond the proclamation. A formal acknowledgment of service, issued in the same year an arbitration award for the statewide firefighter bargaining unit set across-the-board raises at 3% on July 1, 2025 and 3% on July 1, 2026, while Urban Hawaii prices rose 5.2% in the 12 months ending September 2026 (U.S. Bureau of Labor Statistics), does not close the gap. It names it.</p>
 
 <div class="divider">· ◆ ·</div>
 
@@ -46,7 +46,7 @@ masthead: "Community Education · State of Hawaii · May 2026 · Public Safety C
 
 <p>This article is not asking for anger. It is asking for awareness. Hawaii's firefighters became firefighters because they love these communities. They will keep showing up because that is who they are. They are not asking the public to be outraged on their behalf.</p>
 
-<p>They are asking the community to understand what a proclamation leaves out. The same counties that issued statements celebrating Hawaii's firefighters also funded an arbitrated compensation package whose raises trail the police award (about 11.5% over four years against 21.6%, before an August 2026 settlement that continued step increases and added 1.5% in 2027 and 2028). The award is final, but the officials who shaped it are still in office across all four counties, and the next contract cycle will come. The community gets to decide whether recognition and compensation are consistent with each other.</p>
+<p>They are asking the community to understand what a proclamation leaves out. The same counties that issued statements celebrating Hawaii's firefighters are also parties to an arbitrated compensation package whose across-the-board raises trail the police award (about 11.5% compounded over four years, against 21.6% for police). Settlements since the award differ by employer. Kauai County adopted one on October 14, 2026 that continues step movement and adds 1.5% on July 1, 2027 and July 1, 2028. Maui's council approved a resolution in August 2026 authorizing settlement of the union's labor board cases, but we could not confirm its terms. In Honolulu the Council approved only the award's figures (Resolution 26-83 CD1, May 13, 2026), although the Fire Commission's August 19, 2026 minutes record the department describing 3, 3, 4 and 4 percent with step increases; we found no approval of the higher figures there, or of any settlement in Hawaii County or the State. The next contract cycle will come. The community gets to decide whether recognition and compensation are consistent with each other.</p>
 
 <div class="data-callout">
   <div class="callout-label">The Rest of the Picture</div>
@@ -57,9 +57,9 @@ masthead: "Community Education · State of Hawaii · May 2026 · Public Safety C
   <h3>Sources &amp; References</h3>
   <ul>
     <li>International Firefighters' Day proclamations issued by Hawaii counties</li>
-    <li>Statewide firefighter (BU-11) arbitration award of March 30, 2026 and the August 2026 settlement; see the Two-Tier article for the figures and sources</li>
+    <li>Statewide firefighter (BU 11) arbitration award of March 30, 2026 (3.00%, 3.00%, 2.50% and 2.50% across-the-board on July 1, 2025 to 2028), as approved in Honolulu City Council Resolution 26-83 CD1 (May 13, 2026); police (BU 12) arbitration award of September 24, 2025 (5% across-the-board each July 1, 2025 to 2028), Honolulu City Council Resolution 25-284; Kauai County Bill No. 3002 (Ordinance No. 1196, adopted October 14, 2026); Maui County Council Resolution 26-133 (August 25, 2026; terms not confirmed). See the Two-Tier article for more</li>
     <li>U.S. Bureau of Labor Statistics, Consumer Price Index, Honolulu Area, September 2026 (released October 14, 2026)</li>
-    <li>HFFA Collective Bargaining Agreement, Section 20 (72 scheduled hours per nine-day work period); the schedule is described in the Federal Exemption article</li>
+    <li>HFFA Collective Bargaining Agreement 2021 to 2025, Section 20 (72 scheduled hours per nine-day work period, an average 56-hour week); the schedule is described in the Federal Exemption article</li>
     <li>Recruitment, cost-of-living, and family detail are carried in the linked companion articles</li>
     <li>Part of the PublicSafetyFactsHawaii Public Safety Compensation Series</li>
   </ul>

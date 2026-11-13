@@ -16,7 +16,7 @@ export const POST_META: Record<string, PostMeta> = {
   'hawaii_s_two-tier_public_safety_system': {
     topic: 'Pay Equity',
     stat: '21.55%',
-    statLabel: "police's four-year raise (compounded across-the-board) vs. 11.46% in the firefighter award; an August 2026 settlement adds 1.5% in 2027 and 2028",
+    statLabel: "police's compounded across-the-board raise, 2025 to 2028, vs. about 11.5% in the firefighter award Honolulu approved and about 14.75% in Kauai's adopted settlement",
     photo: 'pay-equity.jpg',
     alt: 'A U.S. Navy firefighter in a helmet and air mask holds a radio in front of fire Engine 108',
   },
@@ -32,7 +32,7 @@ export const POST_META: Record<string, PostMeta> = {
     stat: '−59%',
     statLabel: 'Maui firefighter applications, 2017 to 2025 (1,041 to 424)',
     photo: 'recruitment-dark.jpg',
-    alt: 'On a balcony, a firefighter in a silver suit sprays a hose into a burning doorway while another in turnout gear stands behind',
+    alt: 'On a balcony, a firefighter in a silver suit crouches at the rail as a hose stream hits a burning doorway, while another in dark turnout gear and breathing apparatus stands behind',
   },
   the_family_behind_the_firefighter_badge: {
     topic: 'Recognition',
@@ -59,7 +59,7 @@ export const POST_META: Record<string, PostMeta> = {
   maui_fire_commission_was_told_firefighters_do_fairly_well: {
     topic: 'Governance',
     stat: '<40th',
-    statLabel: 'where a union representative told the commission Maui firefighter pay ranks nationally after cost of living (May 2026 testimony)',
+    statLabel: 'where a union representative told the commission Maui firefighter pay ranks after cost of living (May 2026 testimony)',
     photo: 'commission.jpg',
     alt: 'Coast Guard crew members lean over a ship rail to hand gear down to a rescue boat crew at sea',
   },
@@ -86,8 +86,8 @@ export const POST_META: Record<string, PostMeta> = {
   },
   behind_every_siren: {
     topic: 'Recognition',
-    stat: '$43K',
-    statLabel: 'where an Account Clerk III, one of the department\'s support jobs, starts on the state pay schedule',
+    stat: '$47K',
+    statLabel: 'where an Account Clerk III, one of the department\'s support jobs, starts on the Maui County pay grade (SR-13)',
     photo: 'behind-every-siren.jpg',
     alt: 'A dispatcher in a headset works a bank of screens in a National Park Service emergency dispatch center',
   },
@@ -108,7 +108,7 @@ export const POST_META: Record<string, PostMeta> = {
   ocean_safety_2026_award_vs_honolulu_inflation: {
     topic: 'Ocean Safety',
     stat: '11.12%',
-    statLabel: 'raise across four years, against 5.1% Honolulu inflation in the twelve months to May 2026',
+    statLabel: 'raise across four years, against 5.2% Honolulu inflation in the twelve months to September 2026',
     photo: 'ocean-safety-waikiki.jpg',
     alt: 'A lifeguard watches the water from a tower under palm trees at Waikiki Beach',
   },
@@ -121,8 +121,8 @@ export const POST_META: Record<string, PostMeta> = {
   },
   haiku_fire_station_east_maui_coverage_gap: {
     topic: 'Staffing',
-    stat: '18 yrs',
-    statLabel: 'since the county bought the land, with no Haʻikū station built',
+    stat: '2007',
+    statLabel: 'the year the county bought the Haʻikū land; no station built as of Nov. 2026',
     photo: 'haiku-road.jpg',
     alt: 'Aerial view of a winding two-lane road through dense green forest',
   },
@@ -145,7 +145,7 @@ export const POST_META: Record<string, PostMeta> = {
     stat: '3',
     statLabel: 'days the Honolulu recruit application was open in June 2026; about 2,400 applied, per Fire Commission minutes',
     photo: 'honolulu-recruitment.jpg',
-    alt: 'On a balcony, a firefighter in a silver suit sprays a hose into a burning doorway while another in turnout gear stands behind',
+    alt: 'On a balcony, a firefighter in a silver suit crouches at the rail as a hose stream hits a burning doorway, while another in dark turnout gear and breathing apparatus stands behind',
   },
 }
 

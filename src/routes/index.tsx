@@ -8,7 +8,7 @@ import { ORGANIZATION_SCHEMA, SITE_NAME, SITE_URL } from '@/lib/site'
 const FAQ: FaqItem[] = [
   {
     q: 'How much do Hawaii firefighters make?',
-    a: "Hawaii firefighters are paid under the BU-11 bargaining unit on a step schedule that is one of the longest in the country, taking far more years to reach top pay than most mainland departments. On the state's July 1, 2026 BU-11 salary schedule, the recruit range (SR-15) pays $67,752 a year and the first step of SR-17, the range this site's pay articles use for a base-rank firefighter, pays $73,272. Recent contract outcomes added smaller across-the-board raises than police received. The March 2026 arbitration award left out step movement, and an August 2026 settlement, which counties were approving that month, continues it through June 30, 2029. The articles on this site break down the figures from official records.",
+    a: "Hawaii firefighters are paid under the BU-11 bargaining unit on a step schedule that is one of the longest in the country, taking far more years to reach top pay than most mainland departments. On the state's July 1, 2026 BU-11 salary schedule, the recruit range (SR-15) pays $67,752 a year and the first step of SR-17, the range this site's pay articles use for a base-rank firefighter, pays $73,272. Recent contract outcomes added smaller across-the-board raises than police received. The March 2026 arbitration award, which Honolulu approved in May 2026, has no step line in its cost items. Kauai adopted a settlement in October 2026 that continues step movement through June 30, 2029. Maui County's Council approved a settlement of the labor board cases in August 2026, and its terms are reported but not confirmed. Honolulu's Council approved the award's 3, 3, 2.5 and 2.5 percent on May 13, 2026 (Resolution 26-83 CD1), and the Honolulu Fire Commission's August 19, 2026 minutes record the department describing 3, 3, 4 and 4 percent with step increases; as of November 12, 2026 we found no Council approval of those higher figures, and no settlement for Hawaii County or the State. The articles on this site break down the figures from official records.",
   },
   {
     q: 'Why are Maui firefighters considered underpaid?',
@@ -20,7 +20,7 @@ const FAQ: FaqItem[] = [
   },
   {
     q: 'How does Hawaii firefighter pay compare to police?',
-    a: "Both firefighters and police are sworn public safety employees of the same Hawaii county and state governments, working under the same state labor law. In recent bargaining, police won 5 percent across-the-board raises each year from 2025 to 2028, about 21.6 percent compounded, plus step increases, which Hawaii Public Radio called the largest police raises in nearly two decades. The firefighter arbitration award was 3, 3, 2.5 and 2.5 percent, about 11.5 percent compounded, without step movement. An August 2026 settlement adds 1.5 percent in 2027 and 2028 and continues steps through June 30, 2029, which still leaves the firefighter raise well below the police raise.",
+    a: "Both firefighters and police are sworn public safety employees of the same Hawaii county and state governments, working under the same state labor law. In recent bargaining, police won 5 percent across-the-board raises each year from 2025 to 2028, about 21.6 percent compounded, plus step increases, which Hawaii Public Radio called the largest police raises in nearly two decades. The firefighter arbitration award was 3, 3, 2.5 and 2.5 percent, about 11.5 percent compounded, with no step line in its cost items; Honolulu approved it in May 2026. Kauai's adopted settlement (October 2026) adds 1.5 percent in 2027 and 2028, for 3, 3, 4 and 4 percent, about 14.75 percent compounded, and continues steps through June 30, 2029. Each is below the police raise.",
   },
   {
     q: 'What is HFFA Local 1463?',
@@ -28,7 +28,7 @@ const FAQ: FaqItem[] = [
   },
   {
     q: 'How many firefighters are on a fire crew, and why does it matter?',
-    a: 'NFPA 1710, a national consensus standard rather than a law, sets four on-duty firefighters as the minimum for an engine or ladder company, and five or six in higher-risk areas. Federal research cited in our crew-size article finds that five-person crews complete critical fireground tasks faster and with fewer injuries than smaller crews, which directly affects how quickly residents can be rescued. That article lays out the studies and the numbers behind them.',
+    a: 'NFPA 1710 (2020 edition), a national consensus standard rather than a law, sets four on-duty firefighters as the minimum for an engine or ladder company, and five or six in higher-risk areas. In federal experiments (NIST, 2010), four-person crews finished fireground tasks faster than two- or three-person crews, and five-person crews got water on the fire faster still, which affects how quickly residents can be rescued. NFPA has since combined 1710 into a consolidated standard, NFPA 1750 (2026), and we have not compared 1750\u2019s staffing text. Our crew-size article lays out the studies, including the older injury studies NIST reviews, and the numbers behind them.',
   },
 ]
 
