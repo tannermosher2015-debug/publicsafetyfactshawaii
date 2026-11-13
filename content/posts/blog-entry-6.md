@@ -1,6 +1,6 @@
 ---
 date: "2026-06-25"
-updated: "2026-11-12"
+updated: "2026-11-13"
 title: "Where Maui's Firefighter Vacancies Are, According to the County's Own Roster"
 slug: "maui_firefighter_vacancies_county_roster"
 seoTitle: "Maui Firefighter Vacancies: What the County Roster Shows"
@@ -58,7 +58,7 @@ masthead: "Community Education · Maui County · June 2026 · Public Safety Comp
 
 <div class="callout-dark">
   <span class="callout-label">The Piece That Does Not Show Up in the Vacancy Count</span>
-  <p>There may also be a category the three-percent figure misses. At an April 2026 commission meeting, the department said it had "unfunded some positions where we're waiting for towers to be built" but is "still holding the positions." The transcript does not say which positions or which towers, and the same department also buys and runs lifeguard towers, so these may not be firefighting positions at all. Separately, the FY2026 budget describes one of the department's 15 fire stations as "pending with unfunded positions." Unfunded positions are outside the 325 funded positions, so they cannot appear as vacancies against that number. If any of them are firefighting seats, the distance between the department as designed and the one that shows up to emergencies is wider than the vacancy line alone.</p>
+  <p>There may also be a category the three-percent figure misses. At an April 2026 commission meeting, the department said it had "unfunded some positions where we're waiting for towers to be built" but is "still holding the positions." The transcript does not say which positions or which towers, and the same meeting's budget discussion lists lifeguard towers among the department's equipment purchases, so these may not be firefighting positions at all. Separately, the FY2026 budget describes one of the department's 15 fire stations as "pending with unfunded positions." Unfunded positions are outside the 325 funded positions, so they cannot appear as vacancies against that number. If any of them are firefighting seats, the distance between the department as designed and the one that shows up to emergencies is wider than the vacancy line alone.</p>
 </div>
 
 <div class="divider">· ◆ ·</div>

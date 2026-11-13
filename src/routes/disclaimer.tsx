@@ -65,8 +65,8 @@ function DisclaimerPage() {
               provided for informational purposes only and does not constitute
               legal, financial, or labor relations advice. This site is not
               affiliated with, endorsed by, or representative of any government
-              agency, county, union, or employer. All data is drawn from publicly
-              available government records and cited sources. Readers are
+              agency, county, union, or employer. Data is drawn from publicly
+              available government records and other cited sources. Readers are
               encouraged to verify information independently.
             </p>
           </div>

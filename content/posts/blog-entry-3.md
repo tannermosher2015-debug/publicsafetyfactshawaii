@@ -1,6 +1,6 @@
 ---
 date: "2026-05-20"
-updated: "2026-11-12"
+updated: "2026-11-13"
 title: "The Federal Exemption That Costs Hawaii Firefighters Millions"
 slug: "the_federal_exemption_that_costs_hawaii_firefighters_millions"
 metaDescription: "A federal exemption lets Hawaii counties set 53-hour weeks with no overtime. At $45 an hour, that is about $378,000 over a 25-year career (our estimate)."
@@ -270,10 +270,10 @@ masthead: "Community Education · State of Hawaii · May 2026 · Public Safety C
 <ul class="article-list">
   <li>Congress created Section 7(k) in 1974 as a partial exemption that lets public employers count overtime over a longer work period, at a higher threshold. It costs employers less than the standard rule.</li>
   <li>Under 7(k), Hawaii's firefighters can be required to work up to 53-hour weeks without earning a single dollar of overtime.</li>
-  <li>The HFFA agreement schedules 72 hours per nine-day work period, a 56.0-hour average week, and sets overtime above 68 hours. That 68-hour threshold is the exact maximum federal law allows for a nine-day period.</li>
+  <li>The 2021 to 2025 HFFA agreement schedules 72 hours per nine-day work period, a 56.0-hour average week, and sets overtime above 68 hours. That 68-hour threshold is the exact maximum federal law allows for a nine-day period.</li>
   <li>That leaves roughly 16.6 straight-time hours per work period, about 12.9 a week, that would have been paid at time-and-a-half for any other worker.</li>
   <li>Over a career, the cumulative impact on a Hawaii firefighter can approach $378,000 at a single pay rate of $45 an hour.</li>
-  <li>The exemption is optional. The statewide firefighter agreement, which covers all four counties, sets the threshold at the 7(k) maximum.</li>
+  <li>The exemption is optional. The 2021 to 2025 statewide firefighter agreement, which covers all four counties, sets the threshold at the 7(k) maximum.</li>
   <li>Adopting a 24/72 schedule would substantially reduce firefighters' exposure to the 7(k) gap, even without eliminating the exemption.</li>
   <li>Both decisions - whether to use 7(k), and which schedule to assign - are made by the employers, not federal law.</li>
 </ul>
@@ -292,7 +292,7 @@ masthead: "Community Education · State of Hawaii · May 2026 · Public Safety C
   <ul>
     <li>Fair Labor Standards Act, 29 U.S.C. § 207(k) - Section 7(k) exemption text (the statutory basis for the firefighter overtime exemption)</li>
     <li>Fair Labor Standards Act, 29 U.S.C. § 203(y) - Definition of "employee in fire protection activities," including paramedics and EMTs cross-trained in fire suppression</li>
-    <li>29 C.F.R. Part 553, Subpart C (§§ 553.200 to 553.223) - DOL regulations governing the full application of the 7(k) exemption to public safety employees, including work period rules and overtime thresholds</li>
+    <li>29 C.F.R. Part 553, Subpart C (§§ 553.200 to 553.233) - DOL regulations governing the full application of the 7(k) exemption to public safety employees, including work period rules and overtime thresholds</li>
     <li>29 C.F.R. § 553.230 - Maximum hours standards for fire protection and law enforcement work periods of 7 to 28 days (212 hours for 28 days; 53 for 7 days; 68 for 9 days)</li>
     <li>29 C.F.R. § 553.201 - Describes Section 7(k) as a partial overtime pay exemption for fire protection and law enforcement personnel employed by public agencies. The statute frames it as a condition under which no public agency "shall be deemed to have violated" the overtime requirement.</li>
     <li>29 C.F.R. § 553.32 - "Other FLSA exemptions" for public agency employees; lists Section 7(k) among them</li>

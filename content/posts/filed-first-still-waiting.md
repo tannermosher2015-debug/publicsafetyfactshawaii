@@ -1,6 +1,6 @@
 ---
 date: "2026-08-12"
-updated: "2026-11-12"
+updated: "2026-11-13"
 title: "Filed First, Still Waiting"
 titleHtml: "Filed <em>First</em>, Still Waiting"
 slug: "hawaii_deputy_sheriff_docare_contract_unit_14"
@@ -71,7 +71,7 @@ masthead: "Community Education · State Law Enforcement · Public Safety Compens
 
 <p class="table-note">Case numbers and filing dates from Appendix 5, "Open HRS Chapter 89 Cases," in the Labor Relations Board's fiscal year 2024-2025 annual report. Award dates for the other three units are from our own earlier reporting on each.</p>
 
-<p>To be exact about the order, going by those filing dates: the police filed first (October 17, 2024), then the firefighters (November 18, 2024), then the ocean safety officers (January 28, 2025), and Unit 14 last (February 3, 2025). What sets Unit 14 apart is that it filed nearly five months before its own contract ran out, and that it is the only one of the four still without an award.</p>
+<p>To be exact about the order, going by those filing dates: the police filed first (October 17, 2024), then the firefighters (November 18, 2024), then the ocean safety officers (January 28, 2025), and Unit 14 last (February 3, 2025). All four contracts ran out on June 30, 2025, so every one of these units filed months before its contract expired. What sets Unit 14 apart is that it is the only one of the four still without an award.</p>
 
 <p>Every case in that table was still open when the fiscal year closed on June 30, 2025. Three have since produced an award. As of November 12, 2026, we can find no award for Unit 14.</p>
 
@@ -167,7 +167,7 @@ masthead: "Community Education · State Law Enforcement · Public Safety Compens
 
 <div class="data-callout">
   <div class="callout-label">Update, November 12, 2026</div>
-  <p>The Honolulu Star-Advertiser reported on November 3 that HGEA and the state are at impasse on the deputies' new contract and that an arbitration hearing is scheduled for December 14 to 18. The same report says the state Department of Human Resources Development plans to reclassify about 60 percent of deputies, with an 8 percent raise, while deputies assigned to courthouses would keep the title but not the raise. HGEA opposes the plan and says the state should negotiate a raise for all deputies. We could not find an award, a published Unit 14 salary schedule after July 2024, or any legislative action on H.B. 2273 beyond April 23.</p>
+  <p>The Honolulu Star-Advertiser reported on November 3 that HGEA and the state are at impasse on the deputies' new contract and that an arbitration hearing is scheduled for December 14 to 18. The same report says the state Department of Human Resources Development plans to reclassify about 60 percent of the state's sheriff's deputies into a new title with a pay bump, while deputies assigned to courthouses would keep the title but not the raise. The report attributes the 8 percent figure to a petition against the plan, not to the state. HGEA opposes the plan and says the state should negotiate a raise for all deputies. We could not find an award, a published Unit 14 salary schedule after July 2024, or any legislative action on H.B. 2273 beyond April 23.</p>
 </div>
 
 <div class="divider">· ◆ ·</div>

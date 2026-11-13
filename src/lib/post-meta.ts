@@ -87,7 +87,7 @@ export const POST_META: Record<string, PostMeta> = {
   behind_every_siren: {
     topic: 'Recognition',
     stat: '$47K',
-    statLabel: 'where an Account Clerk III, one of the department\'s support jobs, starts on the Maui County pay grade (SR-13)',
+    statLabel: 'where an account clerk (Maui County pay grade SR-13) starts, before Hawaii\'s cost of living',
     photo: 'behind-every-siren.jpg',
     alt: 'A dispatcher in a headset works a bank of screens in a National Park Service emergency dispatch center',
   },

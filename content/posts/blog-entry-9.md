@@ -1,17 +1,17 @@
 ---
 date: "2026-05-15"
-updated: "2026-11-12"
+updated: "2026-11-13"
 title: "The Family Behind the Badge"
 slug: "the_family_behind_the_firefighter_badge"
 seoTitle: "The Family Cost of a Firefighter's Schedule"
 metaDescription: "A firefighter on 24-hour shifts is away from home 1 day in 3. The families who carry the household, and what Hawaii's firefighter pay does to them."
-summary: "For every firefighter on a 24-hour shift, someone at home is running the household alone. They never get a title, a line item, or a place in a contract. They are not behind the scenes. They are the story."
+summary: "For every firefighter on a 24-hour shift, someone at home is running the household alone. They never get a title, a line item, or a say in the contract. They are not behind the scenes. They are the story."
 categories:
   - Recognition
   - Hawaii
 image: placeholder.png
 kicker: "The Human Cost Behind the Badge"
-subtitle: "For every firefighter on a 24-hour shift, someone at home is running the household alone. They never get a title, a line item, or a place in a contract. They are not behind the scenes. They are the story."
+subtitle: "For every firefighter on a 24-hour shift, someone at home is running the household alone. They never get a title, a line item, or a say in the contract. They are not behind the scenes. They are the story."
 byline: "PublicSafetyFactsHawaii · Public Safety Compensation Series"
 masthead: "Community Education · State of Hawaii · May 2026 · Public Safety Compensation Series"
 ---
@@ -41,7 +41,7 @@ masthead: "Community Education · State of Hawaii · May 2026 · Public Safety C
   </div>
   <div class="stat-box">
     <div class="stat-num">Little</div>
-    <div class="stat-label">in the contract for the partner<br>at home beyond health coverage<br>and funeral leave</div>
+    <div class="stat-label">in the contract for the partner<br>at home beyond health coverage<br>and leave if a spouse dies</div>
   </div>
 </div>
 

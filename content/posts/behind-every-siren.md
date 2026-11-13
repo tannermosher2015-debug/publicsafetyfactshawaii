@@ -1,6 +1,6 @@
 ---
 date: "2026-07-07"
-updated: "2026-11-12"
+updated: "2026-11-13"
 title: "Behind Every Siren"
 titleHtml: "Behind Every <em>Siren</em>"
 slug: "behind_every_siren"
@@ -77,7 +77,7 @@ masthead: "Community Education · Recognition · Public Safety"
 <div class="sources">
   <h3>Primary sources</h3>
   <ul>
-    <li><strong>Job classifications and salary ranges.</strong> County of Maui job postings list Account Clerk III at salary range SR-13; the postings we opened for that class do not state a salary. Other Maui SR-13 clerk postings (for example Human Resource Clerk II, 2026) list a starting rate of $3,900 a month (SR-13-C), which matches Step C of SR-13 on the State of Hawaii Department of Human Resources Development Bargaining Unit 03 salary schedule effective July 1, 2026 ($46,800 a year; the schedule runs to $69,216 at Step M). We therefore use $46,800 as the starting rate for an account clerk; that is an inference from the grade and the matching schedule, not a posted figure for this class. For comparison, the state classifies Account Clerk III lower, at SR-11 ($43,272 at Step C), and Senior Clerk is SR-10 ($41,652), so some support classifications start lower.</li>
+    <li><strong>Job classifications and salary ranges.</strong> County of Maui job postings list Account Clerk III at salary range SR-13. The county's own December 2023 posting for the class (closed April 3, 2025) lists $3,768 a month, which we read as an earlier rate, and its January 2026 posting for the class states no salary. Maui's postings for other SR-13 clerk jobs list $3,900 a month: Departmental Personnel Clerk (opened November 25, 2025) and Human Resource Clerk II (posted May 11, 2026, from $3,900, SR-13-C). The $3,900 matches Step C of SR-13 on the State of Hawaii Department of Human Resources Development Bargaining Unit 03 salary schedule effective July 1, 2026 ($46,800 a year; the schedule runs to $69,216 at Step M). We therefore use $46,800 as the starting rate for an account clerk; that is an inference from the grade and the matching schedule, not a posted figure for this class. For comparison, the state classifies Account Clerk III lower, at SR-11 ($43,272 at Step C), and Senior Clerk is SR-10 ($41,652), so some support classifications start lower.</li>
     <li><strong>Cost-of-living adjustment.</strong> C2ER/MERIC Cost of Living Index, Hawaii statewide composite (housing-inclusive; 186.0 in the third quarter of 2026) and BEA Regional Price Parities, Hawaii all-items (110.0 for 2024, the latest year; 109.7 for 2023; federal basis). A $46,800 salary equals roughly $25,200 to $42,600 in mainland buying power on those two measures. BEA's Kahului-Wailuku-Lahaina parity (109.4 for 2024) gives about $42,800.</li>
     <li><strong>Confidential, excluded status.</strong> Hawaii Revised Statutes section 89-6(f)(5) excludes from collective bargaining any "individual concerned with confidential matters affecting employee-employer relations." Section 89C-2(4) provides that adjustments for excluded employees under the same classification systems "shall be not less than those provided under collective bargaining agreements for employees hired on a comparable basis."</li>
   </ul>

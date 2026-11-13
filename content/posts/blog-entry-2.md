@@ -1,6 +1,6 @@
 ---
 date: "2026-05-15"
-updated: "2026-11-12"
+updated: "2026-11-13"
 title: "The Distance Between Recognition and Compensation"
 slug: "recognition_without_compensation_is_just_words"
 seoTitle: "Hawaii Firefighter Pay: Recognition vs. the Contract"
@@ -32,7 +32,7 @@ masthead: "Community Education · State of Hawaii · May 2026 · Public Safety C
 
 <p>But there is something the proclamations did not say. <strong>Many firefighters say morale across Hawaii's fire departments is low.</strong> Not because of the training. Not because of the equipment. Not because of any wavering in the commitment to these communities. They say it is low because for decades the profession has been undervalued, and across Hawaii the gap between what firefighters earn and what it costs to live here has become impossible to ignore.</p>
 
-<p>Hawaii's firefighters already spend roughly a third of their time on shift, away from their families: the contract schedules 72 hours in every nine-day work period, a 56-hour average week out of 168. And when they come home, some work second jobs to keep up with the cost of living. That is the reality behind the uniform, on every island, in every county, and it is carried as much by the families at home as by the firefighters themselves. A proclamation does not change that reality. The people who carry it have their own article: <a href="/posts/the_family_behind_the_firefighter_badge">The Family Behind the Badge</a>.</p>
+<p>Hawaii's firefighters already spend roughly a third of their time on shift, away from their families: the 2021 to 2025 contract schedules 72 hours in every nine-day work period, a 56-hour average week out of 168. That is the reality behind the uniform, on every island, in every county, and it is carried as much by the families at home as by the firefighters themselves. A proclamation does not change that reality. The people who carry it have their own article: <a href="/posts/the_family_behind_the_firefighter_badge">The Family Behind the Badge</a>.</p>
 
 <div class="pull-quote">
   <p>A proclamation honors the work. A contract sustains the family. Firefighters and their families are asking for both.</p>

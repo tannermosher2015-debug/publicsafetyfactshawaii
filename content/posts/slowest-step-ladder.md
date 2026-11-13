@@ -1,6 +1,6 @@
 ---
 date: "2026-07-13"
-updated: "2026-11-12"
+updated: "2026-11-13"
 title: "The Slowest Step Ladder in the Nation"
 titleHtml: "The Slowest Step Ladder <em>in the Nation</em>"
 slug: "the_slowest_firefighter_step_ladder_in_the_nation"
@@ -124,7 +124,7 @@ masthead: "Community Education · Firefighter Pay Progression · Public Safety"
       <tr><td class="center">37</td><td class="bold">Wisconsin - Milwaukee</td><td class="center">5.3</td><td class="center">8</td><td class="center">23.0%</td></tr>
     </tbody>
   </table>
-  <p class="table-note">Nine states publish no per-step dollar table and are excluded rather than estimated (GA, LA, MS, MT, NC, ND, NH, NM, VA). Los Angeles (salary ranges, not steps) and Charleston, WV (a 31-tier micro-longevity table, not a step ladder) are excluded as non-comparable. "Base growth per year" is the total entry-to-top percentage raise divided by the years to the top step.</p>
+  <p class="table-note">Nine states publish no per-step dollar table and are excluded rather than estimated (GA, LA, MS, MT, NC, ND, NH, NM, VA). Los Angeles (salary ranges, not steps) and Charleston, WV (a 31-tier micro-longevity table, not a step ladder) are excluded as non-comparable. "Base growth per year" is the total entry-to-top percentage raise divided by the years to the top step. FDNY's growth rate is uncertain: its recruiting page is inconsistent about whether the top figure includes overtime and holiday pay (details under Primary sources below).</p>
 </div>
 
 <h2>"That's longevity pay, not step movement"</h2>
