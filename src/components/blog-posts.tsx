@@ -225,7 +225,8 @@ export default function BlogPosts({
 
       <SiteHeader />
 
-      <main id="main">
+      {/* A div, not <main>: __root.tsx already renders the page's <main>. */}
+      <div id="main">
         {showFeatured && (
           <section className="psf-hook-band" aria-label="What this site is about">
             <p className="psf-hook">
@@ -397,7 +398,8 @@ export default function BlogPosts({
             <div className="psf-cta-stat">
               <span className="psf-cta-num">5</span>
               <span className="psf-cta-cap">
-                firefighters per crew, the federal NFPA&nbsp;1710 benchmark
+                firefighters per crew where federal research finds efficiency
+                peaks; NFPA&nbsp;1710 sets four as the minimum
               </span>
             </div>
           </Link>
@@ -432,7 +434,7 @@ export default function BlogPosts({
             </div>
           </section>
         )}
-      </main>
+      </div>
 
       <SiteFooter />
     </>

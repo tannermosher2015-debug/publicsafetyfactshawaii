@@ -71,7 +71,7 @@ function DisclaimerPage() {
             </p>
           </div>
 
-          <div className="divider">— ◆ —</div>
+          <div className="divider" aria-hidden="true">· ◆ ·</div>
 
           <h2>Independence</h2>
 
@@ -83,7 +83,7 @@ function DisclaimerPage() {
 
           <ul className="article-list">
             <li>
-              The Hawaii Firefighters Association (HFFA) or any local affiliate
+              The Hawaii Fire Fighters Association (HFFA) or any local affiliate
             </li>
             <li>The International Association of Fire Fighters (IAFF)</li>
             <li>The State of Hawaii or any Hawaii county government</li>
@@ -95,10 +95,10 @@ function DisclaimerPage() {
 
           <p>
             Content published here reflects independent research and community
-            education — not the official position of any organization.
+            education, not the official position of any organization.
           </p>
 
-          <div className="divider">— ◆ —</div>
+          <div className="divider" aria-hidden="true">· ◆ ·</div>
 
           <h2>Informational Purpose Only</h2>
 
@@ -106,7 +106,7 @@ function DisclaimerPage() {
             Nothing on this site constitutes legal advice, labor relations
             advice, financial advice, or professional guidance of any kind.
             Articles, data, and analysis are published to inform public
-            understanding — not to substitute for qualified professional counsel.
+            understanding, not to substitute for qualified professional counsel.
           </p>
 
           <p>
@@ -115,23 +115,24 @@ function DisclaimerPage() {
             financial advisor.
           </p>
 
-          <div className="divider">— ◆ —</div>
+          <div className="divider" aria-hidden="true">· ◆ ·</div>
 
           <h2>Data &amp; Accuracy</h2>
 
           <p>
-            All factual claims on this site are drawn from publicly available
+            Factual claims on this site are drawn from publicly available
             government records, federal statutes, official agency publications,
-            court decisions, and other cited primary sources. Each article
-            includes a sources and references section identifying the basis for
-            specific claims.
+            court decisions, and other cited sources. Where an article relies on
+            someone with direct knowledge instead of a published record, it says
+            so. Each article includes a sources and references section
+            identifying the basis for specific claims.
           </p>
 
           <p>
             Dollar impact figures, wage estimates, and career projections are
             mathematical estimates based on stated assumptions. Individual
             outcomes will vary based on actual hours worked, pay rate, schedule,
-            and career length. These figures are illustrative — not guarantees or
+            and career length. These figures are illustrative, not guarantees or
             certifications of any specific amount owed or earned.
           </p>
 
@@ -142,7 +143,7 @@ function DisclaimerPage() {
             </p>
           </div>
 
-          <div className="divider">— ◆ —</div>
+          <div className="divider" aria-hidden="true">· ◆ ·</div>
 
           <h2>No Endorsement</h2>
 
@@ -153,7 +154,7 @@ function DisclaimerPage() {
             verification purposes only.
           </p>
 
-          <div className="divider">— ◆ —</div>
+          <div className="divider" aria-hidden="true">· ◆ ·</div>
 
           <h2>Contact</h2>
 

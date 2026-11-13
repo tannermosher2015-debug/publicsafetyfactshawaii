@@ -8,8 +8,8 @@ import { fmtDate } from '@/lib/fmt-date'
 import { SITE_NAME, SITE_URL } from '@/lib/site'
 
 // Every figure on this page is the headline stat of a published article, read
-// straight from POST_META. Nothing is restated by hand, so the page cannot drift
-// from the articles that source it, and each row links to its own sourcing.
+// straight from POST_META, so the page cannot drift from the chips on the cards.
+// Keep each chip in line with its article body: this page cannot check that.
 type Row = {
   slug: string
   topic: string
@@ -37,7 +37,7 @@ function buildRows(): Row[] {
 }
 
 const DESCRIPTION =
-  'Every headline figure in one place: firefighter and ocean safety pay, vacancies, overtime and staffing benchmarks, each linked to its public record.'
+  'The headline figure from each article: firefighter and ocean safety pay, vacancies, overtime and staffing benchmarks, each linked to its source article.'
 
 export const Route = createFileRoute('/numbers')({
   head: () => ({
@@ -78,9 +78,10 @@ function NumbersPage() {
         <div className="kicker">Reference · PublicSafetyFactsHawaii</div>
         <h1>By the Numbers</h1>
         <p className="deck">
-          Every figure this site has published, in one place. Each one links to
+          The headline figure from each article, in one place. Each one links to
           the article that shows the record it came from and how it was
-          calculated. Nothing here is an estimate of ours.
+          calculated. Some are ratios or percentages worked out from those
+          records, and the article says which.
         </p>
         <div className="byline">
           {currentAsOf
@@ -130,9 +131,8 @@ function NumbersPage() {
         ))}
 
         <p className="psf-numbers-foot">
-          Figures are updated when a new public record changes them, and the date
-          on each row is the last time that article was checked against its
-          source. See{' '}
+          The date on each row is when that article was published or last
+          updated. See{' '}
           <Link to="/how-we-source">how we source this material</Link>.
         </p>
       </div>

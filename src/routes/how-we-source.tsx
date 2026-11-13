@@ -11,7 +11,7 @@ export const Route = createFileRoute('/how-we-source')({
       {
         name: 'description',
         content:
-          'How we source our facts: every claim traces to a public record, dollar scenarios are labeled estimates, and each article cites where to verify it.',
+          'How we source our facts: figures trace to public records, anything else is labeled, dollar scenarios are estimates, and each article cites where to verify it.',
       },
       { property: 'og:type', content: 'website' },
       { property: 'og:url', content: `${SITE_URL}/how-we-source` },
@@ -50,7 +50,8 @@ function HowWeSourcePage() {
         <h1>How We Source This</h1>
         <p className="deck">
           The whole point of this site is that you should not have to take our
-          word for it. Every claim traces to a public record you can check.
+          word for it. Every figure traces to a public record you can check, or
+          the article says plainly that it does not.
         </p>
         <div className="byline">
           PublicSafetyFactsHawaii · publicsafetyfactshawaii.org

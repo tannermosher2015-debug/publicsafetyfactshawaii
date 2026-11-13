@@ -1,6 +1,6 @@
 ---
 date: "2026-07-13"
-updated: "2026-09-10"
+updated: "2026-11-12"
 title: "The Slowest Step Ladder in the Nation"
 titleHtml: "The Slowest Step Ladder <em>in the Nation</em>"
 slug: "the_slowest_firefighter_step_ladder_in_the_nation"
@@ -11,12 +11,12 @@ categories:
   - Hawaii
 image: placeholder.png
 kicker: "Step-Pay Data"
-subtitle: "No firefighter in the country waits longer to reach the top of the base pay scale. Across a 50-state primary-source survey of published schedules, Hawaii's is the slowest climb of them all. Here is the data, ranked."
+subtitle: "No firefighter in our survey waits longer to reach the top of the base pay scale. Across a 50-state primary-source survey of published schedules, Hawaii's is the slowest climb of them all. Here is the data, ranked."
 byline: "Based on a 50-State Primary-Source Survey of Firefighter Step-Pay Schedules"
 masthead: "Community Education · Firefighter Pay Progression · Public Safety"
 ---
 
-<p class="lead-p">Hawaii's fire departments climb the slowest step ladder in the nation. A firefighter here signs up knowing the work: the calls in the middle of the night, the shifts away from home, the risk that comes with running toward what the rest of us run from. What they do not always see, on the day they are hired, is the quieter number the job hands them. The pay schedule already spells out how long the climb to the top of the base rank will take, and in Hawaii that climb takes twenty-eight years, longer than in any other department in the country that publishes a comparable pay ladder.</p>
+<p class="lead-p">Hawaii's fire departments climb the slowest step ladder in the nation. A firefighter here signs up knowing the work: the calls in the middle of the night, the shifts away from home, the risk that comes with running toward what the rest of us run from. What they do not always see, on the day they are hired, is the quieter number the job hands them. The pay schedule already spells out how long the climb to the top of the base rank will take, and in Hawaii that climb takes twenty-eight years, longer than in any other department in our survey that publishes a comparable pay ladder.</p>
 
 <div class="stat-row">
   <div class="stat-box featured">
@@ -37,11 +37,11 @@ masthead: "Community Education · Firefighter Pay Progression · Public Safety"
 
 <p>A base-rank Hawaii firefighter (HFFA Bargaining Unit 11, salary range SR-17) reaches the top step of the pay scale after <strong>28 years</strong>. Across a 50-state survey built entirely from public pay schedules, of the <strong>37 U.S. career departments that use a conventional step ladder</strong>, that is the <strong>longest timeline of the 37</strong>.</p>
 
-<p>There is a second way to measure the same thing, one that needs no cost-of-living assumption at all: annualized base-pay growth, the total raise from entry to top divided by the years it takes to get there. On that measure Hawaii grows at just <strong>1.5% a year</strong>, again the <strong>lowest of all 37</strong>, and less than a quarter of the survey median of about 6.8% a year. The raises themselves are ordinary, around 4% per step. The problem is that they land only about <strong>once every three years</strong>. This finding rests on published pay schedules alone.</p>
+<p>There is a second way to measure the same thing, one that needs no cost-of-living assumption at all: annualized base-pay growth, the total raise from entry to top divided by the years it takes to get there. On that measure Hawaii grows at just <strong>1.5% a year</strong>, again the <strong>lowest of all 37</strong>, and less than a quarter of the survey median of about 6.7% a year. The raises themselves are ordinary, around 4% per step. The problem is that they land only about <strong>once every three years</strong>. This finding rests on published pay schedules alone.</p>
 
 <h2>Twenty-eight years to the top</h2>
 
-<p>The clearest way to see it is to line up years to the top step. Even Boston, the next-slowest department in the country, reaches its top step three years sooner. The typical surveyed department gets there in about a quarter of the time.</p>
+<p>The clearest way to see it is to line up years to the top step. Even Boston and Chicago, tied as the next-slowest departments in the survey, reach their top step three years sooner. The typical surveyed department gets there in about a quarter of the time.</p>
 
 <div class="timeline-section">
   <div class="bar-row">
@@ -50,6 +50,10 @@ masthead: "Community Education · Firefighter Pay Progression · Public Safety"
   </div>
   <div class="bar-row">
     <div class="bar-name">Boston, MA</div>
+    <div class="bar-track"><div class="bar-fill" style="width:89%;background:#1A3A6B">25.0 yrs</div></div>
+  </div>
+  <div class="bar-row">
+    <div class="bar-name">Chicago, IL</div>
     <div class="bar-track"><div class="bar-fill" style="width:89%;background:#1A3A6B">25.0 yrs</div></div>
   </div>
   <div class="bar-row">
@@ -83,9 +87,9 @@ masthead: "Community Education · Firefighter Pay Progression · Public Safety"
     <tbody>
       <tr><td class="center highlight bold">1</td><td class="bold highlight">Hawaii - HFFA BU-11 (SR-17)</td><td class="center highlight gold">28.0</td><td class="center highlight">10</td><td class="center highlight gold">1.5%</td></tr>
       <tr><td class="center">2</td><td class="bold">Massachusetts - Boston</td><td class="center">25.0</td><td class="center">8</td><td class="center">2.1%</td></tr>
-      <tr><td class="center">3</td><td class="bold">Maine - Portland</td><td class="center">20.0</td><td class="center">7</td><td class="center">2.3%</td></tr>
-      <tr><td class="center">4</td><td class="bold">Iowa - Des Moines</td><td class="center">10.0</td><td class="center">11</td><td class="center">2.4%</td></tr>
-      <tr><td class="center">5</td><td class="bold">Tennessee - Nashville</td><td class="center">17.0</td><td class="center">18</td><td class="center">2.4%</td></tr>
+      <tr><td class="center">3</td><td class="bold">Tennessee - Nashville</td><td class="center">14.0</td><td class="center">15</td><td class="center">2.3%</td></tr>
+      <tr><td class="center">4</td><td class="bold">Maine - Portland</td><td class="center">20.0</td><td class="center">7</td><td class="center">2.3%</td></tr>
+      <tr><td class="center">5</td><td class="bold">Iowa - Des Moines</td><td class="center">10.0</td><td class="center">11</td><td class="center">2.4%</td></tr>
       <tr><td class="center">6</td><td class="bold">Kentucky - Louisville</td><td class="center">5.0</td><td class="center">6</td><td class="center">2.9%</td></tr>
       <tr><td class="center">7</td><td class="bold">South Carolina - Charleston</td><td class="center">3.0</td><td class="center">4</td><td class="center">2.9%</td></tr>
       <tr><td class="center">8</td><td class="bold">Florida - Jacksonville</td><td class="center">17.0</td><td class="center">13</td><td class="center">3.1%</td></tr>
@@ -94,26 +98,26 @@ masthead: "Community Education · Firefighter Pay Progression · Public Safety"
       <tr><td class="center">11</td><td class="bold">South Dakota - Sioux Falls</td><td class="center">9.0</td><td class="center">8</td><td class="center">3.9%</td></tr>
       <tr><td class="center">12</td><td class="bold">Texas - Houston</td><td class="center">8.0</td><td class="center">6</td><td class="center">3.9%</td></tr>
       <tr><td class="center">13</td><td class="bold">Utah - Salt Lake City</td><td class="center">10.0</td><td class="center">6</td><td class="center">4.1%</td></tr>
-      <tr><td class="center">14</td><td class="bold">Wyoming - Cheyenne</td><td class="center">5.0</td><td class="center">5</td><td class="center">4.4%</td></tr>
-      <tr><td class="center">15</td><td class="bold">Oklahoma - Oklahoma City</td><td class="center">9.0</td><td class="center">10</td><td class="center">5.1%</td></tr>
-      <tr><td class="center">16</td><td class="bold">Alabama - Birmingham</td><td class="center">9.0</td><td class="center">10</td><td class="center">6.1%</td></tr>
-      <tr><td class="center">17</td><td class="bold">Nebraska - Omaha</td><td class="center">6.5</td><td class="center">8</td><td class="center">6.2%</td></tr>
-      <tr><td class="center">18</td><td class="bold">Connecticut - Westport</td><td class="center">7.0</td><td class="center">7</td><td class="center">6.7%</td></tr>
-      <tr><td class="center">19</td><td class="bold">Missouri - Springfield</td><td class="center">8.0</td><td class="center">9</td><td class="center">6.9%</td></tr>
-      <tr><td class="center">20</td><td class="bold">Washington - Seattle</td><td class="center">3.5</td><td class="center">5</td><td class="center">7.1%</td></tr>
-      <tr><td class="center">21</td><td class="bold">Minnesota - Minneapolis</td><td class="center">3.0</td><td class="center">6</td><td class="center">7.2%</td></tr>
+      <tr><td class="center">14</td><td class="bold">Minnesota - Minneapolis</td><td class="center">5.0</td><td class="center">6</td><td class="center">4.3%</td></tr>
+      <tr><td class="center">15</td><td class="bold">Wyoming - Cheyenne</td><td class="center">5.0</td><td class="center">5</td><td class="center">4.4%</td></tr>
+      <tr><td class="center">16</td><td class="bold">Oklahoma - Oklahoma City</td><td class="center">9.0</td><td class="center">10</td><td class="center">5.1%</td></tr>
+      <tr><td class="center">17</td><td class="bold">Alabama - Birmingham</td><td class="center">9.0</td><td class="center">10</td><td class="center">6.1%</td></tr>
+      <tr><td class="center">18</td><td class="bold">Nebraska - Omaha</td><td class="center">6.5</td><td class="center">8</td><td class="center">6.2%</td></tr>
+      <tr><td class="center">19</td><td class="bold">Connecticut - Westport</td><td class="center">7.0</td><td class="center">7</td><td class="center">6.7%</td></tr>
+      <tr><td class="center">20</td><td class="bold">Missouri - Springfield</td><td class="center">8.0</td><td class="center">9</td><td class="center">6.9%</td></tr>
+      <tr><td class="center">21</td><td class="bold">Washington - Seattle</td><td class="center">3.5</td><td class="center">5</td><td class="center">7.1%</td></tr>
       <tr><td class="center">22</td><td class="bold">Arizona - Phoenix</td><td class="center">16.0</td><td class="center">17</td><td class="center">7.4%</td></tr>
       <tr><td class="center">23</td><td class="bold">Nevada - Las Vegas</td><td class="center">9.0</td><td class="center">11</td><td class="center">7.4%</td></tr>
       <tr><td class="center">24</td><td class="bold">Pennsylvania - Philadelphia</td><td class="center">5.0</td><td class="center">6</td><td class="center">7.8%</td></tr>
-      <tr><td class="center">25</td><td class="bold">Vermont - Burlington</td><td class="center">6.0</td><td class="center">16</td><td class="center">8.8%</td></tr>
-      <tr><td class="center">26</td><td class="bold">Arkansas - Little Rock</td><td class="center">5.0</td><td class="center">6</td><td class="center">9.2%</td></tr>
-      <tr><td class="center">27</td><td class="bold">New York - FDNY</td><td class="center">5.5</td><td class="center">6</td><td class="center">10.5%</td></tr>
+      <tr><td class="center">25</td><td class="bold">Oregon - Portland</td><td class="center">4.0</td><td class="center">5</td><td class="center">8.2%</td></tr>
+      <tr><td class="center">26</td><td class="bold">Vermont - Burlington</td><td class="center">6.0</td><td class="center">16</td><td class="center">8.8%</td></tr>
+      <tr><td class="center">27</td><td class="bold">Arkansas - Little Rock</td><td class="center">5.0</td><td class="center">6</td><td class="center">9.2%</td></tr>
       <tr><td class="center">28</td><td class="bold">Rhode Island - Providence</td><td class="center">5.0</td><td class="center">3</td><td class="center">10.5%</td></tr>
       <tr><td class="center">29</td><td class="bold">Maryland - Baltimore</td><td class="center">5.0</td><td class="center">6</td><td class="center">11.5%</td></tr>
       <tr><td class="center">30</td><td class="bold">New Jersey - Newark</td><td class="center">9.0</td><td class="center">7</td><td class="center">14.1%</td></tr>
       <tr><td class="center">31</td><td class="bold">Michigan - Detroit</td><td class="center">4.0</td><td class="center">3</td><td class="center">14.7%</td></tr>
       <tr><td class="center">32</td><td class="bold">Ohio - Columbus</td><td class="center">4.0</td><td class="center">5</td><td class="center">15.1%</td></tr>
-      <tr><td class="center">33</td><td class="bold">Oregon - Portland</td><td class="center">5.0</td><td class="center">7</td><td class="center">16.1%</td></tr>
+      <tr><td class="center">33</td><td class="bold">New York - FDNY</td><td class="center">5.5</td><td class="center">6</td><td class="center">17.1%</td></tr>
       <tr><td class="center">34</td><td class="bold">Colorado - Denver</td><td class="center">2.75</td><td class="center">4</td><td class="center">19.6%</td></tr>
       <tr><td class="center">35</td><td class="bold">Indiana - Indianapolis</td><td class="center">3.0</td><td class="center">3</td><td class="center">20.7%</td></tr>
       <tr><td class="center">36</td><td class="bold">Alaska - Anchorage</td><td class="center">3.0</td><td class="center">6</td><td class="center">20.8%</td></tr>
@@ -125,7 +129,7 @@ masthead: "Community Education · Firefighter Pay Progression · Public Safety"
 
 <h2>"That's longevity pay, not step movement"</h2>
 
-<p>The natural objection is that the 28-year figure includes longevity steps, so it is not a fair step-ladder comparison. The numbers do not support the objection. Hawaii's ladder is four merit steps (E through H) followed by six longevity steps (L1 through L6). <strong>Count only the four merit steps and ignore all six longevity steps</strong>, and a Hawaii firefighter still does not reach the top merit step until roughly <strong>year 10 to 13</strong>. That is slower than the entire conventional ladder of nearly every peer department, which tops out in 2.75 to 9 years.</p>
+<p>The natural objection is that the 28-year figure includes longevity steps, so it is not a fair step-ladder comparison. The numbers do not support the objection. Hawaii's ladder is four merit steps (E through H) followed by six longevity steps (L1 through L6). <strong>Count only the four merit steps and ignore all six longevity steps</strong>, and a Hawaii firefighter still does not reach the top merit step (step H) until <strong>year 10</strong>, and stays on it until year 13. That is slower than the entire conventional ladder of most peer departments: 27 of the other 36 surveyed ladders top out in under 10 years, and the fastest examples are below.</p>
 
 <div class="table-wrap">
   <div class="table-label">How long a conventional ladder takes to top out</div>
@@ -145,7 +149,7 @@ masthead: "Community Education · Firefighter Pay Progression · Public Safety"
       <tr><td class="bold">San Jose, CA</td><td class="center">7.0</td></tr>
       <tr><td class="bold">Houston, TX</td><td class="center">8.0</td></tr>
       <tr><td class="bold">Las Vegas, NV</td><td class="center">9.0</td></tr>
-      <tr><td class="bold highlight">Hawaii, merit steps only</td><td class="center highlight gold">10 to 13</td></tr>
+      <tr><td class="bold highlight">Hawaii, merit steps only</td><td class="center highlight gold">10</td></tr>
       <tr><td class="bold highlight">Hawaii, full ladder</td><td class="center highlight gold">28</td></tr>
     </tbody>
   </table>
@@ -168,7 +172,7 @@ masthead: "Community Education · Firefighter Pay Progression · Public Safety"
 
 <div class="callout-dark">
   <span class="callout-label">What the schedule decides</span>
-  <p>Two firefighters hired the same year, one in Hawaii and one in the median department, doing the same job: the same calls, the same risk, the same holidays away from home. One reaches the top of the base rank in about six years. The other is still climbing more than two decades later. Nothing about the work explains the gap. It is written into the pay schedule.</p>
+  <p>Two firefighters hired the same year, one in Hawaii and one in the median department, doing the same job: the same calls, the same risk, the same holidays away from home. One reaches the top of the base rank in about six and a half years. The other is still climbing more than two decades later. Nothing about the work explains the gap. It is written into the pay schedule.</p>
 </div>
 
 <h2>Where this comes from</h2>
@@ -176,8 +180,8 @@ masthead: "Community Education · Firefighter Pay Progression · Public Safety"
 <div class="sources">
   <h3>Primary sources</h3>
   <ul>
-    <li><strong>Hawaii firefighter schedule.</strong> State of Hawaii Department of Human Resources Development, Bargaining Unit 11 salary schedule, range SR-17, effective July 1, 2024 ($69,060 at entry to $98,328 at step L6), and the 2021 to 2025 HFFA collective bargaining agreement, section 32-A(O). The current post-adjustment schedule (a 3% across-the-board wage adjustment effective July 1, 2025) runs 3% higher, $71,136 to $101,280, with an identical step count, band width, and 28-year timeline, so the ranking and every finding here are unchanged.</li>
-    <li><strong>Peer departments.</strong> Each peer figure is drawn from that department's own primary schedule, its collective bargaining agreement, pay ordinance, or official salary table. Thirty-seven departments publish a usable conventional step ladder and are ranked here. The full 50-state dataset and per-department sources are available on request.</li>
+    <li><strong>Hawaii firefighter schedule.</strong> State of Hawaii Department of Human Resources Development, Bargaining Unit 11 salary schedule, range SR-17, effective July 1, 2024 ($69,060 at entry to $98,328 at step L6), and the 2021 to 2025 HFFA collective bargaining agreement, section 32-A(O). The schedule in force since July 1, 2025 (a 3% across-the-board wage adjustment, posted by DHRD as the Bargaining Unit 11 salary schedule effective 7/1/2025) runs 3% higher, $71,136 to $101,280, with an identical step count, band width, and 28-year timeline, so the ranking and every finding here are unchanged. A proposed 2026 settlement, as written in Kaua'i County Bill No. 3002, refers to continuing the existing step movement plan and would add across-the-board increases in 2027 and 2028. We have seen nothing in it that changes the step schedule, so the findings here stand.</li>
+    <li><strong>Peer departments.</strong> Each peer figure is drawn from that department's own primary schedule, its collective bargaining agreement, pay ordinance, or official salary table. Thirty-seven departments publish a usable conventional step ladder and are ranked here. Figures for four departments (FDNY, Nashville, Minneapolis and Portland, Oregon) were updated in November 2026 after a recheck against current contracts or pay tables; for Boston, Philadelphia, Newark, Houston and Indianapolis no current dollar table was public, so the most recent published schedule is used. The full 50-state dataset and per-department sources are available on request.</li>
     <li><strong>Scope.</strong> "Step movement" means the automatic longevity and merit steps within the base firefighter rank. Promotions, overtime, holiday, and specialty pay are excluded throughout. This is an argument about time and rate of progression only. It makes no cost-of-living or dollar-gap claim.</li>
   </ul>
 </div>

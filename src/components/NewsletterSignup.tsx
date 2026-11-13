@@ -21,8 +21,8 @@ export default function NewsletterSignup({
 
     setStatus('submitting')
     try {
-      // Server-side function adds the address to MailerLite; the API key stays
-      // in Netlify env, never in the browser.
+      // Server-side function adds the address to a Resend audience; the API key
+      // stays in Vercel env, never in the browser.
       const res = await fetch('/api/subscribe', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },

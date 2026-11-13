@@ -1,23 +1,28 @@
 ---
 date: "2026-05-26"
-updated: "2026-07-03"
+updated: "2026-11-12"
 title: "Maui County's Own Study Made the Case for Firefighter Raises"
 slug: "maui_county_paid_for_a_study_that_made_the_case_for_firefighter_raises_then_gave_the_raises_only_to_management"
 metaDescription: "Maui County's own compensation study justified raises using cost of living and the wildfires. The same reasoning applies, point by point, to its firefighters."
-summary: "In March 2025, Maui County commissioned a professional compensation study for its directors. Every argument the consultants used to justify those raises applies equally, in most cases more forcefully, to the county's BU-11 firefighters."
+summary: "In March 2025, consultants delivered Maui County a draft compensation study for its directors. Every argument the consultants used to justify those raises applies equally, in most cases more forcefully, to the county's BU-11 firefighters."
 categories:
   - Governance
   - Hawaii
 image: placeholder.png
 kicker: "Public Safety Fact Check"
-subtitle: "In March 2025, Maui County commissioned a professional compensation study for its directors. Every argument the consultants used to justify those raises applies equally, in most cases more forcefully, to the county's BU-11 firefighters."
+subtitle: "In March 2025, consultants delivered Maui County a draft compensation study for its directors. Every argument the consultants used to justify those raises applies equally, in most cases more forcefully, to the county's BU-11 firefighters."
 byline: "Based on Maui County's Own Commissioned Compensation Study & Public Records"
 masthead: "Community Education · Maui County · May 2026 · Public Safety Compensation Series"
 ---
 
-<p class="lead-p">In March 2025, Maui County contracted MGT Consulting, a Tampa-based compensation firm, to conduct a Classification and Compensation Study for county Directors and Deputy Directors. The report, a 90-page draft, surveyed comparable jurisdictions across the western United States, analyzed salary ranges at the 50th through 80th percentiles, and recommended substantial pay increases for the county's top management tier.</p>
+<div class="data-callout">
+  <div class="callout-label">Update, November 12, 2026: the firefighters' contract</div>
+  <p>This article describes the March 2026 arbitration award for the BU-11 firefighters (3, 3, 2.5 and 2.5 percent across the board, with no step advancement). That is no longer the whole picture. On August 25, 2026, the Maui County Council adopted Resolution 26-133, authorizing settlement of two Hawaii Labor Relations Board cases between the Hawaii Fire Fighters Association and Governor Josh Green and others (the Council minutes do not state the terms). Separately, Kauai County Bill No. 3002, which passed first reading on August 12, 2026, would approve a proposed BU-11 settlement for July 1, 2025 through June 30, 2029 that continues the step movement plan and adds 1.50 percent across the board on July 1, 2027 and July 1, 2028, for 4.0 percent in each of those years instead of the 2.5 percent in the award. We have not confirmed final passage of that bill and have not seen Maui's cost items for the settlement.</p>
+</div>
 
-<p>The study cost the county money. It took months. And when you read it carefully, it makes a compelling case for raising firefighter pay, a case the county did not apply to its BU-11 firefighters, whose contract went to arbitration and came back below the field.</p>
+<p class="lead-p">MGT Consulting, a Tampa-based compensation firm, delivered a draft Classification and Compensation Study to Maui County dated March 3, 2025, covering county Directors and Deputy Directors. The 92-page draft report surveyed comparable jurisdictions across the western United States, presented salary ranges at the 50th through 80th percentiles, and recommended pay plans at the 50th, 65th or 75th percentile for the county's top management tier.</p>
+
+<p>Read carefully, the study makes a case for raising firefighter pay, a case the county did not apply to its BU-11 firefighters, whose pay is set through collective bargaining and, in 2026, arbitration. In April 2026 the department told the Fire and Public Safety Commission that the arbitration decision "was lower than most of the contracts that have been negotiated and arbitrated this year."</p>
 
 <p>This is that case, made in the county's own words.</p>
 
@@ -25,7 +30,7 @@ masthead: "Community Education · Maui County · May 2026 · Public Safety Compe
 
 <h2 class="section-head">What the Study Was, and What It Wasn't</h2>
 
-<p>Before going further, context matters. The MGT study covered Directors and Deputy Directors only, not frontline employees or bargaining-unit members. It was not a study of firefighter compensation and was not commissioned for that purpose. A full-report keyword search turns up no Firefighter, Captain, or Battalion Chief classifications anywhere in it. The only fire positions it prices are Fire Chief and Deputy Fire Chief.</p>
+<p>Before going further, context matters. The MGT study covered Directors and Deputy Directors only, not frontline employees or bargaining-unit members. It was not a study of firefighter compensation and was not commissioned for that purpose. The study prices no Firefighter, Captain, or Battalion Chief classification (those words appear only in a footnote about another city's life-insurance benefit). The only fire positions it prices are Fire Chief and Deputy Fire Chief.</p>
 
 <p>But the reasoning MGT used to justify those raises, the logic, the data, the arguments, is not management-specific. Cost of living does not care what title is on your badge. A shrinking applicant pool affects entry-level hiring the same way it affects executive recruitment. Post-fire hardship was felt most acutely by the people who were physically on the fire, not only by those who administered the response.</p>
 
@@ -37,12 +42,12 @@ masthead: "Community Education · Maui County · May 2026 · Public Safety Compe
 
 <div class="data-callout">
   <div class="callout-label">MGT's Argument for Directors</div>
-  <p>The study's central finding was that Maui County's director salaries were below the 50th percentile of comparable jurisdictions. MGT surveyed comparable agencies and found that in category after category, Maui was paying its top managers less than what comparable organizations paid for equivalent roles.<br><br>For the Fire Chief specifically: at the time of the study, Maui County was paying <strong>$183,889</strong>. The 50th-percentile market range ran to <strong>$248,446</strong>, with comparable actual salaries averaging <strong>$232,368</strong>. Maui's Fire Chief was earning below what peer agencies paid for the same role.<br><br><em>MGT Draft Report, Appendix C, Fire Chief salary data.</em></p>
+  <p>The study set Maui's director salaries against survey data from comparable agencies and offered pay plans at the 50th, 65th and 75th percentiles of that market.<br><br>For the Fire Chief specifically: at the time of the study, Maui County was paying <strong>$183,889</strong>. The study's summary row for comparable agencies shows a pay range of <strong>$179,523</strong> to <strong>$248,446</strong> and an actual salary of <strong>$232,368</strong>. Maui's Fire Chief was paid less than that comparison figure for the same role.<br><br><em>MGT Draft Report, Appendix C, Fire Chief salary data.</em></p>
 </div>
 
 <div class="callout-dark">
   <span class="callout-label">The Same Argument Applied to BU-11 Firefighters, Stronger Here</span>
-  <p>Hawaii firefighter wages have lagged comparable jurisdictions for years. The county's own Fire Chief told the Fire Commission in April 2026 that the firefighters' arbitration award "was lower than most of the contracts that have been negotiated and arbitrated this year." BU-11 firefighters received less than half the raise police received, and step increases were frozen for four years. The county's own consultant found it was paying below market for management. The same dynamic holds, on the record, for the people those managers supervise. (See <a href="/posts/hawaii_s_two-tier_public_safety_system">Hawaii's Two-Tier Public Safety System</a>.)</p>
+  <p>In April 2026 the department told the Fire Commission that the firefighters' arbitration award "was lower than most of the contracts that have been negotiated and arbitrated this year." In May 2026 a union representative told the same commission that Maui Fire Department pay is at the 50th percentile nationally and under the 40th once cost of living is counted. The award came to about 11.5 percent compounded over four years, roughly half the base raises in the police award (about 21.6 percent), and it included no step advancement. The study found the Fire Chief salary below its comparison figure. Union testimony and the department's own description of the award point the same way for the people those managers supervise. (See <a href="/posts/hawaii_s_two-tier_public_safety_system">Hawaii's Two-Tier Public Safety System</a>.)</p>
 </div>
 
 <div class="divider">· ◆ ·</div>
@@ -51,7 +56,7 @@ masthead: "Community Education · Maui County · May 2026 · Public Safety Compe
 
 <div class="data-callout">
   <div class="callout-label">MGT's Argument for Directors</div>
-  <p>The study explicitly cited Maui's cost of living as a justification for paying at or above market. It stated that the cost of living in Maui County is <strong>1.3 times higher</strong> than the U.S. average, and that Hawaii ranks as the <strong>4th most expensive state</strong> to live in. MGT's conclusion: this cost-of-living premium makes it harder to attract and retain employees, and compensation decisions should account for it.<br><br><em>MGT Draft Report, p. 14.</em></p>
+  <p>The study explicitly cited Maui's cost of living as a justification for paying at or above market. It stated, citing livingcost.org data, that the cost of living in Maui County is <strong>1.3 times higher</strong> than the U.S. average, and that Hawaii ranks as the <strong>4th most expensive state</strong> to live in. MGT's conclusion: this cost-of-living premium makes it harder to attract and retain employees, and compensation decisions should account for it.<br><br><em>MGT Draft Report, p. 14.</em></p>
 </div>
 
 <div class="callout-dark">
@@ -69,8 +74,8 @@ masthead: "Community Education · Maui County · May 2026 · Public Safety Compe
     <div class="stat-label">most expensive state<br>in the U.S., Hawaii,<br>per the MGT study</div>
   </div>
   <div class="stat-box featured">
-    <div class="stat-num">0</div>
-    <div class="stat-label">times this cost-of-living<br>argument was applied to BU-11<br>firefighter contract negotiations</div>
+    <div class="stat-num">~30%</div>
+    <div class="stat-label">rise in the Fire Chief salary<br>figure set in 2025, from<br>$183,889 to $239,043</div>
   </div>
 </div>
 
@@ -80,12 +85,12 @@ masthead: "Community Education · Maui County · May 2026 · Public Safety Compe
 
 <div class="data-callout">
   <div class="callout-label">MGT's Argument for Directors</div>
-  <p>A central justification in the report was retention risk. The study argued that a properly developed compensation plan is essential if the county is to recruit the best employees and retain them in a competitive marketplace. It noted that losing qualified, experienced employees forces costly re-recruitments, results in lost productivity, and forfeits the institutional knowledge those employees have built over their careers.<br><br><em>MGT Draft Report, p. 2.</em></p>
+  <p>A central justification in the report was retention risk. The study said a properly developed compensation plan helps the county recruit the best employees and retain them in a competitive marketplace. It noted that retaining qualified, experienced employees lets the county avoid the costs of re-recruitment and lost productivity, and keep the institutional knowledge those employees have built over their tenures.<br><br><em>MGT Draft Report, p. 2.</em></p>
 </div>
 
 <div class="callout-dark">
   <span class="callout-label">The Same Argument Applied to BU-11 Firefighters, Stronger Here</span>
-  <p>MFD entrance-exam applicant pools have collapsed, and passing scores are dropping, documented signals that the pipeline of qualified candidates is narrowing. A firefighter cannot be onboarded in weeks the way an administrative hire sometimes can; the training pipeline alone takes years. An experienced Maui firefighter carries institutional knowledge that cannot be quickly reconstructed: familiarity with the island's roads, topography, communities, and water systems. The retention argument MGT made for management applies with greater urgency to the people who actually fight the fires. (See <a href="/posts/hawaii_firefighter_recruitment_collapse">Fewer People Are Applying to Be Firefighters on Maui</a>.)</p>
+  <p>MFD applications fell 59 percent between 2017 and 2025 (1,041 to 424) and the passing score on the entrance exam was lowered from 70 to 55 percent, documented signals that the pipeline of qualified candidates is narrowing. A firefighter cannot be onboarded the way an administrative hire sometimes can: the county hires new firefighters only when there are enough vacancies to fill a recruit class, and the class itself runs eighteen weeks. An experienced Maui firefighter carries institutional knowledge that cannot be quickly reconstructed: familiarity with the island's roads, topography, communities, and water systems. The retention argument MGT made for management applies with greater urgency to the people who actually fight the fires. (See <a href="/posts/hawaii_firefighter_recruitment_collapse">Fewer People Are Applying to Be Firefighters on Maui</a>.)</p>
 </div>
 
 <div class="divider">· ◆ ·</div>
@@ -99,7 +104,7 @@ masthead: "Community Education · Maui County · May 2026 · Public Safety Compe
 
 <div class="callout-dark">
   <span class="callout-label">The Same Argument Applied to BU-11 Firefighters, Significantly Stronger Here</span>
-  <p>On August 8, 2023, Maui firefighters were not managing the Lahaina fire from a conference room. They were inside it. They pulled hose in hurricane-force winds. They made life-or-death decisions with insufficient water pressure and rapidly shifting fire behavior. They have lived with what they saw. The argument that post-fire hardship justifies higher compensation for the county's administrative leadership, while the men and women who physically fought the fire remained in an unresolved contract dispute, is a position that deserves public scrutiny. The study made the argument. The county chose who it applied to.</p>
+  <p>On August 8, 2023, Maui firefighters were not managing the Lahaina fire from a conference room. They were on the fireground, in extreme winds and rapidly shifting fire behavior, and they have lived with what they saw. The argument that post-fire hardship justifies higher compensation for the county's administrative leadership, while the pay of the men and women who physically fought the fire was set separately through bargaining and arbitration, is a position that deserves public scrutiny. The study made the argument. The county chose who it applied to.</p>
 </div>
 
 <div class="pull-quote">
@@ -113,31 +118,31 @@ masthead: "Community Education · Maui County · May 2026 · Public Safety Compe
 
 <div class="data-callout">
   <div class="callout-label">MGT's Argument for Directors</div>
-  <p>MGT's benefit survey found that benefits offered across comparable public-sector entities are largely similar. The study concluded that because benefits are not a differentiator, the county should prioritize salary investment rather than changes to benefits. The implication: if you want to close the compensation gap, salary is where you close it.<br><br><em>MGT Draft Report, p. 11.</em></p>
+  <p>MGT's benefit survey (eight responding agencies) found that benefits offered across public-sector entities are largely comparable. The study recommended that Maui County prioritize salary levels and the proposed salary adjustments rather than changes to benefits. The implication: if you want to close the compensation gap, salary is where you close it.<br><br><em>MGT Draft Report, p. 11.</em></p>
 </div>
 
 <div class="callout-dark">
   <span class="callout-label">The Same Argument Applied to BU-11 Firefighters</span>
-  <p>The same finding holds for BU-11. Firefighter benefits across Hawaii counties are broadly comparable to peer departments. The compensation gap is a salary and overtime gap, compounded by the FLSA Section 7(k) exemption, a federal provision Maui County voluntarily chooses to apply. That exemption costs a Maui firefighter an estimated <strong>$475,000</strong> in foregone overtime over a 25-year career at current wage rates. The full breakdown is in <a href="/posts/the_federal_exemption_that_costs_hawaii_firefighters_millions">The Federal Exemption That Costs Hawaii Firefighters Millions</a>. The case MGT made for closing the salary gap at the management level applies to the salary and overtime gap at the firefighter level.</p>
+  <p>The study did not examine firefighter benefits, so its finding cannot simply be carried over to BU-11. What the record does show for firefighters is a pay question on the salary and overtime side, including the FLSA Section 7(k) exemption, an optional federal provision that the contract applies. That exemption costs a Maui firefighter an estimated <strong>$378,000</strong> in foregone overtime premium over a 25-year career at a single pay rate of $45 an hour. The full breakdown is in <a href="/posts/the_federal_exemption_that_costs_hawaii_firefighters_millions">The Federal Exemption That Costs Hawaii Firefighters Millions</a>. The case MGT made for closing the salary gap at the management level applies to the salary and overtime gap at the firefighter level.</p>
 </div>
 
 <div class="divider">· ◆ ·</div>
 
 <h2 class="section-head">What the County Actually Did</h2>
 
-<p>This is where the study stops being a hypothetical. The county did not just receive MGT's logic. It acted on it, for management, twice, while the firefighters' contract went the other way. The record reads as a split screen.</p>
+<p>This is where the study stops being a hypothetical. The county did not just receive MGT's logic. It acted on it for management in 2025, while the firefighters' pay was set separately. The record reads as a split screen.</p>
 
 <div class="data-callout">
   <div class="callout-label">The Management Track</div>
-  <p>The Fire Chief's salary, <strong>$183,889</strong> at the time of the study, was raised to roughly <strong>$239,043</strong> in April 2025, an increase of about 30 percent. In a May 8, 2026 letter to the Salary Commission, the Fire and Public Safety Commission then reasserted a <strong>75th-percentile</strong> posture for the Fire Chief and Deputy (about <strong>$258,930</strong> and <strong>$233,037</strong>), citing the MGT study, a 23.3 percent cost-of-living adjustment, and post-wildfire duties. The county's own FY2026 budget carries the raise as a named line item: "Council transferred increases for Fire Chief and Deputy Fire Chief per Salary Commission," about <strong>$208,011</strong>.</p>
+  <p>The Fire Chief salary figure, <strong>$183,889</strong> in the study data, was set at <strong>$239,043</strong> in April 2025, an increase of about 30 percent, according to the Fire and Public Safety Commission chair's statement at the commission's May 21, 2026 meeting (the Deputy figure was $227,091). That matches the Fire Chief figure in the study's 75th-percentile option. The county's adopted FY2026 budget records it: the Fire and Public Safety Administration program's wages line, up <strong>$208,011</strong> in total for several reasons, cites "Council transferred increases for Fire Chief and Deputy Fire Chief from Countywide Program per Salary Commission." In 2026 the Fire and Public Safety Commission asked for more. Its May 8, 2026 letter to the Salary Commission supported a 3.5 percent structural adjustment and, as the chair described it on May 21, reasserted the commission's <strong>75th-percentile</strong> posture and a 90 percent Deputy ratio. The Salary Commission's draft minutes of June 12, 2026 show it voted to keep current salaries, a 0 percent increase for fiscal year 2027, for every position except the Planning and Water directors and deputies.</p>
 </div>
 
 <div class="callout-dark">
   <span class="callout-label">The Firefighter Track</span>
-  <p>Over the same window, the BU-11 firefighters' contract went to binding arbitration and came back with across-the-board raises of 3, 3, 2.5, and 2.5 percent over four years and <strong>no step advancement</strong>, an outcome the Fire Chief himself described to the Commission as "lower than most" contracts arbitrated that year. Adjusted for cost of living, firefighter pay sits below the 40th percentile nationally. What the Commission was told about that gap, and what the records show, is its own story: <a href="/posts/maui_fire_commission_was_told_firefighters_do_fairly_well">What the Fire Commission Was Told About Firefighter Pay</a>.</p>
+  <p>The BU-11 firefighters' contract went to binding arbitration and the award, dated March 30, 2026, came back with across-the-board raises of 3, 3, 2.5, and 2.5 percent over four years and <strong>no step advancement</strong>, an outcome the department described to the commission in April as "lower than most" contracts arbitrated that year. (See the update at the top of this article for the settlement activity since then.) A union representative told the commission in May that, adjusted for cost of living, Maui firefighter pay is under the 40th percentile nationally. What the commission was told about that gap, and what the records show, is its own story: <a href="/posts/maui_fire_commission_was_told_firefighters_do_fairly_well">What the Fire Commission Was Told About Firefighter Pay</a>.</p>
 </div>
 
-<p>Same study. Same cost of living. Same wildfire. The county applied the 75th-percentile, cost-of-living, post-fire logic to its department heads; the firefighters' pay was set separately, through binding arbitration. That contrast is the heart of the matter.</p>
+<p>Same study. Same cost of living. Same wildfire. The county applied the 75th-percentile, cost-of-living, post-fire logic to its department heads in 2025; the firefighters' pay was set separately, through bargaining and binding arbitration. That contrast is the heart of the matter.</p>
 
 <div class="divider">· ◆ ·</div>
 
@@ -149,7 +154,7 @@ masthead: "Community Education · Maui County · May 2026 · Public Safety Compe
 
 <div class="callout-dark">
   <span class="callout-label">Plain English</span>
-  <p>Maui County hired consultants who said: you are paying below market, your cost of living is 1.3 times the national average, you need to compete for talent, and the fires created hardship that should be reflected in compensation. The county agreed and raised its Fire Chief's pay about 30 percent, toward a 75th-percentile target. BU-11 firefighters, who live in the same Maui economy, face the same recruitment pressures, and physically fought the Lahaina fire, got an arbitration award their own Chief called lower than most.</p>
+  <p>Maui County hired consultants who said: your cost of living is 1.3 times the national average, you need to compete for talent, and the fires created hardship that should be reflected in the pay percentile. The county adopted the 75th-percentile figures, and the Fire Chief salary figure rose about 30 percent. BU-11 firefighters, who live in the same Maui economy, face the same recruitment pressures, and physically fought the Lahaina fire, got an arbitration award the department itself called lower than most.</p>
 </div>
 
 <ul class="article-list">
@@ -157,22 +162,23 @@ masthead: "Community Education · Maui County · May 2026 · Public Safety Compe
   <li>Maui's cost of living at 1.3 times the national average affects firefighters and directors identically. It is a Maui argument, not a management argument.</li>
   <li>MFD applicant-pool data shows a shrinking, lower-scoring candidate pipeline, making the retention argument more urgent for frontline positions, not less.</li>
   <li>The MGT study specifically cited post-fire hardship as a pay justification. That argument is stronger for the people who physically fought the fire than for those who administered the response.</li>
-  <li>The county acted on the study for management (a roughly 30 percent Fire Chief raise, a 75th-percentile target) while the firefighters' contract went to arbitration and came back below the field.</li>
+  <li>The county acted on the study for management in 2025 (a roughly 30 percent rise in the Fire Chief salary figure, at the 75th percentile) while the firefighters' contract went to arbitration and, in the department's words, came back "lower than most."</li>
   <li>The county's own consultants built the case for competitive pay. The question is who the county decides that case applies to.</li>
 </ul>
 
-<p>The MGT Classification and Compensation Study was commissioned by Maui County and submitted in draft form in March 2025. If you believe the county's own reasoning should apply to the firefighters who serve the same communities, make that known to your county council member, your state legislator, or your mayor's office.</p>
+<p>The MGT Classification and Compensation Study was prepared for Maui County and submitted in draft form in March 2025. If you believe the county's own reasoning should apply to the firefighters who serve the same communities, make that known to your county council member, your state legislator, or your mayor's office.</p>
 
 <div class="sources">
   <h3>Sources &amp; References</h3>
   <ul>
     <li>MGT Consulting, Draft Classification and Compensation Study, County of Maui, Hawaii (March 3, 2025), scoped to Directors and Deputy Directors; all MGT quotations drawn from this publicly circulated draft</li>
     <li>MGT Draft Report: recruitment/retention justification (p. 2), cost-of-living and post-fire hardship (p. 14), benefits-vs-salary conclusion (p. 11), Fire Chief and Deputy salary data (Appendix C)</li>
-    <li>Maui County FY2026 Program Budget: "Council transferred increases for Fire Chief and Deputy Fire Chief per Salary Commission" line item</li>
-    <li>Maui County Fire & Public Safety Commission: April 16, 2026 minutes (arbitration "lower than most" contracts) and May 8, 2026 letter to the Salary Commission (75th-percentile posture)</li>
-    <li>HFFA Local 1463, BU-11 arbitration award (March 30, 2026) and Maui County Council Resolution No. 26-74</li>
+    <li>Maui County FY2026 Council Adopted Budget, Fire and Public Safety, Administration Program: wages line change of $208,011 citing "Council transferred increases for Fire Chief and Deputy Fire Chief from Countywide Program per Salary Commission"</li>
+    <li>Maui County Fire & Public Safety Commission: April 16, 2026 meeting (arbitration decision "lower than most" contracts) and May 21, 2026 meeting (chair's account of the Fire Chief figure of $239,043, the May 8, 2026 letter to the Salary Commission supporting a 3.5 percent structural adjustment and reasserting the 75th-percentile posture, and union testimony; the county posts the court reporter's transcript of this meeting as its minutes)</li>
+    <li>Maui County Salary Commission, draft summary minutes, June 12, 2026 (0 percent for fiscal year 2027 for all positions except the Planning and Water directors and deputies); Maui Now, "Salary commission votes to raise mayor's salary but dial back pay for managing director and deputy," April 11, 2025, and "Salary commission minutes detail decision making for market leader pay raises," April 11, 2025 (75th percentile adopted March 28, 2025)</li>
+    <li>HFFA Local 1463, BU-11 arbitration award (March 30, 2026) and Maui County Council Resolution No. 26-74; Kauai County Bill No. 2994 (cost items of the arbitrated award, 3.00, 3.00, 2.50 and 2.50 percent), Kauai County Bill No. 3002 (proposed settlement, first reading August 12, 2026); Maui County Council Resolution 26-133, adopted August 25, 2026</li>
     <li>Fair Labor Standards Act, 29 U.S.C. § 207(k); overtime detail in the linked 7(k) article</li>
-    <li>MFD entrance-exam participation and pass-rate data, referenced from a UIPA records request</li>
+    <li>MFD entrance-exam participation and pass-rate data, referenced from a UIPA records request (see <a href="/posts/hawaii_firefighter_recruitment_collapse">Fewer People Are Applying to Be Firefighters on Maui</a>); County of Maui Employment page (recruit class of eighteen weeks, held only when there are enough vacancies)</li>
     <li>Dollar figures for multi-year scenarios are estimates based on stated assumptions; individual outcomes will vary</li>
   </ul>
 </div>

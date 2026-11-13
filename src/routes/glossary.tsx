@@ -15,7 +15,7 @@ const TERMS: { term: string; def: string }[] = [
   },
   {
     term: 'HFFA',
-    def: 'Hawaii Fire Fighters Association, the union representing Hawaii firefighters (the Maui Division is Local 1463), affiliated with the International Association of Fire Fighters (IAFF).',
+    def: 'Hawaii Fire Fighters Association, the union representing Hawaii firefighters. It is Local 1463 of the International Association of Fire Fighters (IAFF) and has local divisions, such as the Maui Division.',
   },
   {
     term: 'SHOPO',
@@ -23,7 +23,7 @@ const TERMS: { term: string; def: string }[] = [
   },
   {
     term: 'Section 7(k) exemption',
-    def: 'A federal rule that lets a public employer wait until 212 hours in a 28-day cycle, about 53 hours a week, before owing a firefighter any overtime. It is optional; the county chooses whether to apply it.',
+    def: 'A federal rule (Fair Labor Standards Act section 7(k)) that lets a public fire department use a work period of 7 to 28 days and wait until a firefighter\u2019s hours pass a threshold before owing overtime: 212 hours in a 28-day period, about 53 hours a week, scaled down for shorter periods (68 hours for a nine-day period, the length the 2021 to 2025 HFFA agreement uses). It is optional; the employer chooses whether to use it.',
   },
   {
     term: 'ATB (across-the-board) raise',
@@ -35,15 +35,15 @@ const TERMS: { term: string; def: string }[] = [
   },
   {
     term: 'Interest arbitration',
-    def: 'When a union and employer cannot agree on a contract, a neutral arbitrator decides the terms. The resulting award is final and binding.',
+    def: 'When a union and employer cannot agree on a contract, an arbitrator or arbitration panel decides the terms. In Hawaii the decision is final and binding on the issues submitted (HRS 89-11).',
   },
   {
-    term: 'Kelly schedule',
-    def: 'A rotating schedule of 24-hour shifts. "Kelly days" are built-in relief days that lower annual hours; without them, firefighters work more hours per year.',
+    term: 'Kelly day / Kelly schedule',
+    def: 'A Kelly day is an extra scheduled day off that some fire departments add to a rotation of 24-hour shifts to bring average weekly hours down. A "Kelly schedule" is a rotation that includes them. The 2021 to 2025 HFFA agreement does not use the term; it schedules 72 hours per nine-day work period, an average 56-hour week.',
   },
   {
     term: 'Cost item',
-    def: 'The parts of a contract that cost money, such as raises. The county council must approve them, usually by resolution, before they take effect.',
+    def: 'The parts of a contract that cost money, such as raises. Under Hawaii law (HRS 89-10) they are subject to appropriation: the legislature or county council approves or rejects the cost items as a whole.',
   },
   {
     term: 'Percentile',
@@ -51,11 +51,11 @@ const TERMS: { term: string; def: string }[] = [
   },
   {
     term: 'MGT study',
-    def: 'The classification and compensation study Maui County commissioned in 2025 for its directors and deputy directors, used to justify management raises.',
+    def: 'The classification and compensation study the consulting firm MGT delivered to Maui County in 2025 for its directors and deputy directors. The county\u2019s Salary Commission used it to set management raises.',
   },
   {
     term: 'NFPA 1710',
-    def: 'A national fire-service standard for how quickly and with how many firefighters a company should arrive, used as the benchmark for safe crew size.',
+    def: 'A national consensus standard from the National Fire Protection Association (not a law) for career fire departments: response times, how many firefighters arrive, and minimum crew sizes (four on duty per engine or ladder company, five or six in higher-risk areas). Often used as the benchmark for safe crew size.',
   },
 ]
 

@@ -1,6 +1,6 @@
 ---
 date: "2026-05-15"
-updated: "2026-10-15"
+updated: "2026-11-12"
 remade: "2026-09-18"
 title: "Fewer People Are Applying to Be Firefighters on Maui"
 slug: "hawaii_firefighter_recruitment_collapse"
@@ -14,7 +14,7 @@ image: placeholder.png
 kicker: "Public Safety Fact Check"
 subtitle: "For years, the argument against paying firefighters more was that everyone wants the job. The applicant numbers in the county's own testing records say otherwise: 1,041 applied in 2017, and 424 in 2025. This update adds what the job costs the people who take it, and marks every figure that is still unconfirmed."
 byline: "Based on Department of Personnel Services testing records (UIPA request R005104), Maui County hiring pages, Hawaii Revised Statutes, and published health research"
-masthead: "Community Education · State of Hawaii · Updated October 2026 · Public Safety Compensation Series"
+masthead: "Community Education · State of Hawaii · Updated November 2026 · Public Safety Compensation Series"
 ---
 
 <p class="lead-p">"There's a line out the door." For years that has been an informal reason given for not raising firefighter pay. The reasoning goes that the job is so desirable, so competitive, that compensation does not need to keep up. The county's own testing records tell a different story. So does the list of what the job asks of the people who take it.</p>
@@ -56,13 +56,13 @@ masthead: "Community Education · State of Hawaii · Updated October 2026 · Pub
 <p>The county's own pages explain how a person becomes a firefighter, and they explain why a shrinking pool matters.</p>
 
 <ul>
-  <li>The county's employment page says the department "hires new fire fighters only when there are enough vacancies to fill a recruit class." The recruit class runs eighteen weeks.</li>
+  <li>The county's employment page says the department "hires new fire fighters only when there are enough vacancies to fill a recruit class." The page describes the recruit class as eighteen weeks. Maui News reports on the 41st and 42nd graduations (October and December 2025) describe 27-week training programs.</li>
   <li>The Fire Fighter Trainee job posting that closed on February 1, 2026 lists "Written Examination: 100%" as the entire evaluation. It says applicants who pass stay eligible for one to two years. It does not say what score passes.</li>
-  <li>The county's testing records list a passing score for every exam year: 70 percent in 2017, 65 percent in 2019 and 2021, 60 percent in 2023, and 55 percent in 2025. Candidates who pass are ranked, and the department hires down the list as positions open. The Maui Division says the Police Department holds a fixed minimum score. For comparison, the Honolulu Police Department publishes its own rule: "Applicants must score a 70 to move forward in the process." Maui's 2017 Police Officer I posting, like the fire posting, lists the written test at 100 percent and states no passing score, so the Maui police comparison rests on the Division's account.</li>
-  <li>One person who tested in 2017 recalls that a score in the mid-80s or higher was needed to be picked for the first academy class. That is a recollection, not a record. The county's record shows a 70 percent passing score that year; a higher score could still have been needed to be picked, because hiring goes by rank.</li>
+  <li>The county's testing records list a passing score for every exam year: 70 percent in 2017, 65 percent in 2019 and 2021, 60 percent in 2023, and 55 percent in 2025. The county's employment page says eligible applicants are ranked by written test score and interviewed as vacancies open. The Maui Division says the Police Department holds a fixed minimum score. For comparison, the Honolulu Police Department publishes its own rule: "Applicants must score a 70 to move forward in the process." Maui's 2017 Police Officer I posting, like the fire posting, lists the written test at 100 percent and states no passing score, so the Maui police comparison rests on the Division's account.</li>
+  <li>One person who tested in 2017 recalls that a score in the mid-80s or higher was needed to be picked for the first academy class. That is a recollection, not a record. The county's record shows a 70 percent passing score that year; a higher score could still have been needed to be picked, because the eligible list is ranked by written score.</li>
 </ul>
 
-<p>Put together, the practical result is this. When the pool shrinks and hiring goes by rank, the department fills the same jobs from a smaller group of applicants, and the passing score in 2025 was 55 percent. The Maui Division says the recruit class now coming is again reaching down to candidates who scored in the 50s to fill its spots.</p>
+<p>Put together, the practical result is this. When the pool shrinks and the eligible list is ranked by score, the department fills the same jobs from a smaller group of applicants, and the passing score in 2025 was 55 percent. The Maui Division says the recruit class now coming is again reaching down to candidates who scored in the 50s to fill its spots.</p>
 
 <div class="divider">· ◆ ·</div>
 
@@ -111,15 +111,15 @@ masthead: "Community Education · State of Hawaii · Updated October 2026 · Pub
 
 <h3>The body: cancer, heart, and injury</h3>
 
-<p>A 2014 study in <em>Occupational and Environmental Medicine</em>, by researchers at the federal National Institute for Occupational Safety and Health, followed 29,993 career firefighters in San Francisco, Chicago, and Philadelphia through 2009. It found modestly more cancer cases (a ratio of 1.09) and cancer deaths (1.14) than expected for the general U.S. population, while deaths from all causes were at the expected level. A follow-up on the same group found lung cancer and leukemia risk rose modestly with more time spent firefighting, and its authors call the effects small. In 2022, the World Health Organization's cancer agency (IARC) classified occupational exposure as a firefighter as carcinogenic to humans (Group 1). That label describes how strong the evidence is, not how large the risk is.</p>
+<p>A 2014 study in <em>Occupational and Environmental Medicine</em>, by researchers at the federal National Institute for Occupational Safety and Health, followed 29,993 career firefighters in San Francisco, Chicago, and Philadelphia through 2009. It found modestly more cancer cases (a ratio of 1.09) and cancer deaths (1.14) than expected for the general U.S. population, while deaths from all causes were at the expected level. A follow-up on the same group found that lung cancer risk rose modestly with more hours at fires and leukemia mortality rose modestly with more fire runs. Its authors say these small effects merit cautious interpretation. In 2022, the World Health Organization's cancer agency (IARC) classified occupational exposure as a firefighter as carcinogenic to humans (Group 1). That label describes how strong the evidence is, not how large the risk is.</p>
 
-<p>On the heart, the National Fire Protection Association counted 27 sudden cardiac deaths among 65 on-duty firefighter deaths in 2025. That was the largest single category, and 70 percent of the on-duty heart attacks were in firefighters over 50. The same association estimates 53,575 municipal firefighters were injured on duty in 2024, about 30 percent of them at fires, with strain and overexertion the leading cause on the fireground. It changed how it counts injuries that year, so that number should not be compared with earlier years.</p>
+<p>On the heart, the National Fire Protection Association counted 27 sudden cardiac deaths among 65 on-duty firefighter deaths in 2025. That was the largest single category, and 70 percent of the on-duty heart attacks were in firefighters over 50. The same association estimates 53,575 municipal firefighters were injured on duty in 2024, about 30 percent of them at fires, with strain and overexertion the leading cause on the fireground. NFPA says a redefinition of injuries likely contributed to the 15 percent drop from 2023, so that number should not be compared with earlier years.</p>
 
 <p>Hawaii's own law already treats these risks as part of the job. Both points below are from the statute text on the legislature's website.</p>
 
 <ul>
-  <li><strong>Cancer.</strong> Hawaii Revised Statutes section 386-21.9 covers a firefighter with five or more years of service whose claim for one of several listed cancers is accepted or found compensable. The employer then pays medical care at 110 to 150 percent of the Medicare fee schedule for Hawaii. The list includes leukemia, lymphoma, and cancers of the lung, brain, stomach, bladder, prostate, breast, and female reproductive organs. The full list is in the sources.</li>
-  <li><strong>Heart and lungs.</strong> Section 88-79 presumes that a disease of the heart, lungs, or respiratory system that permanently disables a firefighter came from the job, unless the contrary is shown by competent evidence. It applies to disability retirement, and only if the firefighter passed an entry physical that showed no sign of the condition.</li>
+  <li><strong>Cancer.</strong> Hawaii Revised Statutes section 386-21.9 covers a firefighter with five or more years of service whose claim for one of several listed cancers is accepted or found compensable. The employer is then liable for medical care, services, and supplies at a minimum of 110 percent and no more than 150 percent of the Medicare fee schedule (Resource Based Relative Value Scale) for Hawaii. The list includes leukemia, non-Hodgkin lymphoma, and cancers of the lung, brain, stomach, bladder, prostate, breast, and female reproductive organs. The full list is in the sources.</li>
+  <li><strong>Heart and lungs.</strong> Section 88-79 presumes that a disease of the heart, lungs, or respiratory system that permanently disables a firefighter came from the job, unless the contrary is shown by competent evidence. It applies to disability retirement, and only if the firefighter passed a physical, on entry or later, that showed no sign of the condition.</li>
 </ul>
 
 <h3>What was measured on Maui</h3>
@@ -130,13 +130,13 @@ masthead: "Community Education · State of Hawaii · Updated October 2026 · Pub
 
 <h3>The mind: trauma and loss</h3>
 
-<p>A 2012 review of 28 studies estimated that 10 percent of rescue workers worldwide had current post-traumatic stress disorder. That figure covers rescue workers in general, and the review found higher rates among ambulance personnel than among firefighters, so it is not a firefighter rate. A 2018 white paper from the Ruderman Family Foundation, using reports made to the Firefighter Behavioral Health Alliance, counted at least 103 firefighter and EMS suicides in the United States in 2017, compared with 93 firefighters who died in the line of duty that year. That count is voluntary and combines firefighters with EMS workers, so it is not a rate, and it says nothing about Hawaii. If you or someone you know is struggling, call or text 988, the Suicide &amp; Crisis Lifeline.</p>
+<p>A 2012 review of 28 studies estimated that 10 percent of rescue workers worldwide had current post-traumatic stress disorder. That figure covers rescue workers in general, and the review found higher rates among ambulance personnel than among firefighters, so it is not a firefighter rate. A 2018 white paper from the Ruderman Family Foundation, using reports made to the Firefighter Behavioral Health Alliance, counted at least 103 firefighter suicides in the United States in 2017, compared with 93 firefighters who died in the line of duty that year. The paper cites an estimate that only about 40 percent of firefighter suicides are reported, so the count is a floor, not a rate, and it says nothing about Hawaii. A 2022 update from the same foundation counted 126 confirmed firefighter and EMS suicides for 2017. If you or someone you know is struggling, call or text 988, the Suicide &amp; Crisis Lifeline.</p>
 
 <p>On Maui, Civil Beat reported in August 2023 that the International Association of Fire Fighters sent five peer support professionals, that firefighters from Lahaina had lost their own homes, and that one firefighter said he and some colleagues had experienced flashbacks since the fires. That is a news report about a few people, days after the fire. We searched for a published study of PTSD, depression, or suicide among Maui or Hawaii firefighters, and for a county page describing a peer-support program, and found neither. That is a search result, not proof that none exists.</p>
 
 <h3>Sleep and schedule</h3>
 
-<p>The statewide firefighter agreement for 2021 to 2025, as published by the State of Hawaii, sets an average 56-hour week over a nine-week cycle of 24-hour shifts, worked in three platoons. A newer contract may have replaced it. The county's own trainee posting warns of "irregular hours, shift and weekend work, and exposure to hazardous and obnoxious conditions." A 2015 screening of 6,933 firefighters in 66 U.S. departments found that 37.2 percent screened positive for a sleep disorder. A screening is not a diagnosis, and the study shows an association, not a cause. How the schedule and overtime rules work is covered in <a href="/posts/hawaii_firefighter_overtime_68_hour_ceiling">Sixty-Eight Hours</a>, and what it means for a family in <a href="/posts/the_family_behind_the_firefighter_badge">The Family Behind the Badge</a>.</p>
+<p>The statewide firefighter agreement for 2021 to 2025, as published by the State of Hawaii, sets an average 56-hour week over a nine-week cycle of 24-hour shifts, worked in three platoons. A successor agreement for July 1, 2025 to June 30, 2029 was decided by arbitration in 2026, and we have not checked whether its hours article changed. The county's own trainee posting warns of "irregular hours, shift and weekend work, and exposure to hazardous and obnoxious conditions." A 2015 screening of 6,933 firefighters in 66 U.S. departments found that 37.2 percent screened positive for a sleep disorder. A screening is not a diagnosis, and the study shows an association, not a cause. How the schedule and overtime rules work is covered in <a href="/posts/hawaii_firefighter_overtime_68_hour_ceiling">Sixty-Eight Hours</a>, and what it means for a family in <a href="/posts/the_family_behind_the_firefighter_badge">The Family Behind the Badge</a>.</p>
 
 <div class="divider">· ◆ ·</div>
 
@@ -153,7 +153,7 @@ masthead: "Community Education · State of Hawaii · Updated October 2026 · Pub
 
 <h2 class="section-head">Why a Thin Pipeline Is a Public-Safety Problem</h2>
 
-<p>Firefighting in Hawaii is demanding: the terrain, the weather, the remoteness of communities on every island, and the specific hazards of island firefighting all call for qualified local candidates who understand these islands. A firefighter cannot be onboarded in a few weeks. The recruit class alone runs eighteen weeks, and an experienced firefighter carries knowledge of the roads, the water systems, and the communities that cannot be quickly rebuilt.</p>
+<p>Firefighting in Hawaii is demanding: the terrain, the weather, the remoteness of communities on every island, and the specific hazards of island firefighting all call for qualified local candidates who understand these islands. A firefighter cannot be onboarded in a few weeks. The recruit class alone has recently run 27 weeks, and an experienced firefighter carries knowledge of the roads, the water systems, and the communities that cannot be quickly rebuilt.</p>
 
 <p>The county hires only when it has enough vacancies to fill a class, and it draws from a pool that has shrunk. A pipeline that thin makes any gap harder to fill. Where the gaps already sit is mapped in <a href="/posts/maui_firefighter_vacancies_county_roster">the county's vacancy roster</a>.</p>
 
@@ -165,7 +165,7 @@ masthead: "Community Education · State of Hawaii · Updated October 2026 · Pub
   <li><strong>How the passing score is set.</strong> The county's records give the score for each year, not the reason it changed.</li>
   <li><strong>Why people did not apply.</strong> We found no Hawaii survey. The closest evidence is national and asks current firefighters, not applicants.</li>
   <li><strong>Hawaii health rates.</strong> We found no Maui or Hawaii rate for firefighter cancer, heart disease, injury, PTSD, or suicide.</li>
-  <li><strong>Whether Maui is alone.</strong> A 2024 U.S. Fire Administration workgroup reported about 62,100 fewer firefighters nationwide than in 2010, and said the decline affects career and volunteer departments. That is a headcount, not an applicant count, and it does not show a career applicant collapse everywhere.</li>
+  <li><strong>Whether Maui is alone.</strong> A 2024 U.S. Fire Administration workgroup reported about 62,100 fewer firefighters nationwide in 2020 than in 2010, and said the decline affects career and volunteer departments. That is a headcount, not an applicant count, and it does not show a career applicant collapse everywhere.</li>
 </ul>
 
 <div class="callout-dark">
@@ -174,7 +174,12 @@ masthead: "Community Education · State of Hawaii · Updated October 2026 · Pub
 </div>
 
 <div class="callout-dark">
-  <span class="callout-label">What Changed in This Update (October 15, 2026)</span>
+  <span class="callout-label">What Changed in This Update (November 12, 2026)</span>
+  <p>Corrected the recruit class length (the county page says eighteen weeks; recent graduations were reported at 27 weeks), the description of how the eligible list is used, the 2015 follow-up finding on lung cancer and leukemia, the cancer-care and heart-presumption statute wording, the NFPA injury-count note, and the 2017 suicide count and its source. Updated the contract note now that a 2025 to 2029 agreement exists.</p>
+</div>
+
+<div class="callout-dark">
+  <span class="callout-label">What Changed on October 15, 2026</span>
   <p>Replaced the Maui Division's estimates with the Department of Personnel Services testing records (UIPA request R005104). The 682 applied, 477 tested and 196 passed figures are from 2023, not 2025. The 2017 figure is 1,041 applications, not more than 2,500. The records list a passing score for each exam year, so we removed the statement that the Fire Department has never used a minimum passing score.</p>
 </div>
 
@@ -189,21 +194,21 @@ masthead: "Community Education · State of Hawaii · Updated October 2026 · Pub
   <h3>Sources &amp; References</h3>
   <ul>
     <li>County of Maui, Department of Personnel Services, Fire Fighter Trainee testing records, released under UIPA request R005104 (received October 14, 2026): applications, applicants tested, applicants passed, and passing score for 2017, 2019, 2021, 2023, and 2025. The Police Department scoring practice is the Maui Division's account.</li>
-    <li>County of Maui, Employment page (mauicounty.gov/1468/Employment), read September 18, 2026: recruit hiring "only when there are enough vacancies to fill a recruit class," and an eighteen-week recruit class.</li>
+    <li>County of Maui, Employment page (mauicounty.gov/1468/Employment), read September 18, 2026: recruit hiring "only when there are enough vacancies to fill a recruit class," and an eighteen-week recruit class (the page's wording; the Maui News reported 27-week programs for the 41st class, October 7, 2025, and the 42nd class, December 20, 2025). The page also says eligible applicants are ranked by written test score.</li>
     <li>Honolulu Police Department, Application Process page (joinhonolulupd.org), read September 18, 2026, no page date shown: "Applicants must score a 70 to move forward in the process," with a six-month wait to retest. County of Maui, Police Officer I (PO-05) job announcement, closing June 30, 2017: "Written Test" weighted 100 percent, no passing score stated.</li>
     <li>County of Maui, Fire Fighter Trainee (SR-15) job announcement, closing February 1, 2026 (governmentjobs.com/careers/maui): "Written Examination: 100%," eligibility of one to two years for those who pass, "irregular hours, shift and weekend work, and exposure to hazardous and obnoxious conditions." The posting states no passing score.</li>
     <li>Daniels RD, et al., "Mortality and cancer incidence in a pooled cohort of US firefighters from San Francisco, Chicago and Philadelphia (1950-2009)," <em>Occupational and Environmental Medicine</em>, June 2014 (PubMed 24142974): cancer deaths ratio 1.14 and cancer cases ratio 1.09 against the U.S. population, 29,993 firefighters. Daniels RD, et al., "Exposure-response relationships for select cancer and non-cancer health outcomes in a cohort of U.S. firefighters from San Francisco, Chicago and Philadelphia (1950-2009)," <em>Occupational and Environmental Medicine</em>, October 2015 (PubMed 25673342).</li>
     <li>International Agency for Research on Cancer, "IARC Monographs evaluate the carcinogenicity of occupational exposure as a firefighter," July 1, 2022 (iarc.who.int): Group 1, "on the basis of sufficient evidence for cancer in humans."</li>
     <li>National Fire Protection Association, fatal firefighter injuries in the United States, report dated June 2026 (2025 data): sudden cardiac death 27 of 65 on-duty deaths; 70 percent of on-duty heart attacks in firefighters over 50.</li>
-    <li>National Fire Protection Association, "United States Firefighter Injuries in 2024," November 2025: an estimated 53,575 municipal firefighters injured on duty; the report notes a change in how injuries are counted.</li>
-    <li>Hawaii Revised Statutes section 386-21.9 (amended 2024, Act 101), read on capitol.hawaii.gov: listed cancers are leukemia, multiple myeloma, non-Hodgkin lymphoma, and cancer of the lung, brain, stomach, esophagus, intestines, rectum, kidney, bladder, prostate, breast, female reproductive organs, or testes. Section 88-79(b), read on capitol.hawaii.gov.</li>
+    <li>National Fire Protection Association, "United States Firefighter Injuries in 2024," November 2025: an estimated 53,575 municipal firefighters injured on duty; the report says a redefinition of injuries likely contributed to the decrease from 2023.</li>
+    <li>Hawaii Revised Statutes section 386-21.9 (amended 2024, Act 101), read on capitol.hawaii.gov: listed cancers are leukemia, multiple myeloma, non-Hodgkin lymphoma, and cancer of the lung, brain, stomach, esophagus, intestines, rectum, kidney, bladder, prostate, breast, female reproductive organs, or testes. Section 88-79(b), read on capitol.hawaii.gov (data.capitol.hawaii.gov) on November 12, 2026.</li>
     <li>Centers for Disease Control and Prevention, <em>MMWR</em> Vol. 74, No. 3, February 6, 2025, "Notes from the Field: Serum Concentrations of Perfluoroalkyl and Polyfluoroalkyl Substances Among First Responders to the Maui Wildfires - Hawaii, September 2023"; and the National Institute for Occupational Safety and Health, Health Hazard Evaluation Reports 2023-0136 and 2023-0142-3400, July 2024.</li>
     <li>Berger W, et al., "Rescuers at risk: a systematic review and meta-regression analysis of the worldwide current prevalence and correlates of PTSD in rescue workers," <em>Social Psychiatry and Psychiatric Epidemiology</em>, 2012 (PubMed 21681455): pooled current prevalence of 10 percent, 28 studies.</li>
-    <li>Ruderman Family Foundation, white paper on police officer and firefighter suicide, April 2018, using reports to the Firefighter Behavioral Health Alliance: at least 103 firefighter and EMS suicides in 2017, and 93 firefighter line-of-duty deaths.</li>
+    <li>Ruderman Family Foundation, white paper on police officer and firefighter suicide, April 10, 2018 (rudermanfoundation.org): at least 103 firefighter suicides in 2017 and 93 firefighter line-of-duty deaths, with the Firefighter Behavioral Health Alliance estimate that about 40 percent of firefighter suicides are reported. The 2022 update (126 firefighter and EMS suicides in 2017) is described in the foundation's press release.</li>
     <li>Civil Beat, August 22, 2023, "Maui First Responders Battled Blaze As Their Own Homes Burned": five IAFF peer support professionals sent to Maui; Lahaina firefighters who lost their homes, per officials from both unions; a firefighter's account of flashbacks.</li>
     <li>Hawaii Fire Fighters Association, IAFF Local 1463, Collective Bargaining Agreement, July 1, 2021 to June 30, 2025, Section 20 (Hours of Work): "an average fifty-six (56) hours per week" over "a nine (9) week cycle utilizing twenty-four (24) hour shifts." Published by the Hawaii Department of Human Resources Development at dhrd.hawaii.gov.</li>
     <li>Barger LK, et al., "Common sleep disorders increase risk of motor vehicle crashes and adverse health outcomes in firefighters," <em>Journal of Clinical Sleep Medicine</em>, March 15, 2015 (PubMed 25580602): 6,933 firefighters in 66 U.S. departments, 37.2 percent screened positive for a sleep disorder.</li>
-    <li>U.S. Fire Administration, 2024 Summit, Recruitment and Retention Workgroup report: about 62,100 fewer firefighters than in 2010, citing the National Fire Protection Association's 2022 U.S. Fire Department Profile.</li>
+    <li>U.S. Fire Administration, 2024 Summit, Recruitment and Retention Workgroup report: 1,041,200 career and volunteer firefighters in 2020, about 62,100 fewer than in 2010, citing the National Fire Protection Association's 2022 U.S. Fire Department Profile.</li>
     <li>Percentages in the exam table, and the 9 percent and 14 percent restatements of the cancer ratios, are arithmetic on the figures above and are labeled as such.</li>
   </ul>
 </div>

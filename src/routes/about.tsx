@@ -94,6 +94,8 @@ function AboutPage() {
             federal statutes such as the FLSA Section 7(k) exemption, binding
             arbitration awards, professional compensation studies, national
             standards like NFPA 1710, and established Hawaii news organizations.
+            Where an article relies on someone with direct knowledge instead of
+            a published record, it says so.
             Dollar figures for multi-year scenarios are clearly labeled as
             estimates. Each article identifies the sources behind its claims so
             readers can verify the information independently. For the full

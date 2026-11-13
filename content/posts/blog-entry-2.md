@@ -1,17 +1,17 @@
 ---
 date: "2026-05-15"
-updated: "2026-07-03"
+updated: "2026-11-12"
 title: "The Distance Between Recognition and Compensation"
 slug: "recognition_without_compensation_is_just_words"
 seoTitle: "Hawaii Firefighter Pay: Recognition vs. the Contract"
-metaDescription: "Hawaii counties issued firefighter proclamations the same year they finalized a below-inflation contract. The gap between recognition and real pay."
-summary: "On International Firefighters' Day, counties across Hawaii issued proclamations honoring their firefighters. In the same year, they finalized a below-inflation contract. Here is the difference between recognition and compensation."
+metaDescription: "Hawaii counties honored firefighters the same year they funded raises below police and below 2026 inflation. The gap between recognition and real pay."
+summary: "On International Firefighters' Day, counties across Hawaii honored their firefighters. In the same year, they funded a contract with raises below what police won and below 2026 price growth. Here is the difference between recognition and compensation."
 categories:
   - Recognition
   - Hawaii
 image: placeholder.png
 kicker: "The Human Cost Behind the Badge"
-subtitle: "On International Firefighters' Day, counties across Hawaii issued proclamations honoring their firefighters. In the same year, they finalized a below-inflation contract. Here is the difference between recognition and compensation."
+subtitle: "On International Firefighters' Day, counties across Hawaii honored their firefighters. In the same year, they funded a contract with raises below what police won and below 2026 price growth. Here is the difference between recognition and compensation."
 byline: "PublicSafetyFactsHawaii · May 2026 · Public Safety Compensation Series"
 masthead: "Community Education · State of Hawaii · May 2026 · Public Safety Compensation Series"
 ---
@@ -30,15 +30,15 @@ masthead: "Community Education · State of Hawaii · May 2026 · Public Safety C
 
 <p>The men and women of Hawaii's fire departments do show up fully committed, every single day, for some of the most demanding and remote emergency conditions in the country, from the urban density of Honolulu to the lava fields of Hawaii Island to the valleys of Maui and the remote coastlines of Kauai. That dedication is real, and it runs deep across every island and every station.</p>
 
-<p>But there is something the proclamations did not say. <strong>Morale across Hawaii's fire departments is low.</strong> Not because of the training. Not because of the equipment. Not because of any wavering in the commitment to these communities. It is low because for decades the profession has been undervalued, and across Hawaii the gap between what firefighters earn and what it costs to live here has become impossible to ignore.</p>
+<p>But there is something the proclamations did not say. <strong>Many firefighters say morale across Hawaii's fire departments is low.</strong> Not because of the training. Not because of the equipment. Not because of any wavering in the commitment to these communities. They say it is low because for decades the profession has been undervalued, and across Hawaii the gap between what firefighters earn and what it costs to live here has become impossible to ignore.</p>
 
-<p>Hawaii's firefighters already spend roughly a third of their lives away from their families. And when they come home, many head straight to a second or third job just to keep the lights on and food on the table. That is the reality behind the uniform, on every island, in every county, and it is carried as much by the families at home as by the firefighters themselves. A proclamation does not change that reality. The people who carry it have their own article: <a href="/posts/the_family_behind_the_firefighter_badge">The Family Behind the Badge</a>.</p>
+<p>Hawaii's firefighters already spend roughly a third of their time on shift, away from their families: the contract schedules 72 hours in every nine-day work period, a 56-hour average week out of 168. And when they come home, some work second jobs to keep up with the cost of living. That is the reality behind the uniform, on every island, in every county, and it is carried as much by the families at home as by the firefighters themselves. A proclamation does not change that reality. The people who carry it have their own article: <a href="/posts/the_family_behind_the_firefighter_badge">The Family Behind the Badge</a>.</p>
 
 <div class="pull-quote">
   <p>A proclamation honors the work. A contract sustains the family. Firefighters and their families are asking for both.</p>
 </div>
 
-<p>We are grateful for the recognition of International Firefighters' Day. We honor what it represents. But a county's commitment to its firefighters has to extend beyond the proclamation. A formal acknowledgment of service, issued in the same year a below-inflation contract was finalized statewide, does not close the gap. It names it.</p>
+<p>We are grateful for the recognition of International Firefighters' Day. We honor what it represents. But a county's commitment to its firefighters has to extend beyond the proclamation. A formal acknowledgment of service, issued in the same year a statewide contract set firefighter raises at 3% in 2025 and 3% in 2026, while Urban Hawaii prices rose 5.2% in the 12 months ending September 2026 (U.S. Bureau of Labor Statistics), does not close the gap. It names it.</p>
 
 <div class="divider">· ◆ ·</div>
 
@@ -46,7 +46,7 @@ masthead: "Community Education · State of Hawaii · May 2026 · Public Safety C
 
 <p>This article is not asking for anger. It is asking for awareness. Hawaii's firefighters became firefighters because they love these communities. They will keep showing up because that is who they are. They are not asking the public to be outraged on their behalf.</p>
 
-<p>They are asking the community to understand what a proclamation leaves out. The same counties that issued statements celebrating Hawaii's firefighters also finalized a compensation package that leaves them falling further behind every year. The contract is settled, but the officials who shaped it are still in office across all four counties, and the next contract cycle will come. The community gets to decide whether recognition and compensation are consistent with each other.</p>
+<p>They are asking the community to understand what a proclamation leaves out. The same counties that issued statements celebrating Hawaii's firefighters also funded an arbitrated compensation package whose raises trail the police award (about 11.5% over four years against 21.6%, before an August 2026 settlement that continued step increases and added 1.5% in 2027 and 2028). The award is final, but the officials who shaped it are still in office across all four counties, and the next contract cycle will come. The community gets to decide whether recognition and compensation are consistent with each other.</p>
 
 <div class="data-callout">
   <div class="callout-label">The Rest of the Picture</div>
@@ -57,7 +57,9 @@ masthead: "Community Education · State of Hawaii · May 2026 · Public Safety C
   <h3>Sources &amp; References</h3>
   <ul>
     <li>International Firefighters' Day proclamations issued by Hawaii counties</li>
-    <li>Statewide firefighter (BU-11) contract outcome, finalized 2026; see the Two-Tier article for the figures</li>
+    <li>Statewide firefighter (BU-11) arbitration award of March 30, 2026 and the August 2026 settlement; see the Two-Tier article for the figures and sources</li>
+    <li>U.S. Bureau of Labor Statistics, Consumer Price Index, Honolulu Area, September 2026 (released October 14, 2026)</li>
+    <li>HFFA Collective Bargaining Agreement, Section 20 (72 scheduled hours per nine-day work period); the schedule is described in the Federal Exemption article</li>
     <li>Recruitment, cost-of-living, and family detail are carried in the linked companion articles</li>
     <li>Part of the PublicSafetyFactsHawaii Public Safety Compensation Series</li>
   </ul>

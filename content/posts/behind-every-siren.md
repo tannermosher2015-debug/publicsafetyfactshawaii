@@ -1,5 +1,6 @@
 ---
 date: "2026-07-07"
+updated: "2026-11-12"
 title: "Behind Every Siren"
 titleHtml: "Behind Every <em>Siren</em>"
 slug: "behind_every_siren"
@@ -37,23 +38,23 @@ masthead: "Community Education · Recognition · Public Safety"
 <div class="stat-row">
   <div class="stat-box featured">
     <div class="stat-num">$43K</div>
-    <div class="stat-label">Where an account clerk who keeps the department's books starts, before Maui's cost of living</div>
+    <div class="stat-label">Where an account clerk (state pay grade SR-11) starts, before Hawaii's cost of living</div>
   </div>
   <div class="stat-box">
     <div class="stat-num">$23K</div>
-    <div class="stat-label">Its real mainland buying power once Maui housing is counted (about $39K on the conservative federal basis)</div>
+    <div class="stat-label">Its real mainland buying power once Hawaii housing is counted (about $39K on the conservative federal basis)</div>
   </div>
   <div class="stat-box">
     <div class="stat-num">None</div>
-    <div class="stat-label">Union voice for the "confidential" staff, shut out of collective bargaining</div>
+    <div class="stat-label">Union voice for staff designated "confidential," excluded from collective bargaining</div>
   </div>
 </div>
 
-<p>Here is the part that should sit with us. On Maui, the cost of living is among the highest in the nation. An account clerk who keeps the department's books starts at around $43,000 a year. Measured against what things actually cost here, that paycheck carries the real buying power of roughly $23,000 to $39,000 on the mainland, depending on how you count housing. On an island where the median home price runs past a million dollars and rent swallows a whole check, that is not a wage a family can build a life on. And these are some of the lowest-paid positions in the entire department. A support clerk can start even lower.</p>
+<p>Here is the part that should sit with us. On Maui, the cost of living is among the highest in the nation. On the state pay scale, an account clerk who keeps a department's books (grade SR-11) starts at around $43,000 a year. Measured against what things actually cost in Hawaii, that paycheck carries the real buying power of roughly $23,000 to $39,000 on the mainland, depending on how you count housing. On an island where the median single-family home price runs past a million dollars and rent swallows a whole check, that is not a wage a family can build a life on. And these are among the lowest-paid positions in a fire department. A support clerk can start even lower.</p>
 
 <div class="data-callout">
   <div class="callout-label">The quieter injustice</div>
-  <p>Many of these workers are classified as "confidential" employees, which in the language of Hawaii civil service means they are excluded from collective bargaining. They have no union at the table. When a raise does come, it is not because anyone fought for them at a contract negotiation, it is because someone chose to extend it. The personnel clerks who process everyone else's raises cannot bargain for their own.</p>
+  <p>Some of these workers are designated "confidential" employees, which under Hawaii's collective bargaining law means they handle confidential employee-employer relations matters and are excluded from collective bargaining. They have no union at the table. When a raise comes, it is set by the employer, not negotiated for them, though by law it must be no less than the increase negotiated for comparable employees. The personnel staff who process everyone else's raises can be among those who cannot bargain for their own.</p>
 </div>
 
 <p>It is not that the raises never come. It is that even after them, the floor stays low, in one of the most expensive places in America to live.</p>
@@ -76,8 +77,8 @@ masthead: "Community Education · Recognition · Public Safety"
 <div class="sources">
   <h3>Primary sources</h3>
   <ul>
-    <li><strong>Job classifications and salary ranges.</strong> State of Hawaii Department of Human Resources Development, Compensation Plan 2025 (class-to-salary-range assignments) and the Bargaining Unit 03 salary schedule effective July 1, 2025. Account Clerk III is salary range SR-11, which runs $43,272 to $64,056 a year; several support classifications start lower.</li>
-    <li><strong>Cost-of-living adjustment.</strong> C2ER/MERIC Cost-of-Living Index (Q1 2026, housing-inclusive) and BEA Regional Price Parities (2023, all-items federal basis), the same measures used in our Maui firefighter salary benchmark. A $43,272 Maui salary equals roughly $23,400 to $39,300 in mainland buying power.</li>
-    <li><strong>Confidential, excluded status.</strong> Hawaii Revised Statutes chapter 89C and the DHRD classification plan: employees designated "confidential" (bargaining-unit code 63) are excluded from collective bargaining, and the appointing authority sets their pay adjustments, which must be no less than the applicable negotiated increase.</li>
+    <li><strong>Job classifications and salary ranges.</strong> State of Hawaii Department of Human Resources Development, Compensation Plan 2025 (class-to-salary-range assignments) and the Bargaining Unit 03 salary schedule effective July 1, 2025 (unchanged on the July 1, 2026 schedule). On the state scale, Account Clerk III is salary range SR-11, which runs $43,272 to $64,056 a year; several support classifications start lower. Maui County's own job postings list Account Clerk III at a higher grade, SR-13, and we did not find the county's own pay range for it, so the $43,272 here is the state scale's SR-11 starting step.</li>
+    <li><strong>Cost-of-living adjustment.</strong> C2ER/MERIC Cost of Living Index, Hawaii statewide composite (housing-inclusive; 186.0 in the third quarter of 2026) and BEA Regional Price Parities, Hawaii all-items (109.7 for 2023, federal basis). A $43,272 salary equals roughly $23,300 to $39,400 in mainland buying power on those two measures. BEA's Kahului-Wailuku-Lahaina parity (107.2 for 2023) gives about $40,400.</li>
+    <li><strong>Confidential, excluded status.</strong> Hawaii Revised Statutes section 89-6(f)(5) excludes from collective bargaining any "individual concerned with confidential matters affecting employee-employer relations." Section 89C-2(4) provides that adjustments for excluded employees under the same classification systems "shall be not less than those provided under collective bargaining agreements for employees hired on a comparable basis."</li>
   </ul>
 </div>

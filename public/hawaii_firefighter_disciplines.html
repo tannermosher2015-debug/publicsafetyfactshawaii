@@ -10,20 +10,20 @@
 <meta property="og:site_name" content="PublicSafetyFactsHawaii" />
 <meta property="og:url" content="https://publicsafetyfactshawaii.org/hawaii_firefighter_disciplines.html" />
 <meta property="og:title" content="What Hawaii Firefighters Face for Us" />
-<meta property="og:description" content="The range of disciplines behind a single job title — and the hazards that come with each." />
+<meta property="og:description" content="The range of disciplines behind a single job title, and the hazards that come with each." />
 <meta property="og:image" content="https://publicsafetyfactshawaii.org/og-default.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="What Hawaii Firefighters Face for Us" />
-<meta name="twitter:description" content="The range of disciplines behind a single job title — and the hazards that come with each." />
+<meta name="twitter:description" content="The range of disciplines behind a single job title, and the hazards that come with each." />
 <meta name="twitter:image" content="https://publicsafetyfactshawaii.org/og-default.jpg" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "NewsArticle",
   "headline": "What Hawaii Firefighters Face for Us",
-  "description": "The range of disciplines behind a single job title — and the hazards Hawaii firefighters face for their communities.",
+  "description": "The range of disciplines behind a single job title, and the hazards Hawaii firefighters face for their communities.",
   "url": "https://publicsafetyfactshawaii.org/hawaii_firefighter_disciplines.html",
   "image": "https://publicsafetyfactshawaii.org/og-default.jpg",
   "mainEntityOfPage": { "@type": "WebPage", "@id": "https://publicsafetyfactshawaii.org/hawaii_firefighter_disciplines.html" },
@@ -45,7 +45,7 @@
 <link href="/fonts.css" rel="stylesheet" />
 <style>
   :root {
-    /* Navy + gold — matches the PublicSafetyFactsHawaii logo. */
+    /* Navy + gold, matches the PublicSafetyFactsHawaii logo. */
     --navy: #0F1F3D;
     --navy-mid: #1A3260;
     --gold: #C9A84C;
@@ -61,6 +61,23 @@
   }
 
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  .skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    z-index: 1000;
+    padding: 10px 16px;
+    background: var(--text);
+    color: #fff;
+    font-weight: 600;
+  }
+  .skip-link:focus { left: 8px; top: 8px; }
+  a:focus-visible {
+    outline: 3px solid var(--gold-light);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 5px var(--navy);
+  }
 
   body {
     background: var(--cream);
@@ -373,14 +390,14 @@
 </head>
 <body>
 
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
 <!-- NAV -->
-<div class="topbar">
+<nav class="topbar" aria-label="Site">
   <a href="/">&#8592; Back to PublicSafetyFactsHawaii</a>
-  <span>|</span>
-  <a href="/">Community Education</a>
-  <span>|</span>
-  <a href="/category/Public%20Safety">Public Safety</a>
-</div>
+</nav>
+
+<main id="main-content">
 
 <!-- HERO -->
 <div class="hero">
@@ -405,7 +422,7 @@
     Hawaii is not a simple place to be a firefighter. The islands produce a range of emergencies that is broader than almost anywhere else in the country. Ocean. Volcano. Wildland. Urban. Industrial. The person who shows up when you call carries training for all of it.
   </p>
 
-  <div class="ornament">&#9670; &nbsp; &#9670; &nbsp; &#9670;</div>
+  <div class="ornament" aria-hidden="true">&#9670; &nbsp; &#9670; &nbsp; &#9670;</div>
 
   <span class="section-label">The Disciplines</span>
   <h2>What a Hawaii Firefighter Is Prepared to Do</h2>
@@ -419,7 +436,7 @@
       </div>
       <div class="disc-body">
         <div class="disc-name">Structural Firefighting</div>
-        <p class="disc-desc">Interior attack inside burning homes and buildings, often in zero visibility with no ability to see or breathe without the equipment on their back. Firefighters read fire behavior, ventilate structures, and search for victims in conditions that cannot be improvised through. Recruit class dedicates roughly a month to structure fire alone before a firefighter ever steps through a burning door, and the learning deepens with every shift after that. This is the work most people picture. It is also the foundation everything else is built on.</p>
+        <p class="disc-desc">Interior attack inside burning homes and buildings, often in zero visibility with no ability to see or breathe without the equipment on their back. Firefighters read fire behavior, ventilate structures, and search for victims in conditions that cannot be improvised through. Recruits train in structure fire before a firefighter ever steps through a burning door, and the learning deepens with every shift after that. This is the work most people picture. It is also the foundation everything else is built on.</p>
       </div>
     </div>
 
@@ -601,7 +618,7 @@
 
   </div><!-- end grid -->
 
-  <div class="ornament">&#9670; &nbsp; &#9670; &nbsp; &#9670;</div>
+  <div class="ornament" aria-hidden="true">&#9670; &nbsp; &#9670; &nbsp; &#9670;</div>
 
   <div class="pull-quote">
     <p>"The same crew that pulls someone from a burning building on Monday may be in the ocean on Tuesday and on a cliff face by Wednesday. That is not an exaggeration. That is the job."</p>
@@ -663,6 +680,8 @@
   </div>
 
 </div><!-- end article -->
+
+</main>
 
 <script>
   fetch("/api/views", {

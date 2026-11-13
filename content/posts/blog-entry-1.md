@@ -1,18 +1,18 @@
 ---
 date: "2026-04-17"
-updated: "2026-07-03"
+updated: "2026-11-12"
 title: "Hawaii's Two-Tier Public Safety System"
 titleHtml: "Hawaii's <em>Two-Tier</em> Public Safety System"
 slug: "hawaii_s_two-tier_public_safety_system"
-seoTitle: "Hawaii Firefighter Pay vs. Police: Half the Raise"
-metaDescription: "Hawaii police won 5% annual raises with step increases. Firefighters got half that and a four-year step freeze. The official numbers, side by side."
-summary: "Police officers just won the largest pay increase in nearly two decades. Hawaii's firefighters received less than half that - with no step raises for four years. Both outcomes are now final. Here's what the numbers actually say."
+seoTitle: "Hawaii Firefighter Pay vs. Police: The Raise Gap"
+metaDescription: "Hawaii police won 5% annual raises plus steps. Firefighters won 3% to 2.5%, then a proposed August 2026 settlement kept steps. The records, side by side."
+summary: "Police officers won the largest pay increase in at least 17 years. Hawaii's firefighters were awarded about half the across-the-board raise, with no step line in the award's cost items. An August 2026 settlement now before the county councils continues steps and adds 1.5% in 2027 and 2028. Here's what the records say."
 categories:
   - Pay Equity
   - Hawaii
 image: placeholder.png
 kicker: "Public Safety Fact Check"
-subtitle: "Police officers just won the largest pay increase in nearly two decades. Hawaii's firefighters received less than half that - with no step raises for four years. Both outcomes are now final. Here's what the numbers actually say."
+subtitle: "Police officers won the largest pay increase in at least 17 years. Hawaii's firefighters were awarded about half the across-the-board raise, with no step line in the award's cost items. An August 2026 settlement now before the county councils continues steps and adds 1.5% in 2027 and 2028. Here's what the records say."
 byline: "Based on Official State Records, Arbitration Awards & Published Government Documents"
 masthead: "Community Education · State of Hawaii · April 2026 · Public Safety Compensation Series"
 ---
@@ -25,32 +25,34 @@ masthead: "Community Education · State of Hawaii · April 2026 · Public Safety
 
 <h2 class="section-head">The Police Contract: A Historic Win</h2>
 
-<p>In September 2025, Arbitrator Russell Higa issued a binding award covering the State of Hawaii Organization of Police Officers (SHOPO/BU-12) for 2025 through 2029. It was, by nearly every account, extraordinary.</p>
+<p>On September 24, 2025, Arbitrator Russell Higa issued a binding award covering the State of Hawaii Organization of Police Officers (SHOPO/BU-12) for July 1, 2025 through June 30, 2029. It was, by nearly every account, extraordinary.</p>
 
-<p>The arbitrator awarded <strong>5% across-the-board (ATB) wage increases every single year</strong> - 5% in 2025, 5% in 2026, 5% in 2027, and 5% in 2028. He described it as necessary to address what he called a vacancy crisis of <em>"epic proportions"</em> that posed <em>"a real and significant danger to public safety."</em> Hawaii Public Radio called it the largest police raise in at least 17 years.</p>
+<p>The arbitrator awarded <strong>5% across-the-board (ATB) wage increases every single year</strong> - 5% in 2025, 5% in 2026, 5% in 2027, and 5% in 2028, each effective July 1. He described the problem as a vacancy crisis that has <em>"reached epic proportions"</em> and poses <em>"a real and significant danger to public safety."</em> Hawaii Public Radio reported it as the biggest raise police have received in at least 17 years.</p>
 
 <div class="pull-quote">
-  <p>"Vacancies had reached epic proportions such that there exists a real and significant danger to public safety."</p>
-  <cite>Arbitrator Russell Higa, SHOPO 2025 to 2029 Award, September 24, 2025</cite>
+  <p>"The number of vacancies in the four county police departments is untenable and has reached epic proportions such that there exists a real and significant danger to public safety."</p>
+  <cite>Arbitrator Russell Higa, SHOPO 2025 to 2029 Award, September 24, 2025, as quoted by SHOPO and the Honolulu Star-Advertiser</cite>
 </div>
 
-<p>On top of the ATB raises, SHOPO officers continue receiving <strong>step advancements</strong> - automatic pay increases tied to years of service, worth roughly 4% per step - in every year of the contract. They also received a $1,800 retention bonus and an increase in the employer's health insurance contribution from 84.3% to 90% of the total premium. The total four-year cost to the City and County of Honolulu alone: <strong>$221.2 million</strong> - 62% more than the prior contract.</p>
+<p>On top of the ATB raises, SHOPO officers continue receiving <strong>step advancements</strong> - automatic pay increases tied to years of service, worth roughly 4% per step - in every year of the contract. They also received a one-time $1,800 retention bonus (for pay ranges P07 to P15), and the cap on the employer's share of the health premium is 90%. The estimated four-year salary cost to the City and County of Honolulu alone, with wage-related fringe benefits, is <strong>$221.2 million</strong>, about 62% more than the $136.7 million the Honolulu City Council was told the prior contract would cost over three years.</p>
 
-<p>Nobody is arguing the police didn't deserve it. The vacancy crisis is real. The cost of living in Hawaii is brutal. Mainland departments are aggressively recruiting Hawaii officers. The arbitrator weighed all of this and concluded that 5% per year was, in his words, <em>"both reasonable and appropriate."</em></p>
+<p>Nobody is arguing the police didn't deserve it. The vacancy crisis is real. The cost of living in Hawaii is brutal. The arbitrator weighed the evidence and awarded 5% per year.</p>
 
 <div class="divider">· ◆ ·</div>
 
-<h2 class="section-head">The Firefighter Contract: The Arbitrator's Decision</h2>
+<h2 class="section-head">The Firefighter Contract: The Award and the Settlement</h2>
 
-<p>Hawaii firefighters - represented by the Hawaii Fire Fighters Association (HFFA/BU-11) - received a very different outcome for the same 2025 to 2029 contract period. An arbitration decision and award dated <strong>March 30, 2026</strong> is now final and binding under Section 89-11(g), Hawaii Revised Statutes. The Mayor submitted the cost items to the Maui County Council on April 9, 2026, and the Council approved them via Resolution No. 26-74 on <strong>April 17, 2026</strong>.</p>
+<p>Hawaii firefighters - represented by the Hawaii Fire Fighters Association (HFFA/BU-11) - received a very different outcome for the same 2025 to 2029 contract period. An arbitration decision and award dated <strong>March 30, 2026</strong> (Arbitrator Thomas F. Levak) is final and binding under Section 89-11(g), Hawaii Revised Statutes. The cost items went to the county councils in April 2026, and the Maui County Council approved them via Resolution No. 26-74 on <strong>April 17, 2026</strong>.</p>
 
-<p>The awarded contract provides across-the-board increases of <strong>3% in 2025, 3% in 2026, 2.5% in 2027, and 2.5% in 2028.</strong> Compounded over four years, that totals approximately <strong>11.46%</strong> - compared to SHOPO's <strong>21.55%</strong> over the same period.</p>
+<p>The awarded contract provides across-the-board increases of <strong>3% in 2025, 3% in 2026, 2.5% in 2027, and 2.5% in 2028</strong>, each effective July 1. Compounded over four years, that totals approximately <strong>11.46%</strong> - compared to SHOPO's <strong>21.55%</strong> over the same period.</p>
 
-<p>But the ATB gap is only part of the story. The firefighter contract also includes <strong>zero step advancements for all four years.</strong> No catch-up steps. No service steps. No exceptions. A firefighter who would otherwise be eligible for a step increase - worth roughly 4% in additional pay - receives nothing. Meanwhile, every police officer in Hawaii continues advancing through their step schedule without interruption.</p>
+<p>The step question has changed since this article was first published. The cost-item summaries for the award list only across-the-board raises. Unlike the SHOPO summary, they carry no "continuation of step movement" line, and this article originally reported a four-year step freeze on that basis. In August 2026, a settlement of the union's two Hawaii Labor Relations Board cases came before the county councils. Kauai County Bill No. 3002, introduced August 12, 2026, would <strong>continue the step movement plan in every year from July 1, 2025 through June 30, 2029</strong> and add <strong>an extra 1.50% across-the-board raise on July 1, 2027 and July 1, 2028</strong>, for 4.0% in each of those years instead of 2.5%. The Maui County Council's August 25, 2026 agenda carried Resolution No. 26-133, authorizing settlement of the same two cases. With the settlement, the four-year across-the-board total compounds to approximately <strong>14.7%</strong>, about two-thirds of the police figure. We have not confirmed that the State and every county have formally approved it.</p>
+
+<p>So the raise gap is narrower than the award alone made it look, but it has not closed. Police get 5% every year, and the settlement leaves firefighters at 3%, 3%, 4% and 4%. Steps now run on both pay schedules, and each one is worth roughly 4%. A pay step is the difference between a raise that grows with seniority and one that does not, which is why the step language mattered.</p>
 
 <div class="data-callout">
   <div class="callout-label">Real-Dollar Impact - Based on an $80,000 Base Salary</div>
-  <p>By June 2029, a police officer on an $80,000 base who advances even <strong>one step</strong> will earn approximately <strong>$101,130/year</strong> - a gain of over $21,000 annually.<br><br>A firefighter on the same $80,000 base under the awarded contract will earn approximately <strong>$89,170/year</strong> - a gain of about $9,170 annually.<br><br>That's a gap of roughly <strong>$11,960 per year</strong>, per firefighter - for doing comparable work under the same employer.<br><br>For context on scale: the total additional cost of the HFFA contract to Maui County alone - covering approximately 325 firefighters - is <strong>$5.49M in FY2026, rising to $9.86M by FY2029</strong> (Maui County Resolution No. 26-74). The SHOPO contract cost Honolulu $221.2 million over four years - but HPD employs roughly ten times as many uniformed personnel. These are not comparable department sizes; the gap in per-member outcomes is what matters.</p>
+  <p>By June 2029, a police officer on an $80,000 base who advances even <strong>one step</strong> will earn approximately <strong>$101,130/year</strong> - a gain of over $21,000 annually.<br><br>A firefighter on the same $80,000 base who also advances one step, under the award plus the settlement, will earn approximately <strong>$95,470/year</strong> - a gain of about $15,470 annually. Under the March award alone, with no step, it would have been about $89,170.<br><br>That's a gap of roughly <strong>$5,660 per year</strong>, per member, with the settlement, against about $11,960 under the award alone with no step.<br><br>For context on scale, using Honolulu's own cost reports: the police contract is estimated at $221.2 million over fiscal 2026 to 2029 for 1,765 included positions. The firefighter award was estimated at $53.2 million over the same years for 1,040 included positions, before the settlement. Both totals include wage-related fringe benefits. The gap in per-member outcomes is what matters.</p>
 </div>
 
 <div class="compare-section">
@@ -67,21 +69,21 @@ masthead: "Community Education · State of Hawaii · April 2026 · Public Safety
         <li>Year 4 ATB (2028) <span class="val">5%</span></li>
         <li>Step Movement <span class="val"><span class="step-badge step-yes">✓ All 4 Years</span></span></li>
         <li>Retention Bonus <span class="val">$1,800</span></li>
-        <li>EUTF Contribution <span class="val">90%</span></li>
+        <li>Health Premium Cap (EUTF) <span class="val">90%</span></li>
       </ul>
     </div>
     <div class="compare-card fire">
-      <div class="label">HFFA / Firefighters (BU-11) - Final Award</div>
-      <div class="big-stat">~11.5%</div>
-      <div class="stat-label">4-Year Compounded ATB Increase - Arbitration Award, March 30, 2026</div>
+      <div class="label">HFFA / Firefighters (BU-11) - Award and Settlement</div>
+      <div class="big-stat">~14.7%</div>
+      <div class="stat-label">4-Year Compounded ATB Increase - March 30, 2026 Award plus August 2026 Settlement (~11.5% under the award alone)</div>
       <ul class="detail-list">
         <li>Year 1 ATB (2025) <span class="val">3%</span></li>
         <li>Year 2 ATB (2026) <span class="val">3%</span></li>
-        <li>Year 3 ATB (2027) <span class="val">2.5%</span></li>
-        <li>Year 4 ATB (2028) <span class="val">2.5%</span></li>
-        <li>Step Movement <span class="val"><span class="step-badge step-no">✗ Zero - 4 Years</span></span></li>
+        <li>Year 3 ATB (2027) <span class="val">4% (2.5% + 1.5%)</span></li>
+        <li>Year 4 ATB (2028) <span class="val">4% (2.5% + 1.5%)</span></li>
+        <li>Step Movement <span class="val"><span class="step-badge step-yes">✓ Continued (settlement)</span></span></li>
         <li>Retention Bonus <span class="val">None</span></li>
-        <li>EUTF Contribution <span class="val">n/a</span></li>
+        <li>Health Premium Cap (EUTF) <span class="val">90%</span></li>
       </ul>
     </div>
   </div>
@@ -102,28 +104,28 @@ masthead: "Community Education · State of Hawaii · April 2026 · Public Safety
   <div class="bar-row">
     <div class="bar-name">Firefighters</div>
     <div class="bar-track">
-      <div class="bar-fill fire-bar">~24% growth</div>
+      <div class="bar-fill fire-bar">~28% growth</div>
     </div>
   </div>
 </div>
 
-<p>Over those eight years, police officer base pay will have grown by approximately <strong>40%</strong> - and that's before accounting for step advancements, which continued throughout. Firefighter base pay will have grown by approximately <strong>24%</strong> in ATB raises - and step advancements are frozen entirely for the final four years.</p>
+<p>Over those eight years, police officer base pay will have grown by approximately <strong>41%</strong> in ATB raises (5% in each of 2022, 2023 and 2024, then 5% in each of 2025 through 2028) - and that's before accounting for step advancements, which continued throughout. Firefighter base pay will have grown by approximately <strong>28%</strong> in ATB raises with the August 2026 settlement (0% in 2021, 3% in 2022, 4% in 2023, 4% in 2024, then 3%, 3%, 4% and 4%), or about <strong>24%</strong> under the March 2026 award alone. Steps continued for firefighters through 2025, and the settlement continues them through 2029.</p>
 
-<p>The step freeze matters more than it might appear. Step advancement is not a bonus or a perk - it has been a core, continuous feature of Hawaii public safety compensation for decades. SHOPO's arbitrator retained it without controversy in both recent contracts. Eliminating it for firefighters while preserving it for police creates a structural disparity that doesn't show up in the headline ATB percentages. It compounds silently, year after year.</p>
+<p>Step advancement is not a bonus or a perk - it has been a core, continuous feature of Hawaii public safety compensation for decades. The award's cost items listed none for firefighters, which would have created a structural disparity that does not show up in the headline ATB percentages. The settlement removes that disparity. It does not remove the ATB gap, and the ATB gap compounds year after year.</p>
 
 <div class="divider">· ◆ ·</div>
 
 <h2 class="section-head">The Same Conditions Apply - Regardless of Who's at the Table</h2>
 
-<p>Here's what makes this comparison particularly instructive: SHOPO and HFFA went through separate arbitration processes with different arbitrators. But the underlying conditions that drove the police award - workforce shortages, cost of living, competitive pressure - don't disappear because a different union is at the table. The housing numbers above speak for themselves on cost of living. Two other factors are equally important.</p>
+<p>Here's what makes this comparison particularly instructive: SHOPO and HFFA went through separate arbitration processes with different arbitrators (Higa for SHOPO, Levak for HFFA). But the underlying conditions that drove the police award - workforce shortages, cost of living, competitive pressure - don't disappear because a different union is at the table. The housing numbers below speak for themselves on cost of living. Two other factors are equally important.</p>
 
-<p><strong>Workforce shortages.</strong> The SHOPO arbitrator awarded historic raises specifically to address a vacancy crisis. Fire departments across Hawaii face their own retention and recruitment challenges - and the pipeline problem runs deeper than just competing with mainland agencies. Hawaii firefighting requires people who know these islands: the terrain, the communities, the unique hazards. When compensation fails to keep pace, qualified local candidates choose other careers or other employers, and that institutional knowledge walks out the door permanently. A package that lags behind inflation and behind what police are earning will not attract or retain the local talent this job demands.</p>
+<p><strong>Workforce shortages.</strong> The SHOPO arbitrator awarded historic raises specifically to address a vacancy crisis. Fire departments across Hawaii face their own retention and recruitment challenges - and the pipeline problem runs deeper than just competing with mainland agencies. Hawaii firefighting requires people who know these islands: the terrain, the communities, the unique hazards. When compensation fails to keep pace, qualified local candidates choose other careers or other employers, and that institutional knowledge walks out the door permanently. A package that lags behind inflation and behind what police are earning will not attract or retain the local talent this job demands. On inflation, the Bureau of Labor Statistics reported that consumer prices in Urban Hawaii rose 5.2% in the 12 months ending September 2026, against a 3% firefighter raise on July 1, 2026.</p>
 
-<p><strong>The public safety standard.</strong> The arbitrator found that 5% per year was the appropriate number for uniformed public safety work in Hawaii in this economic environment. That finding was not specific to police work. It was a statement about what the labor market, the cost of living, and the nature of public safety employment require.</p>
+<p><strong>The public safety standard.</strong> The SHOPO arbitrator's finding rested on police vacancies. The pressures behind it - the labor market, the cost of living, and the nature of public safety employment - are not unique to police work, and the same state law and the same employers apply to both groups.</p>
 
 <div class="pull-quote">
-  <p>The proposed firefighter package offers less than half the annual ATB rate awarded to police officers - for the same employer, under the same state law, in the same economic environment.</p>
-  <cite>Based on SHOPO arbitration award (Sept. 24, 2025), HFFA arbitration award (March 30, 2026), and Maui County Resolution No. 26-74</cite>
+  <p>The firefighters' annual across-the-board raises are 3% to 2.5% under the award, and 4% in the last two years under the settlement. Police officers were awarded 5% every year - for the same employers, under the same state law, in the same economic environment.</p>
+  <cite>Based on SHOPO arbitration award (Sept. 24, 2025), HFFA arbitration award (March 30, 2026), Maui County Resolution No. 26-74, and Kauai County Bill No. 3002 (August 2026)</cite>
 </div>
 
 <div class="divider">· ◆ ·</div>
@@ -132,39 +134,39 @@ masthead: "Community Education · State of Hawaii · April 2026 · Public Safety
 
 <p>Numbers like "3% ATB" and "step freeze" can feel abstract. Here's what they mean in concrete terms - against the actual cost of living in the state these firefighters serve.</p>
 
-<p>As of early 2026, the statewide median home price in Hawaii sits at approximately <strong>$836,677</strong> (Zillow Hawaii Home Value Index, March 2026). On Maui specifically, the median single-family home price has reached <strong>$1,200,000</strong> as of March 2026. With a 30-year fixed mortgage rate of <strong>6.38%</strong> (Freddie Mac / Bankrate, April 2026), the income required just to qualify - not to live comfortably, just to get through underwriting - is staggering.</p>
+<p>As of early 2026, the statewide typical home value in Hawaii sits at approximately <strong>$836,677</strong> (Zillow Home Value Index, March 2026). On Maui specifically, the median single-family home price was <strong>$1,200,000</strong> in March 2026 (Realtors Association of Maui). With a 30-year fixed mortgage rate of about <strong>6.4%</strong> (Freddie Mac's April 9, 2026 survey: 6.37%), the income required just to qualify - not to live comfortably, just to get through underwriting - is staggering.</p>
 
 <div class="data-callout">
   <div class="callout-label">What It Takes to Qualify</div>
-  <p>At a 6.38% mortgage rate, qualifying for the statewide median home takes roughly <strong>$231,000</strong> in gross income, and Maui's median home takes roughly <strong>$331,000</strong>, using the standard 28% rule. The full housing and income breakdown, against a starting firefighter's actual pay, is in <a href="/posts/cost_of_living_gap_hawaii_firefighter_pay">The Cost-of-Living Gap</a>.</p>
+  <p>At a mortgage rate of about 6.4%, qualifying for the statewide typical home takes roughly <strong>$231,000</strong> in gross income, and Maui's median home takes roughly <strong>$331,000</strong>, using the standard 28% rule. The full housing and income breakdown, against a starting firefighter's actual pay, is in <a href="/posts/cost_of_living_gap_hawaii_firefighter_pay">The Cost-of-Living Gap</a>.</p>
 </div>
 
-<p>A Firefighter I in Hawaii starts at approximately $69,000 per year. Even at the higher end of a mid-career firefighter salary - before accounting for the proposed four-year step freeze - the gap between what these workers earn and what Hawaii's housing market demands is not a small difference in lifestyle. It is the difference between being able to live in the community you protect and not.</p>
+<p>On the state's Bargaining Unit 11 salary schedule that took effect July 1, 2026, a Firefighter I (salary range SR-17) starts at $73,272 per year, and a recruit (SR-15) starts at $67,752. Even at the higher end of a mid-career firefighter salary, the gap between what these workers earn and what Hawaii's housing market demands is not a small difference in lifestyle. It is the difference between being able to live in the community you protect and not.</p>
 
-<p>The standard mortgage qualification rule holds that housing costs should not exceed 28% of gross income. On that basis, qualifying for the statewide average Hawaii home requires earning roughly <strong>three to four times a starting firefighter's salary</strong>. On Maui, qualifying for the median home requires roughly <strong>five times</strong> that starting salary. Even with significant overtime stacking, reaching those thresholds is marginal at best statewide - and for most firefighters on Maui, it is effectively out of reach at the median price point.</p>
+<p>The standard mortgage qualification rule holds that housing costs should not exceed 28% of gross income. On that basis, qualifying for the statewide typical home requires earning roughly <strong>three times a Firefighter I's starting salary</strong>. On Maui, qualifying for the median home requires roughly <strong>four and a half times</strong> that starting salary. Even with significant overtime stacking, reaching those thresholds is marginal at best statewide - and for most firefighters on Maui, it is effectively out of reach at the median price point.</p>
 
-<p>This is not a hypothetical hardship. It is the lived reality of the men and women currently employed by Hawaii's fire departments. When a compensation package lags behind inflation and offers no step advancement for four years, it does not merely slow wage growth - it accelerates displacement. Firefighters who cannot afford to live near the communities they serve either leave the job or leave the islands. Both outcomes make every community less safe.</p>
+<p>This is not a hypothetical hardship. It is the lived reality of the men and women currently employed by Hawaii's fire departments. When a compensation package lags behind inflation, it does not merely slow wage growth - it can push firefighters who cannot afford to live near the communities they serve to leave the job or leave the islands. Both outcomes make every community less safe.</p>
 
 <div class="divider">· ◆ ·</div>
 
 <h2 class="section-head">What the Community Can Take Away</h2>
 
-<p>This document is not asking anyone to be angry. It's asking the community to be informed. The firefighter contract is settled - final and binding as of March 30, 2026. The decisions that produced this outcome were made by arbitrators, county mayors, and state administrators. Across the same governments that fund both contracts with public dollars, the two public safety workforces ended up on dramatically different compensation trajectories. That outcome is already settled. But the officials who shaped it are still in office, still making budget decisions, and still shaping what the next contract cycle will look like.</p>
+<p>This document is not asking anyone to be angry. It's asking the community to be informed. The firefighter award is final and binding as of March 30, 2026, and an August 2026 settlement has since improved it. The decisions that produced this outcome were made by arbitrators, county mayors, and state administrators. Across the same governments that fund both contracts with public dollars, the two public safety workforces ended up on different compensation trajectories. That outcome is largely settled. But the officials who shaped it are still in office, still making budget decisions, and still shaping what the next contract cycle will look like.</p>
 
-<p>As shown above, a starting Firefighter I earns approximately $69,000 per year - and under the awarded contract stays frozen at that step for up to four full years with no advancement. Promotion typically takes eight to ten years. The housing numbers make clear what that means on the ground: a firefighter can spend nearly a decade unable to qualify for a mortgage on the island where they work, while the compensation gap with their police counterparts widens every single year.</p>
+<p>As shown above, a starting Firefighter I earns $73,272 per year on the state schedule. The SR-17 schedule has ten levels, from that starting step up to $104,316, each about 4% above the last, and under the settlement steps continue through 2029. The housing numbers make clear what the starting pay means on the ground: qualifying for Maui's median home takes about four and a half times a Firefighter I's starting salary, while the raise gap with police counterparts widens every year.</p>
 
 <div class="data-callout">
   <div class="callout-label">What the County's Own Data Says - Maui 2025 (HHFDC)</div>
-  <p>Maui County area median family income (2025): <strong>$110,900</strong><br>A single person at 60% of median: <strong>$56,580</strong> - affordable housing eligibility threshold<br>A single person at 70% of median: <strong>$66,010</strong><br>Firefighter I starting pay (post-probation): <strong>~$69,000</strong><br><br>By the state's own income guidelines, a starting firefighter earns just above what Hawaii classifies as a <strong>moderate-income earner</strong> - before taxes, overtime, or any other deductions.<br><br><em>Source: Hawaii Housing Finance and Development Corporation, Maui County Income Schedule 2025 (dbedt.hawaii.gov/hhfdc)</em></p>
+  <p>Maui County median income (2025), as labeled in the HHFDC table: <strong>$110,900</strong><br>A single person at 60% of the table's income levels: <strong>$56,580</strong> - affordable housing eligibility threshold<br>A single person at 70%: <strong>$66,010</strong><br>A single person at 80%: <strong>$75,440</strong><br>Recruit starting pay (July 1, 2026): <strong>$67,752</strong><br>Firefighter I starting pay (July 1, 2026): <strong>$73,272</strong><br><br>On the state's own single-person income table, a starting firefighter's base pay falls between the 70% and 80% lines - before taxes, overtime, or any other deductions, and for one person with no family to support.<br><br><em>Sources: Hawaii Housing Finance and Development Corporation, Maui County Income Schedule 2025 (dbedt.hawaii.gov/hhfdc); DHRD Bargaining Unit 11 salary schedule effective July 1, 2026</em></p>
 </div>
 
-<p>Hawaii's firefighters respond to wildfires, structure fires, medical emergencies, water rescues, and hazardous materials incidents across every island in the state. From the 2023 Maui wildfires - one of the deadliest natural disasters in American history - to daily emergencies on Oahu, Hawaii Island, and Kauai, these are the men and women who run toward danger when everyone else runs away. They work extended shifts, live away from their families, and accept serious physical risk as a condition of employment. This is a statewide workforce. This is a statewide issue.</p>
+<p>Hawaii's firefighters respond to wildfires, structure fires, medical emergencies, water rescues, and hazardous materials incidents across every island in the state. From the 2023 Maui wildfires - the deadliest U.S. wildfire in more than a century - to daily emergencies on Oahu, Hawaii Island, and Kauai, these are the men and women who run toward danger when everyone else runs away. They work extended shifts, live away from their families, and accept serious physical risk as a condition of employment. This is a statewide workforce. This is a statewide issue.</p>
 
-<p>The comparison comes down to one gap: for the same employer, under the same state law, in the same economy, the awarded firefighter package grew base pay by roughly half of what police received, and froze steps for four years. <strong>Whether that gap reflects the relative value of the work is a question the community is entitled to weigh</strong> - and it matters for what comes next.</p>
+<p>The comparison comes down to one gap: for the same employers, under the same state law, in the same economy, the awarded firefighter package grew base pay by about 11.5% against police's 21.6%, and the August 2026 settlement raises that to about 14.7%. <strong>Whether that gap reflects the relative value of the work is a question the community is entitled to weigh</strong> - and it matters for what comes next.</p>
 
 <div class="data-callout">
   <div class="callout-label">Bottom Line for Community Members</div>
-  <p>This contract is settled. But the officials who shaped this outcome remain in office, and the next contract cycle will come. The arbitration process that awarded police officers <strong>5% raises every year with continuous step advancement</strong> exists for firefighters too - but those decisions are influenced by what elected officials hear from the communities they represent. If you believe Hawaii's firefighters deserved comparable consideration, make that known to your county council member, your state legislator, or your mayor's office. Your voice is part of how the next outcome changes.</p>
+  <p>The award is final and the settlement is moving through the councils. But the officials who shaped this outcome remain in office, and the next contract cycle will come. The arbitration process that awarded police officers <strong>5% raises every year with continuous step advancement</strong> exists for firefighters too - but those decisions are influenced by what elected officials hear from the communities they represent. If you believe Hawaii's firefighters deserved comparable consideration, make that known to your county council member, your state legislator, or your mayor's office. Your voice is part of how the next outcome changes.</p>
 </div>
 
 <div class="data-callout">
@@ -176,18 +178,23 @@ masthead: "Community Education · State of Hawaii · April 2026 · Public Safety
   <h3>Sources &amp; References</h3>
   <ul>
     <li>SHOPO 2021 to 2025 CBA - Hawaii DHRD (dhrd.hawaii.gov)</li>
-    <li>SHOPO 2025 to 2029 Arbitration Award - Arbitrator Russell Higa, September 24, 2025</li>
+    <li>SHOPO 2025 to 2029 Arbitration Award - Arbitrator Russell Higa, September 24, 2025 (award date and arbitrator per the Honolulu report below; the award text was not available to us, and its quoted language is as reported by SHOPO and the Honolulu Star-Advertiser)</li>
     <li>Honolulu Star-Advertiser - SHOPO award coverage, September 30, 2025</li>
-    <li>Honolulu City Council Resolution N-25-284 - Contract cost authorization (ehawaii.gov)</li>
+    <li>Honolulu City Council Resolution 25-284 and Exhibit A, Report to City Council (BU 12) - Contract cost authorization, adopted November 2025 (hnldoc.ehawaii.gov)</li>
     <li>Hawaii Public Radio - "Police across the state set to receive largest raises in nearly 2 decades," November 20, 2025</li>
-    <li>HFFA BU-11 Arbitration Decision and Award - March 30, 2026</li>
-    <li>Maui County Council Resolution No. 26-74 - Approving BU-11 Cost Items FY2026 to 2029, April 17, 2026</li>
+    <li>HFFA BU-11 Arbitration Decision and Award - March 30, 2026 (date per Governor's Message No. 7, April 9, 2026; arbitrator per the Honolulu Report to City Council, BU 11, April 9, 2026)</li>
+    <li>Maui County Council Resolution No. 26-74 - Approving BU-11 Cost Items FY2026 to 2029, April 17, 2026 (Maui County Council status agenda)</li>
+    <li>Maui County Council Resolution No. 26-133 - Authorizing settlement of Hawaii Labor Relations Board Cases 26-CE-11-997 and 26-CU-11-417, August 25, 2026 agenda</li>
+    <li>Kauai County Council Bill No. 3002 - Settlement Agreement for Bargaining Unit 11, July 1, 2025 to June 30, 2029, introduced August 12, 2026</li>
     <li>HFFA 2021 to 2025 Collective Bargaining Agreement (DHRD)</li>
-    <li>Honolulu Civil Beat - SHOPO contract coverage, July 2022</li>
+    <li>Honolulu City Council Resolution 22-119, Report to City Council (BU 11) - 2021 to 2025 cost items, April 2022</li>
+    <li>DHRD Bargaining Unit 11 Salary Schedule, effective July 1, 2026 (SR-15 recruit $67,752; SR-17 first step $73,272)</li>
+    <li>Honolulu Civil Beat - SHOPO contract coverage, July 2022, and "Police raises approved by Honolulu City Council," September 9, 2022</li>
     <li>Officer.com - SHOPO 2025 to 2029 coverage, November 2025</li>
     <li>Hawaii Housing Finance and Development Corporation - Maui County Income Schedule &amp; Affordable Sales Price Guidelines 2025 (dbedt.hawaii.gov/hhfdc)</li>
     <li>Zillow Hawaii Home Value Index - March 2026</li>
+    <li>Realtors Association of Maui - March 2026 Market Statistics</li>
     <li>Freddie Mac Primary Mortgage Market Survey - April 9, 2026</li>
-    <li>Bankrate National Mortgage Rate Average - April 15, 2026</li>
+    <li>U.S. Bureau of Labor Statistics - Consumer Price Index, Honolulu Area, September 2026 (released October 14, 2026)</li>
   </ul>
 </div>

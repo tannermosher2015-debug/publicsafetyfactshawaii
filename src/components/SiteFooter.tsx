@@ -46,8 +46,8 @@ export default function SiteFooter({
           <h2 className="footer-h">Independence</h2>
           <p className="footer-note">
             This site is not affiliated with any government agency, department, or
-            union. Every figure is drawn from a public record you can verify for
-            yourself.
+            union. Figures are drawn from public records you can verify for
+            yourself; where one is not, the article says so.
           </p>
         </div>
       </div>

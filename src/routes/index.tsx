@@ -8,27 +8,27 @@ import { ORGANIZATION_SCHEMA, SITE_NAME, SITE_URL } from '@/lib/site'
 const FAQ: FaqItem[] = [
   {
     q: 'How much do Hawaii firefighters make?',
-    a: "Hawaii firefighters are paid under the BU-11 bargaining unit on a step schedule that is one of the longest in the country, taking far more years to reach top pay than most mainland departments. Recent contract outcomes added smaller across-the-board raises than other public safety units received, and a multi-year stretch with no step movement. The articles on this site break down the specific figures from official records.",
+    a: "Hawaii firefighters are paid under the BU-11 bargaining unit on a step schedule that is one of the longest in the country, taking far more years to reach top pay than most mainland departments. On the state's July 1, 2026 BU-11 salary schedule, the recruit range (SR-15) pays $67,752 a year and the first step of SR-17, the range this site's pay articles use for a base-rank firefighter, pays $73,272. Recent contract outcomes added smaller across-the-board raises than police received. The March 2026 arbitration award left out step movement, and an August 2026 settlement, which counties were approving that month, continues it through June 30, 2029. The articles on this site break down the figures from official records.",
   },
   {
     q: 'Why are Maui firefighters considered underpaid?',
-    a: "In 2025 Maui County commissioned a professional compensation study that recommended substantial raises for management, citing the high cost of living and the need to stay competitive. The same arguments apply to firefighters, who negotiate under the BU-11 contract, yet those raises were not extended to them. The result is a widening gap between what the county pays its directors and its front-line public safety workers.",
+    a: "In 2025 Maui County's consultant, MGT, delivered a compensation study for county directors and deputy directors. It cited Maui's high cost of living and the need to recruit and retain staff, and the county's Salary Commission raised officials' pay using it. Firefighters were not part of that study. Their pay is set separately, through the BU-11 contract and arbitration. The same cost-of-living arguments apply to them, which is the gap this site's articles examine.",
   },
   {
     q: 'What is the FLSA Section 7(k) exemption for firefighters?',
-    a: 'Section 7(k) of the federal Fair Labor Standards Act lets public employers use a work period of up to 28 days when calculating firefighter overtime. In practice a county can require up to 212 hours in a 28-day cycle, about 53 hours per week, before any overtime is owed. The exemption is optional: the county chooses to apply it. For Hawaii firefighters this means many hours of work that would be overtime in almost any other job are paid at straight time.',
+    a: 'Section 7(k) of the federal Fair Labor Standards Act lets public employers use a work period of 7 to 28 days when calculating firefighter overtime. In practice an employer can require up to 212 hours in a 28-day cycle, about 53 hours per week, before any overtime is owed, with the threshold scaled down for shorter periods. The Hawaii firefighter agreement for 2021 to 2025 uses a nine-day work period with overtime after 68 hours, the federal maximum for nine days. The exemption is optional: the employer chooses to apply it. For Hawaii firefighters this means many hours of work that would be overtime in almost any other job are paid at straight time.',
   },
   {
     q: 'How does Hawaii firefighter pay compare to police?',
-    a: "Both firefighters and police are sworn public safety employees of the same Hawaii county and state governments, working under the same state labor law. In recent bargaining, police secured the largest pay increase in nearly two decades, including annual raises and step increases. Firefighters received less than half that, paired with a four-year stretch with no step raises. Both outcomes are final, and the gap is now built into the pay schedules.",
+    a: "Both firefighters and police are sworn public safety employees of the same Hawaii county and state governments, working under the same state labor law. In recent bargaining, police won 5 percent across-the-board raises each year from 2025 to 2028, about 21.6 percent compounded, plus step increases, which Hawaii Public Radio called the largest police raises in nearly two decades. The firefighter arbitration award was 3, 3, 2.5 and 2.5 percent, about 11.5 percent compounded, without step movement. An August 2026 settlement adds 1.5 percent in 2027 and 2028 and continues steps through June 30, 2029, which still leaves the firefighter raise well below the police raise.",
   },
   {
     q: 'What is HFFA Local 1463?',
-    a: 'HFFA Local 1463 is the Maui Division of the Hawaii Fire Fighters Association, the union that represents Hawaii firefighters and is affiliated with the International Association of Fire Fighters (IAFF). This site is an independent community education project and is not operated by, funded by, or speaking on behalf of HFFA, IAFF, or any government employer.',
+    a: 'HFFA Local 1463 is the Hawaii Fire Fighters Association, the union that represents Hawaii firefighters, as Local 1463 of the International Association of Fire Fighters (IAFF). It has local divisions, such as the Maui Division. This site is an independent community education project and is not operated by, funded by, or speaking on behalf of HFFA, IAFF, or any government employer.',
   },
   {
     q: 'How many firefighters are on a fire crew, and why does it matter?',
-    a: 'National safety standards such as NFPA 1710 recommend that fire companies arrive with enough firefighters to perform search, rescue, fire attack, and ventilation at the same time. Research shows five-person crews complete critical fireground tasks faster and more safely than smaller crews, which directly affects how quickly residents can be rescued. Our staffing-data page lays out the federal benchmarks and the numbers behind them.',
+    a: 'NFPA 1710, a national consensus standard rather than a law, sets four on-duty firefighters as the minimum for an engine or ladder company, and five or six in higher-risk areas. Federal research cited in our crew-size article finds that five-person crews complete critical fireground tasks faster and with fewer injuries than smaller crews, which directly affects how quickly residents can be rescued. That article lays out the studies and the numbers behind them.',
   },
 ]
 

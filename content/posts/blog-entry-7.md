@@ -1,17 +1,17 @@
 ---
 date: "2026-06-30"
-updated: "2026-09-10"
+updated: "2026-11-12"
 title: "The Cost-of-Living Gap: What a Firefighter's Paycheck Actually Buys in Hawaii"
 slug: "cost_of_living_gap_hawaii_firefighter_pay"
 seoTitle: "The Cost-of-Living Gap in Hawaii Firefighter Pay"
-metaDescription: "A starting Maui firefighter earns about $73,000; the median home costs $1.2M. What firefighter pay really buys against Hawaii's cost of living."
-summary: "Hawaii is the most expensive place in the country to live, and firefighter wages have not kept pace with it. Here is what the numbers look like against rent, groceries, and a median home, in plain dollars."
+metaDescription: "A Maui firefighter earns about $73,000 after probation; the median Maui home sold for $1.2M. What firefighter pay buys against Hawaii's cost of living."
+summary: "Hawaii is one of the most expensive places in the country to live, and firefighter wages have not kept pace with it. Here is what the numbers look like against housing and the state's own income guidelines, in plain dollars."
 categories:
   - Cost of Living
   - Hawaii
 image: placeholder.png
 kicker: "Community Education"
-subtitle: "Hawaii is the most expensive place in the country to live, and firefighter wages have not kept pace with it. Here is what the numbers look like against rent, groceries, and a median home, in plain dollars."
+subtitle: "Hawaii is one of the most expensive places in the country to live, and firefighter wages have not kept pace with it. Here is what the numbers look like against housing and the state's own income guidelines, in plain dollars."
 byline: "Based on Official Wage Schedules, Census-Based Income Data & Market Housing Figures"
 masthead: "Community Education · State of Hawaii · June 2026 · Public Safety Compensation Series"
 ---
@@ -21,37 +21,42 @@ masthead: "Community Education · State of Hawaii · June 2026 · Public Safety 
   <p>An earlier version of this article said a starting firefighter's wage grew about 23.3 percent from 2015 to 2025 while Hawaii prices rose about 35.3 percent, called the 12-point difference purchasing power lost, and put the 2025 shortfall at about $6,442 a year. That comparison was wrong. It set two different pay ranges against each other. Its 2015 figure, $53,364, does not appear on the state's July 1, 2015 firefighter salary schedule; the closest entry is $53,352, the first step of range SR-17, while that schedule's recruit rate was $49,320. Its 2025 figure, $65,780, matches the recruit rate, range SR-15, which the July 1, 2025 schedule lists at $65,784. Measured within the same range, the schedules show wages up about 33 percent over those ten years (SR-15: $49,320 to $65,784; SR-17, first step: $53,352 to $71,136), so the 12-point gap largely disappears. A gap between two growth rates is also not the same thing as the share of buying power lost. We have replaced the section headed "The Slow Erosion" with a comparison that holds one pay range constant and uses the federal price index for urban Hawaii, and we have corrected the summary at the end of the article to match. The earlier version also paired a 2024 Firefighter I figure (about $69,000) with a 2025 recruit figure. We have updated both to the state schedule in effect since July 1, 2026: <strong>$67,752</strong> for a recruit and <strong>$73,272</strong> for a Firefighter I after probation. At those figures, qualifying for Maui's median home takes about four and a half times a Firefighter I's salary, not five.</p>
 </div>
 
+<div class="data-callout">
+  <div class="callout-label">Update, November 12, 2026: contract status, income limits and home-price inputs</div>
+  <p>The state's posted salary schedules for July 1, 2027 and July 1, 2028 (range SR-17, first step: $75,108 and $76,980) reflect the March 2026 award's 2.5 percent adjustments. Kauai County Bill No. 3002, which passed first reading on August 12, 2026, would approve a proposed settlement for the same firefighter unit that continues step movement and adds 1.50 percent on July 1, 2027 and July 1, 2028, for 4.0 percent in each year. We have not confirmed final passage. We also replaced the 2025 housing-agency income figures with the 2026 figures, restated the home-price and mortgage inputs to the sources named below, and recomputed the income needed to qualify, counting principal and interest only on the full price. That puts the Maui median home at about 4.4 times a Firefighter I's salary, not four and a half.</p>
+</div>
+
 <p class="lead-p">Almost every conversation about firefighter pay eventually runs into the same wall: the cost of living in Hawaii. It gets mentioned, nodded at, and then set aside. This article does not set it aside. It puts the actual wage next to the actual cost of housing, groceries, and a mortgage in the state these firefighters serve, and lets the dollars speak.</p>
 
 <p>None of what follows is unique to firefighters. A nurse, a teacher, and a road crew feel the same market. But firefighter pay is set by public contract, argued in public forums, and justified in public documents, so it is one of the few places where the cost-of-living question can be checked against real numbers.</p>
 
 <div class="divider">· ◆ ·</div>
 
-<h2 class="section-head">The Backdrop: The Most Expensive State in the Country</h2>
+<h2 class="section-head">The Backdrop: One of the Most Expensive States in the Country</h2>
 
-<p>The county's own compensation consultants put it in writing. In the MGT compensation study Maui County commissioned, the cost of living in Maui County is described as <strong>1.3 times higher</strong> than the U.S. average, with Hawaii ranked the <strong>4th most expensive state</strong> to live in. The study used that fact to argue for paying management competitively. The same fact applies to everyone who buys groceries in the same stores.</p>
+<p>The county's own compensation consultants put it in writing. In the MGT compensation study prepared for Maui County, the cost of living in Maui County is described, citing livingcost.org data, as <strong>1.3 times higher</strong> than the U.S. average, with Hawaii ranked the <strong>4th most expensive state</strong> to live in. The study used that fact to argue for paying management competitively. The same fact applies to everyone who buys groceries in the same stores.</p>
 
 <div class="divider">· ◆ ·</div>
 
 <h2 class="section-head">What a Home Actually Costs</h2>
 
-<p>Housing is where the gap becomes concrete. As of early 2026, the statewide median home value in Hawaii sits around <strong>$836,677</strong>, and on Maui the median single-family home has reached roughly <strong>$1,200,000</strong>. At a 30-year fixed mortgage rate near 6.38 percent, the income a lender wants to see before approving the loan is steep.</p>
+<p>Housing is where the gap becomes concrete. In March 2026, Zillow's typical home value for Hawaii statewide was about <strong>$829,000</strong>, and the median single-family home sold on Maui for <strong>$1,200,000</strong> (it was $1,445,000 in January). At a 30-year fixed mortgage rate near 6.4 percent, the income a lender wants to see before approving the loan is steep.</p>
 
 <div class="data-callout">
   <div class="callout-label">Income Required to Qualify · 28% Housing-to-Income Rule</div>
-  <p>Statewide median home (about $836,677) at 6.38%: roughly <strong>$231,000</strong> in gross annual income to qualify.<br><br>Maui median home ($1,200,000) at 6.38%: roughly <strong>$331,000</strong> in gross annual income to qualify.<br><br><em>Zillow Hawaii Home Value Index (March 2026); Freddie Mac and Bankrate mortgage rates (April 2026); standard 28% qualification ratio.</em></p>
+  <p>Statewide typical home (about $829,000) at 6.38%: roughly <strong>$222,000</strong> in gross annual income to qualify.<br><br>Maui median single-family home ($1,200,000) at 6.38%: roughly <strong>$321,000</strong> in gross annual income to qualify.<br><br><em>Assumptions: the full price is financed on a 30-year fixed loan, and only principal and interest count toward the 28% ratio (no down payment, property tax or insurance), so a real lender's figure would be higher. Sources: Zillow Home Value Index, Hawaii, March 2026 (all homes, mid-price tier); Realtors Association of Maui, March 2026 market statistics (single-family median sales price); Freddie Mac Primary Mortgage Market Survey, 30-year fixed average of 6.38% for March 26, 2026 (weekly readings ran from 6.23% to 6.46% in April 2026).</em></p>
 </div>
 
-<p>A Firefighter I on Maui earns <strong>$73,272</strong> a year after probation, and a recruit starts at <strong>$67,752</strong>, on the state schedule in effect since July 1, 2026. Set that against the numbers above. Qualifying for the statewide median home takes a little over three times a starting firefighter's salary. Qualifying for Maui's median home takes roughly <strong>four and a half times</strong> it. Even with heavy overtime stacked on top, the Maui median is, for most firefighters, out of reach at the current price.</p>
+<p>A Firefighter I on Maui earns <strong>$73,272</strong> a year after probation, and a recruit starts at <strong>$67,752</strong>, on the state schedule in effect since July 1, 2026. Set that against the numbers above. Qualifying for the statewide typical home takes about three times a Firefighter I's salary. Qualifying for Maui's median single-family home takes roughly <strong>4.4 times</strong> it, and about 4.7 times a recruit's. Even with heavy overtime stacked on top, the Maui median is, for most firefighters, out of reach at the current price.</p>
 
 <div class="stat-row">
   <div class="stat-box">
     <div class="stat-num">$1.2M</div>
-    <div class="stat-label">Maui median single-family<br>home price, early 2026</div>
+    <div class="stat-label">Maui median single-family<br>home price, March 2026</div>
   </div>
   <div class="stat-box featured">
-    <div class="stat-num">~4.5×</div>
-    <div class="stat-label">a starting firefighter's salary<br>needed to qualify for it</div>
+    <div class="stat-num">~4.4×</div>
+    <div class="stat-label">a post-probation Firefighter I's<br>salary needed to qualify for it</div>
   </div>
   <div class="stat-box">
     <div class="stat-num">$73k</div>
@@ -63,14 +68,14 @@ masthead: "Community Education · State of Hawaii · June 2026 · Public Safety 
 
 <h2 class="section-head">By the State's Own Yardstick</h2>
 
-<p>Hawaii's housing agency publishes income guidelines that define who counts as low- or moderate-income for each county. Measured against those, a starting firefighter lands right at the edge of what the state itself classifies as moderate income.</p>
+<p>Hawaii's housing agency publishes income guidelines for each county, set as a percentage of that county's median income and used for affordable-housing programs. Measured against the 2026 guidelines for a one-person household, a recruit's pay falls between the 60 and 70 percent lines, and a Firefighter I's pay lands about $750 above the 70 percent line.</p>
 
 <div class="data-callout">
-  <div class="callout-label">Maui County Income Guidelines · HHFDC 2025</div>
-  <p>Maui area median family income (2025): <strong>$110,900</strong>.<br>A single person at 60% of median: <strong>$56,580</strong> (an affordable-housing eligibility threshold).<br>A single person at 70% of median: <strong>$66,010</strong>.<br>Recruit starting pay: <strong>$67,752</strong>.<br>Firefighter I starting pay (post-probation): <strong>$73,272</strong>.<br><br><em>Hawaii Housing Finance and Development Corporation, Maui County Income Schedule 2025; DHRD Bargaining Unit 11 salary schedule effective July 1, 2026.</em></p>
+  <div class="callout-label">Maui County Income Guidelines · HHFDC 2026 (one-person household)</div>
+  <p>A single person at 60% of median: <strong>$62,160</strong>.<br>A single person at 70% of median: <strong>$72,520</strong>.<br>Recruit starting pay: <strong>$67,752</strong> ($4,768 below the 70% line).<br>Firefighter I pay (post-probation): <strong>$73,272</strong> ($752 above the 70% line).<br><br><em>Hawaii Housing Finance and Development Corporation, Maui County Affordable Sales Price Guidelines 2026 (one-person income levels); DHRD Bargaining Unit 11 salary schedule effective July 1, 2026.</em></p>
 </div>
 
-<p>A person who runs into burning buildings for a living starts a career earning just above the line the state draws for moderate-income assistance. That is not a rhetorical flourish. It is the state's own income schedule set next to the county's own wage schedule.</p>
+<p>A person who runs into burning buildings for a living starts a career earning between the state's 60 and 70 percent income lines, and clears the 70 percent line by less than $1,000 after probation. That is not a rhetorical flourish. It is the state's own income schedule set next to the state's own wage schedule.</p>
 
 <div class="divider">· ◆ ·</div>
 
@@ -80,12 +85,12 @@ masthead: "Community Education · State of Hawaii · June 2026 · Public Safety 
 
 <div class="callout-dark">
   <span class="callout-label">The Shortfall, in Dollars</span>
-  <p>To buy in July 2025 what $59,592 bought in July 2019, that same step would have needed to pay about <strong>$73,628</strong>. At the end of the second contract it paid <strong>$69,060</strong>. That is a gap of roughly <strong>$4,568 a year</strong>. The current contract has not closed it: its wage adjustments were 3.0 percent on July 1, 2025 and 3.0 percent on July 1, 2026 (the same step went from $71,136 to $73,272), while urban Hawaii prices rose <strong>5.6 percent</strong> from July 2025 to July 2026. And with no step advancement in the awarded contract for four years, there is no built-in mechanism to close it before 2029.<br><br><em>Wage figures from the DHRD Bargaining Unit 11 salary schedules effective July 1, 2018 through July 1, 2026, range SR-17, Step E. Prices from the U.S. Bureau of Labor Statistics Consumer Price Index for All Urban Consumers, Urban Hawaii, all items, not seasonally adjusted (series CUURS49FSA0): July 2019, 281.928; July 2025, 348.334; July 2026, 367.836.</em></p>
+  <p>To buy in July 2025 what $59,592 bought in July 2019, that same step would have needed to pay about <strong>$73,628</strong>. At the end of the second contract it paid <strong>$69,060</strong>. That is a gap of roughly <strong>$4,568 a year</strong>. The current contract has not closed it: its wage adjustments were 3.0 percent on July 1, 2025 and 3.0 percent on July 1, 2026 (the same step went from $71,136 to $73,272), while urban Hawaii prices rose <strong>5.6 percent</strong> from July 2025 to July 2026. And the March 2026 award included no step advancement, so it had no built-in mechanism to close the gap before 2029 (a proposed settlement would continue step movement; see the update above).<br><br><em>Wage figures from the DHRD Bargaining Unit 11 salary schedules effective July 1, 2018 through July 1, 2026, range SR-17, Step E. Prices from the U.S. Bureau of Labor Statistics Consumer Price Index for All Urban Consumers, Urban Hawaii, all items, not seasonally adjusted (series CUURS49FSA0): July 2019, 281.928; July 2025, 348.334; July 2026, 367.836.</em></p>
 </div>
 
 <div class="callout-dark">
   <span class="callout-label">Plain English</span>
-  <p>Hawaii is the most expensive state in the country, and Maui is expensive even for Hawaii. A starting firefighter earns $67,752 to $73,272. The median Maui home costs about $1.2 million and takes roughly four and a half to five times that salary to qualify for. By the state's own income guidelines, a starting firefighter sits right at the moderate-income line. And across the last two contracts, from 2019 to 2025, the Firefighter I wage rose about 16 percent while urban Hawaii prices rose about 24 percent, so the same paycheck bought about 6 percent less at the end than at the start.</p>
+  <p>Hawaii is one of the most expensive states in the country, and Maui is expensive even for Hawaii. A starting firefighter earns $67,752 to $73,272. The median Maui single-family home sold for $1.2 million in March 2026 and takes roughly 4.4 to 4.7 times that salary to qualify for, counting principal and interest alone. By the state's own income guidelines, a recruit sits between the 60 and 70 percent income lines and a Firefighter I sits just above the 70 percent line. And across the last two contracts, from 2019 to 2025, the Firefighter I wage rose about 16 percent while urban Hawaii prices rose about 24 percent, so the same paycheck bought about 6 percent less at the end than at the start.</p>
 </div>
 
 <div class="divider">· ◆ ·</div>
@@ -94,8 +99,8 @@ masthead: "Community Education · State of Hawaii · June 2026 · Public Safety 
 
 <ul>
   <li>MGT Consulting, Draft Classification and Compensation Study, County of Maui, March 3, 2025 (cost of living 1.3x U.S. average; Hawaii 4th most expensive state)</li>
-  <li>Zillow Hawaii Home Value Index, March 2026; Freddie Mac Primary Mortgage Market Survey and Bankrate, April 2026 (home values and mortgage rate)</li>
-  <li>Hawaii Housing Finance and Development Corporation, Maui County Income Schedule 2025 (area median income and thresholds)</li>
+  <li>Zillow Home Value Index, Hawaii, March 2026 (typical home value, all homes, mid-price tier); Realtors Association of Maui, March 2026 market statistics (single-family median sales price $1,200,000); Freddie Mac Primary Mortgage Market Survey, 30-year fixed, March 26, 2026 (6.38%) and April 2026 weekly readings (6.23% to 6.46%)</li>
+  <li>Hawaii Housing Finance and Development Corporation, Maui County Affordable Sales Price Guidelines 2026 (one-person income levels at 60% and 70% of median)</li>
   <li>Hawaii Department of Human Resources Development, Bargaining Unit 11 (Firefighters) salary schedules effective July 1, 2015 and July 1, 2018 through July 1, 2026 (firefighter wage figures)</li>
   <li>U.S. Bureau of Labor Statistics, Consumer Price Index for All Urban Consumers, Urban Hawaii, all items, not seasonally adjusted, series CUURS49FSA0, July 2019, July 2025 and July 2026 (cost-of-living change)</li>
   <li>Dollar figures for multi-year scenarios are estimates based on stated assumptions; individual outcomes vary</li>
