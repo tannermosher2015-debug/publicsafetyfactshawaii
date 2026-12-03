@@ -1,6 +1,10 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "crons": [{ "path": "/api/send-newsletter", "schedule": "0 15 * * *" }],
+  "rewrites": [
+    { "source": "/maui-fire-coverage", "destination": "/maui-fire-coverage/index.html" },
+    { "source": "/maui-fire-coverage/", "destination": "/maui-fire-coverage/index.html" }
+  ],
   "redirects": [
     { "source": "/posts", "destination": "/", "permanent": true },
     {
@@ -29,7 +33,7 @@
   ],
   "headers": [
     {
-      "source": "/(.*)",
+      "source": "/((?!maui-fire-coverage).*)",
       "headers": [
         { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
         { "key": "X-Content-Type-Options", "value": "nosniff" },
@@ -41,6 +45,22 @@
         {
           "key": "Content-Security-Policy",
           "value": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src 'none'; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+        }
+      ]
+    },
+    {
+      "source": "/maui-fire-coverage(.*)",
+      "headers": [
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://unpkg.com https://geocoding.geo.census.gov; style-src 'self' 'unsafe-inline' https://unpkg.com; img-src 'self' data: https://server.arcgisonline.com https://unpkg.com; font-src 'self'; connect-src 'self' https://nominatim.openstreetmap.org https://photon.komoot.io; frame-src 'none'; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
         }
       ]
     },

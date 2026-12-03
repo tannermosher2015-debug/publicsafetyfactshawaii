@@ -38,6 +38,7 @@ const STATIC_PAGES: StaticPage[] = [
     priority: '0.8',
     lastmod: '2026-09-01',
   },
+  { path: '/maui-fire-coverage', changefreq: 'monthly', priority: '0.8', lastmod: '2026-12-02' },
 ]
 
 function xmlEscape(s: string): string {

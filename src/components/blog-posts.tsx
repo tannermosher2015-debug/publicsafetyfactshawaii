@@ -78,6 +78,20 @@ const EXTRA_ITEMS: Item[] = [
     statLabel: 'many disciplines most never see',
     photo: 'recognition.jpg',
   },
+  {
+    key: 'maui-fire-coverage',
+    href: '/maui-fire-coverage',
+    internal: false,
+    topic: 'Staffing',
+    title: 'Maui County Fire Engine Coverage Map',
+    summary:
+      'An interactive map of how far a fire engine is from every Maui County neighborhood: who is reached within 4 minutes today, where a second company is far away, and what new stations would change.',
+    date: '2026-12-02',
+    byline: 'Community Education · Public Safety',
+    readTime: 'Interactive map',
+    stat: '27%',
+    statLabel: 'of residents within 4 minutes of an engine',
+  },
 ]
 
 function CardMedia({ item }: { item: Item }) {

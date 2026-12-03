@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maui County Fire Engine Coverage Map | PublicSafetyFactsHawaii</title>
+<meta name="description" content="Interactive map: which Maui County residents a fire engine reaches in 4 minutes today, where a second company is far off, and what new stations would change.">
+<link rel="canonical" href="https://publicsafetyfactshawaii.org/maui-fire-coverage">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://unpkg.com" crossorigin>
+<link rel="preconnect" href="https://server.arcgisonline.com">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<!-- Moved up from just above the script tags, where it sat in the BODY. A stylesheet in the
+     body stops the parser mid-document and can flash unstyled content as it resolves; in the
+     head it is fetched alongside leaflet.css on the same already-preconnected origin. -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet-control-geocoder@2.4.0/dist/Control.Geocoder.css"
+      integrity="sha384-gOibXC9S5JpMrpEP0ee6wCSVHjFSEuOzLLzTUmg58qM+mJ1rI8h/aY3lS9YUmo55" crossorigin="">
+<style>
+:root{
+  --navy:#0D1F3C; --navy-2:#162F50; --ink:#0f172a; --paper:#EEF2F7;
+  --gold:#C9A84C; --line:#C8D4E0; --muted:#475569; --sky:#8FA8C0;
+  --good:#2e7d52; --warn:#b45309; --bad:#b3261e; --white:#fff;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{font:15px/1.5 Calibri,'Segoe UI',system-ui,sans-serif;color:var(--ink);background:var(--paper);display:flex;flex-direction:column}
+.skip{position:absolute;left:-9999px;top:0;background:var(--gold);color:var(--navy);padding:.6rem 1rem;z-index:1200;font-weight:700}
+.skip:focus{left:0}
+/* Two-tone ring: navy reads on the white panel (gold was 2.29:1 there), the white halo reads on navy and on map tiles. */
+:focus-visible{outline:3px solid var(--navy);outline-offset:0;box-shadow:0 0 0 6px var(--white)}
+.skip:focus-visible,footer :focus-visible{outline-color:var(--gold)}   /* on navy, gold is the ring that reads */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+header{background:var(--navy);color:var(--white);padding:.9rem 1.2rem}
+header h1{font:700 1.5rem/1.2 Cambria,Georgia,serif;margin:0 0 .3rem}
+header p{margin:0;font-size:.85rem;color:var(--sky)}
+header .by{color:var(--gold);font-weight:700;font-size:.92rem}
+header .by a{color:inherit}
+main{flex:1;display:flex;min-height:0}
+#map{flex:1;min-height:420px}
+aside{width:340px;max-width:45vw;overflow-y:auto;background:var(--white);border-left:1px solid var(--line);padding:1rem}
+aside h2{font:700 1.05rem Cambria,Georgia,serif;color:var(--navy);margin:1.1rem 0 .4rem;text-transform:uppercase;letter-spacing:.04em}
+aside h2:first-child{margin-top:0}
+fieldset{border:1px solid var(--line);border-radius:8px;margin:0 0 .8rem;padding:.6rem .8rem}
+legend{font-weight:700;color:var(--navy);padding:0 .3rem;font-size:.9rem}
+label.layer{display:flex;gap:.5rem;align-items:flex-start;margin:.35rem 0;cursor:pointer}
+label.layer input{margin-top:.25rem}
+label.layer .sw{width:.95rem;height:.95rem;border-radius:3px;flex:none;margin-top:.2rem;border:1px solid rgba(0,0,0,.25)}
+label.layer.disabled{opacity:.7;cursor:not-allowed}
+.small{font-size:.8rem;color:var(--muted)}
+.subhead{margin:.7rem 0 .2rem;font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.stat{display:flex;justify-content:space-between;gap:.6rem;padding:.25rem 0;border-bottom:1px dashed var(--line);font-size:.86rem}
+.stat b{color:var(--navy)}
+.badge{display:inline-block;background:var(--navy);color:var(--gold);border-radius:4px;padding:.05rem .45rem;font-size:.75rem;font-weight:700}
+.pending{background:#fef3c7;border:1px solid #f59e0b;border-radius:6px;padding:.5rem .6rem;font-size:.8rem;color:#7c2d12}
+.bars{display:grid;gap:4px;margin:.4rem 0}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.5rem;align-items:center;font-size:.78rem}
+.bar .track{grid-column:1/-1;height:7px;background:#e2e8f0;border-radius:4px;overflow:hidden}
+.bar .fill{height:100%;background:var(--gold)}
+details{margin:.4rem 0}
+summary{cursor:pointer;font-weight:700;color:var(--navy);font-size:.88rem}
+/* Method prose folds under each plan; the plan's numbers stay in view above it. */
+details.why{margin:.6rem 0 0;border-top:1px solid var(--line);padding-top:.45rem}
+details.why summary{font-size:.8rem;padding:.45rem 0}
+footer{background:var(--navy);color:var(--sky);font-size:.75rem;padding:.5rem 1.2rem}
+footer a{color:var(--gold)}
+/* Lead findings: the three resident figures a reader should leave with, above every control. */
+.fig{display:grid;grid-template-columns:5.9rem 1fr;gap:.2rem .7rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid var(--line)}
+.fig>b{font:700 1.75rem/1 Cambria,Georgia,serif;color:var(--navy);text-align:right}
+.fig span{font-size:.86rem;line-height:1.35}
+.lead{font-size:.9rem;margin:.6rem 0 .5rem}
+.views{display:flex;flex-wrap:wrap;gap:.4rem;margin:.2rem 0 .3rem}
+.views button{min-height:40px;border:1.5px solid var(--navy);background:var(--white);color:var(--navy);border-radius:999px;padding:.35rem .9rem;font:700 .82rem Calibri,'Segoe UI',sans-serif;cursor:pointer}
+.views button[aria-pressed=true]{background:var(--navy);color:var(--gold)}
+/* On-map legend: lists only what is switched on, so a phone reader or a screenshot keeps the key. */
+.legend{background:rgba(255,255,255,.95);border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.45);padding:.45rem .6rem;font:.76rem/1.3 Calibri,'Segoe UI',sans-serif;color:var(--ink);max-width:15rem}
+.legend summary{font:700 .72rem Calibri,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--navy);padding:.5rem 0;cursor:pointer}
+.legend[open] summary{margin-bottom:.2rem}
+@media (max-width:760px){ .leaflet-bottom.leaflet-left{bottom:2.4rem} }
+.legend div div{display:flex;gap:.4rem;align-items:center;margin:.12rem 0}
+.legend i{width:.8rem;height:.8rem;border-radius:2px;flex:none;border:1px solid rgba(0,0,0,.3)}
+.leaflet-popup-content{font:.85rem/1.45 Calibri,sans-serif}
+.leaflet-popup-content h3{margin:.1rem 0 .3rem;font:700 1rem Cambria,serif;color:var(--navy)}
+.leaflet-popup-content td{padding:.1rem .4rem .1rem 0;vertical-align:top}
+@media (max-width:760px), (max-height:500px){ html,body{height:auto} main{flex:none;flex-direction:column} aside{width:100%;max-width:none;border-left:0;border-top:1px solid var(--line);overflow:visible} #map{min-height:52vh} }
+@media (prefers-reduced-motion:reduce){ *{scroll-behavior:auto!important;transition:none!important;animation:none!important} }
+.sat-tiles{filter:brightness(.72) saturate(.8)}
+#map{background:#0a1526}
+.tack{position:relative;width:var(--d);height:var(--d);border-radius:50%;background:radial-gradient(circle at 32% 30%, #ffd97a, #C9A84C 55%, #8a6f26);border:2px solid #0D1F3C;box-shadow:0 3px 8px rgba(0,0,0,.55);color:#0D1F3C;font:700 12px/1 Calibri,sans-serif;display:flex;align-items:center;justify-content:center}
+.tack.hot{background:radial-gradient(circle at 32% 30%, #fca5a5, #ef4444 55%, #7f1d1d);color:#fff}
+.tack::after{content:"";position:absolute;left:50%;top:96%;transform:translateX(-50%);border:5px solid transparent;border-top:9px solid #0D1F3C}
+.clus{width:var(--d);height:var(--d);border-radius:50%;background:rgba(13,31,60,.92);border:2.5px solid #C9A84C;box-shadow:0 3px 10px rgba(0,0,0,.5);color:#fff;font:700 13px/1 Calibri,sans-serif;display:flex;align-items:center;justify-content:center}
+.sta{width:24px;height:24px;border-radius:6px;background:#fff;border:2.5px solid #dc2626;box-shadow:0 2px 8px rgba(0,0,0,.6);color:#b91c1c;font:800 12px/1 Calibri,sans-serif;display:flex;align-items:center;justify-content:center}
+/* Proposed (modeled) stations: dashed + teal + "P" label so they never read as built stations. */
+.prop{width:24px;height:24px;border-radius:6px;background:#042f2e;border:2.5px dashed #34d399;box-shadow:0 2px 8px rgba(0,0,0,.6);color:#5eead4;font:800 10px/1 Calibri,sans-serif;display:flex;align-items:center;justify-content:center}
+/* Island-floor (equity) plan: amber "F" so it never reads as a built station or an efficiency pin. */
+.fpin{width:24px;height:24px;border-radius:6px;background:#451a03;border:2.5px dashed #f59e0b;box-shadow:0 2px 8px rgba(0,0,0,.6);color:#fbbf24;font:800 10px/1 Calibri,sans-serif;display:flex;align-items:center;justify-content:center}
+/* Response-time (area) plan: cyan "R" so it never reads as a built station, an efficiency pin, or an equity pin. */
+.rpin{width:24px;height:24px;border-radius:6px;background:#083344;border:2.5px dashed #22d3ee;box-shadow:0 2px 8px rgba(0,0,0,.6);color:#a5f3fc;font:800 10px/1 Calibri,sans-serif;display:flex;align-items:center;justify-content:center}
+/* Attribution links. Leaflet's default #0078a8 sits on a rgba(255,255,255,.8) bar over the
+   darkened basemap, which composites to about #d2d2d2 over dark ocean tiles and gives only
+   3.30:1. That is a WCAG 2.1 AA failure on 11px text (the 3.0 large-text allowance does not
+   apply). An automated checker cannot see it: computed style reads the translucent bar, not
+   what it composites against, so this pair is SKIPPED rather than flagged. #004d6e measures
+   6.13:1 against the darkest case and 7.21:1 against the lightest. Underlined as well, so
+   the links are not distinguished from surrounding text by colour alone (WCAG 1.4.1). */
+.leaflet-control-attribution a{color:#004d6e;text-decoration:underline}
+/* Control.Geocoder.css sets outline:none on its input; this rule loads later and wins the tie. */
+.leaflet-control-geocoder-form input:focus-visible{outline:3px solid var(--navy);outline-offset:0;box-shadow:0 0 0 6px var(--white)}
+/* Plans: one at a time. A fieldset missing its data keeps its inline display:none either way. */
+.planoff{display:none}
+/* Reserve the lead block's height so the panel does not jump when data.js fills it (desktop CLS was 0.09).
+   shortcut: 37rem is the measured 591px at the 340px panel width; re-measure if the lead copy changes. */
+@media (min-width:761px) and (min-height:501px){ #findBox{min-height:37rem} }
+.skip2{top:2.6rem}
+</style>
+</head>
+<body>
+<a class="skip" href="#panel">Skip to study panel</a>
+<a class="skip skip2" href="#addrSearch" id="skipAddr">Skip to address search</a>
+<header>
+  <h1>Fire Engine Coverage and Staffing in Maui County</h1>
+  <p class="by">A <a href="/">PublicSafetyFactsHawaii</a> study · Maui County</p>
+  <p class="sub">NFPA 1710 travel benchmarks · OSHA two-in/two-out entry rule (29 CFR 1910.134)</p>
+</header>
+<main>
+  <div id="map" role="application" aria-label="Interactive map of MFD station coverage"></div>
+  <div id="srAnswer" class="sr" role="status"></div>
+  <aside id="panel">
+    <h2>What the map shows</h2>
+    <div id="findBox"></div>
+    <h2>Layers</h2>
+    <fieldset>
+      <legend>Basemap</legend>
+      <label class="layer"><input type="radio" name="base" value="sat" checked><span>Satellite (Esri Maxar imagery)</span></label>
+      <label class="layer"><input type="radio" name="base" value="dark"><span>Dark (presentation mode)</span></label>
+    </fieldset>
+    <fieldset id="dotsFieldset" style="display:none">
+      <legend>Where residents live (Census 2020)</legend>
+      <label class="layer"><input type="checkbox" id="lyDots"><span class="sw" style="background:#a78bfa;border-radius:50%"></span><span>One dot per populated Census block, sized by residents, colored by 4-minute coverage</span></label>
+      <p class="small" id="dotsNote"></p>
+    </fieldset>
+    <fieldset>
+      <legend>NFPA 1710 travel-time coverage</legend>
+      <label class="layer"><input type="checkbox" id="ly4" checked><span class="sw" style="background:#34d399"></span><span>Within <b>4-minute</b> first-engine travel (240 s)</span></label>
+      <label class="layer"><input type="checkbox" id="ly8" checked><span class="sw" style="background:#fbbf24"></span><span>Within <b>8-minute</b> full-alarm travel (480 s)</span></label>
+      <label class="layer"><input type="checkbox" id="lyOut" checked><span class="sw" style="background:#f87171"></span><span>Beyond 8 minutes (outside full-alarm benchmark)</span></label>
+      <p class="small">Travel time on the real road network (OpenStreetMap via OSRM, driving profile). NFPA 1710 benchmarks are travel only; dispatch handling and turnout time are additional.</p>
+    </fieldset>
+    <fieldset>
+      <legend>Working-fire depth (second company)</legend>
+      <label class="layer" id="lyOshaWrap"><input type="checkbox" id="lyOsha"><span class="sw" style="background:#60a5fa"></span><span>Travel time for the <b>second-due company</b>: blue within 8 min, orange beyond, red where <b>no second company exists on the island</b></span></label>
+      <p class="small" id="oshaNote">MFD engines ride 5 with a 4-person minimum (as of 2026-07-05), meeting NFPA 1710 company staffing and the OSHA two-in/two-out entry requirement (29 CFR 1910.134(g)(4)) with the first-due company. The exposure is depth: once that single company commits to a working fire, this layer shows how far away the next one is.</p>
+    </fieldset>
+    <fieldset id="isoFieldset">
+      <legend>Remote from fire protection</legend>
+      <label class="layer"><input type="checkbox" id="lyIso"><span class="sw" style="background:#e879f9"></span><span>More than <b>5 road miles</b> from any fire station (the national benchmark for "unprotected" property)</span></label>
+      <p class="small">5 road miles from a responding station is the threshold the mainland insurance industry (ISO Class 10) treats as effectively unprotected. Hawaii carriers rate on their own basis, so this layer is presented as a remoteness benchmark, not a premium claim.</p>
+    </fieldset>
+    <fieldset>
+      <legend>Call volume (county CAD)</legend>
+      <label class="layer disabled"><input type="checkbox" disabled><span class="sw" style="background:#cbd5e1"></span><span>County-wide incident density</span></label>
+      <div class="pending">Awaiting county CAD export (requested). This study renders no synthetic incident data.</div>
+    </fieldset>
+
+    <h2>Station plans (modeled)</h2>
+    <fieldset id="planPick">
+      <legend>Show one plan at a time</legend>
+      <label class="layer"><input type="radio" name="plan" value="none" checked><span>No plan: today's stations only</span></label>
+      <label class="layer" data-for="pop"><input type="radio" name="plan" value="pop"><span id="planPopLbl">Population plan</span></label>
+      <label class="layer" data-for="floor"><input type="radio" name="plan" value="floor"><span id="planFloorLbl">Island-floor plan</span></label>
+      <label class="layer" data-for="area"><input type="radio" name="plan" value="area"><span id="planAreaLbl">Response-time plan</span></label>
+      <p class="small">Three modeled ways to add stations. Pick one to see its sites, the area it adds, and what it buys.</p>
+    </fieldset>
+    <fieldset id="projFieldset" data-plan="pop" class="planoff">
+      <legend>Projected coverage: today vs the <span class="nRec">16</span> recommended</legend>
+      <label class="layer"><input type="checkbox" id="lyProj"><span class="sw" style="background:#a78bfa"></span><span>Area the <b><span class="nRec">16</span> recommended stations</b> would add to the 4-minute zone</span></label>
+      <p class="small"><b>Green</b> is inside 4 minutes today, <b>violet</b> is what the build adds, and the two together are the projected <span class="nTot">30</span>-station zone.</p>
+      <div id="projStats"></div>
+      <details class="why"><summary>How it was modeled</summary><p class="small" id="projNote"></p></details>
+    </fieldset>
+    <fieldset id="propFieldset" data-plan="pop" class="planoff" style="display:none">
+      <legend>Modeled station siting</legend>
+      <label class="layer"><input type="checkbox" id="lyProp"><span class="sw" style="background:#042f2e;border:2px dashed #34d399"></span><span>Proposed <b>new station sites</b>, fewest-first, that would fill the 4-minute coverage gap</span></label>
+      <div id="propSlider"></div>
+      <details class="why"><summary>How it was modeled, and why this count</summary><p class="small" id="propNote"></p></details>
+    </fieldset>
+    <fieldset id="floorFieldset" data-plan="floor" class="planoff" style="display:none">
+      <legend>Island-floor plan (equity)</legend>
+      <label class="layer"><input type="checkbox" id="lyFloor"><span class="sw" style="background:#451a03;border:2px dashed #f59e0b"></span><span>The <b>equity</b> plan: fewest stations to bring <b>every island</b> to at least the floor</span></label>
+      <label class="layer" id="lyFloorBandWrap" style="display:none"><input type="checkbox" id="lyFloorBand"><span class="sw" style="background:#f59e0b"></span><span>Coverage the floor plan would <b>add</b> to the 4-minute zone (amber)</span></label>
+      <div id="floorStats"></div>
+      <details class="why"><summary>How it was modeled</summary><p class="small" id="floorNote"></p></details>
+    </fieldset>
+    <fieldset id="areaFieldset" data-plan="area" class="planoff" style="display:none">
+      <legend>Response-time plan (area coverage)</legend>
+      <label class="layer"><input type="checkbox" id="lyArea"><span class="sw" style="background:#083344;border:2px dashed #22d3ee"></span><span>The <b>response-time</b> plan: stations sited to bring the most <b>road-served area</b> inside 4 minutes</span></label>
+      <label class="layer" id="lyAreaBandWrap" style="display:none"><input type="checkbox" id="lyAreaBand"><span class="sw" style="background:#22d3ee"></span><span>Coverage the response-time plan would <b>add</b> to the 4-minute zone (cyan)</span></label>
+      <div id="areaStats"></div>
+      <details class="why"><summary>How it was modeled, and why this count</summary><p class="small" id="areaNote"></p></details>
+    </fieldset>
+
+
+    <h2>Coverage summary</h2>
+    <div id="sumbox"></div>
+
+    <h2>Methodology &amp; citations</h2>
+    <details>
+      <summary>Standards applied</summary>
+      <ul class="small">
+        <li><b>NFPA 1710</b> (career departments): 240-second first-engine travel and 480-second full-first-alarm travel, met at the 90th percentile; minimum company staffing of 4 on-duty members (5 to 6 in high-hazard occupancies).</li>
+        <li><b>OSHA 29 CFR 1910.134(g)(4)</b> ("two-in/two-out"): interior structural firefighting requires at least two members inside working together plus two standing by outside; effectively 4 on scene before entry, absent a known life rescue.</li>
+        <li><b>NFPA 1225</b> (communications): alarm-handling benchmarks precede travel time and are not represented on this map.</li>
+        <li><b>5-road-mile benchmark:</b> on the mainland, ISO's Public Protection Classification rates property beyond 5 road miles of a responding station as Class 10 (unprotected). Hawaii insurers do not rate via ISO PPC; the threshold is used here only as a recognized remoteness benchmark.</li>
+        <li><b>Why NFPA 1710 and not 1720:</b> 1720 covers volunteer and combination departments; MFD is a career department, so 1710 is the applicable deployment standard.</li>
+        <li><b>Discipline:</b> this analysis follows the Standards of Cover / community risk assessment methodology used in CPSE/CFAI fire-service accreditation.</li>
+        <li><b>Context:</b> the U.S. Fire Administration's NERIS system (replacing NFIRS) makes incident reporting location-based nationally. Geospatial coverage and incident analysis of this kind is the emerging national baseline for fire-service planning.</li>
+      </ul>
+    </details>
+    <details>
+      <summary>Data &amp; method</summary>
+      <ul class="small" id="methodList">
+        <li>Station locations: Hawaii Statewide GIS Program (EmergMgmtPubSafety, Statewide Fire Stations), queried 2026-07-05.</li>
+        <li>Drive times: OSRM v5 on the OpenStreetMap road network, driving profile, computed from each station to a ~550 m grid; cells more than 400 m from a road are excluded.</li>
+        <li>Apparatus placements marked "confirm" are inferred from CAD unit IDs and await confirmation.</li>
+        <li>Population: 2020 Decennial Census, TIGER/Line tabblock20 for Hawaii (county FIPS 15009), 1,311 populated blocks totalling 164,754 residents, which reconciles to the published county count. Each block is represented by its Census internal point; for large rural blocks that point is a geometric centroid, not the exact location of dwellings.</li>
+        <li>Modeled station siting: maximal-coverage (greedy + local improvement) over candidate sites thinned to a ~1.1 km grid. A heuristic, not a proven optimum; it establishes an achievable number, and a purpose-built solve could differ by a station.</li>
+        <li>Proposed sites are population centroids used to model coverage. They are not surveyed parcels and carry no land, water-supply, access, or cost review.</li>
+        <li>No names, phone numbers, or incident addresses appear in this page or its data file.</li>
+      </ul>
+    </details>
+    <p class="small">Independent community education from public records. Not affiliated with any union, fire department or county agency. Every figure traces to the sources above; items marked pending are absent, not estimated.</p>
+  </aside>
+</main>
+<footer>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors · Routing: OSRM · Station layer: Hawaii Statewide GIS Program · Generated <span id="genDate"></span></footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="https://unpkg.com/leaflet-control-geocoder@2.4.0/dist/Control.Geocoder.js"
+        integrity="sha384-rGCFEOuLo3qUtZTJs5enHPutiikUQ6AJroPg2rQqOhmXBPmZdvhwK2aCmkhe9gwo" crossorigin=""></script>
+<script src="/maui-fire-coverage/data.js?v=20261202221613"></script>
+<script>
+(function(){
+  "use strict";
+  if (typeof MFD_DATA === "undefined") {
+    document.getElementById("sumbox").innerHTML = '<div class="pending">data.js missing: run precompute.py first.</div>';
+    return;
+  }
+  var D = MFD_DATA;
+  document.getElementById("genDate").textContent = D.generated;
+
+  var COUNTY = [[20.45, -157.45], [21.35, -155.85]];
+  var map = L.map("map", {preferCanvas:true, minZoom: 8, maxZoom: 19, zoomSnap: .25, maxBounds: COUNTY, maxBoundsViscosity: .8});
+  map.fitBounds([[20.52, -157.35], [21.25, -155.95]]);
+
+  // Basemaps: darkened Esri satellite (default) with label overlay, or Carto dark.
+  map.createPane("basemap"); map.getPane("basemap").style.zIndex = 100;
+  map.createPane("labels"); map.getPane("labels").style.zIndex = 450;
+  map.getPane("labels").style.pointerEvents = "none";
+  var sat = L.layerGroup([
+    L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", {
+      maxZoom: 19, maxNativeZoom: 19, pane: "basemap", className: "sat-tiles",
+      attribution: "Imagery © Esri, Maxar, Earthstar Geographics"
+    }),
+    // Esri, not CARTO: since 2026-09 CARTO serves an "API KEY REQUIRED" watermark tile without a key.
+    L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}", {
+      maxZoom: 19, maxNativeZoom: 19, pane: "labels", attribution: "Labels © Esri"
+    })
+  ]);
+  var dark = L.layerGroup([
+    L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}", {
+      maxZoom: 19, maxNativeZoom: 16, pane: "basemap", attribution: "Basemap © Esri, HERE, Garmin, OpenStreetMap contributors"
+    }),
+    L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}", {
+      maxZoom: 19, maxNativeZoom: 16, pane: "labels"
+    })
+  ]);
+  sat.addTo(map);
+  document.querySelectorAll("input[name=base]").forEach(function(rb){
+    rb.addEventListener("change", function(){
+      if (rb.value === "sat"){ map.removeLayer(dark); sat.addTo(map); }
+      else { map.removeLayer(sat); dark.addTo(map); }
+    });
+  });
+
+  // Smooth coverage bands (precomputed polygons)
+  var allBands = [];
+  function band(geo, fill, op, stroke){
+    if (!geo) return L.layerGroup();
+    var ly = L.geoJSON({type:"Feature", geometry:geo}, {interactive:false, style:{
+      fillColor:fill, fillOpacity:op, color:stroke||fill, weight:1.2, opacity:Math.min(1, op+.25), lineJoin:"round"
+    }});
+    ly._baseOp = op;
+    allBands.push(ly);
+    return ly;
+  }
+  // fade bands at street zoom so buildings stay readable under the overlay
+  function fadeBands(){
+    var z = map.getZoom();
+    var f = z >= 17 ? .25 : (z >= 15 ? .5 : 1);
+    allBands.forEach(function(ly){
+      ly.setStyle({fillOpacity: ly._baseOp * f, opacity: Math.min(1, ly._baseOp + .25) * f});
+    });
+  }
+  var B = D.bands || {};
+  var g4  = band(B.t4,  "#34d399", .50, "#6ee7b7");
+  var g8  = band(B.t8,  "#fbbf24", .30, "#fcd34d");   // t8 includes t4; draw under it
+  var gOut= band(B.out, "#b91c1c", .16, "#dc2626");   // true beyond-8 band
+  var gIso= band(B.iso10, "#e879f9", .30, "#f0abfc");
+  var gOsha = L.layerGroup([band(B.d_in8, "#60a5fa", .30, "#93c5fd"), band(B.d_out8, "#f97316", .30, "#fdba74"), band(B.d_none, "#ef4444", .38, "#fca5a5")]);
+  // What the 14 recommended stations would ADD to the 4-min zone. Disjoint from t4 by
+  // construction, so today's green never changes colour when this is toggled; green + cyan
+  // together read as the projected 28-station zone.
+  // Violet, not a cyan/teal: it has to separate from the green today-band at a glance and
+  // survive red-green colour blindness, where green vs cyan collapse to similar blue-greys.
+  var gProj = band(B.t4_gain, "#a78bfa", .60, "#c4b5fd");   // created, not added: opt-in layer
+  // Floor-plan gain band, amber to match the F pins. Disjoint from t4 (it is projected minus
+  // published), so today's green never changes colour when it is toggled.
+  var gFloorBand = band(B.t4_floor_gain, "#f59e0b", .55, "#fbbf24");
+  // Response-time plan gain band, cyan to match the R pins. Disjoint from t4 by construction
+  // (projected minus published), so today's green never changes colour when it is toggled.
+  var gAreaBand = band(B.t4_area_gain, "#22d3ee", .55, "#67e8f9");
+  gOut.addTo(map); g8.addTo(map); g4.addTo(map);
+
+  // Resident dots: the map version of the panel's resident figures (tools/resident_dots.py only
+  // writes them when their totals reconcile exactly with popcov and the recommended plan).
+  var DOT_COL = ["#34d399", "#a78bfa", "#ef4444"];
+  var gDots = L.layerGroup();
+  if (D.resdots && D.resdots.pts && D.resdots.pts.length){
+    D.resdots.pts.forEach(function(p){
+      gDots.addLayer(L.circleMarker([p[0], p[1]], {interactive: false, radius: Math.max(2.5, Math.min(11, Math.sqrt(p[2]) / 3.2)),
+        color: "#0f172a", weight: .6, fillColor: DOT_COL[p[3]], fillOpacity: .88}));
+    });
+    document.getElementById("dotsFieldset").style.display = "";
+    document.getElementById("dotsNote").textContent = D.resdots.note;
+    document.getElementById("lyDots").addEventListener("change", function(e){ e.target.checked ? map.addLayer(gDots) : map.removeLayer(gDots); });
+  }
+  map.on("zoomend", fadeBands);
+  window.MFD_MAP = map; // console/demo access
+
+  // Keyboard access. A divIcon marker is a tab stop whose only name is its "1" or "P1" glyph,
+  // so give it its tooltip text as a name. Leaflet only closes a popup on Escape when the map
+  // container itself has focus, not a marker inside it.
+  map.on("layeradd", function(e){
+    var el = e.layer.getElement && e.layer.getElement(), t = e.layer.getTooltip && e.layer.getTooltip();
+    if (el && t) el.setAttribute("aria-label", t.getContent());
+  });
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape") map.closePopup(); });
+
+  // Counts are precomputed at build time (data.js `summary`); the ~500 KB grid
+  // is no longer shipped. Fall back to a grid scan only if an old data.js loads.
+  var n4, n8, nOut, nIso, hasDist, tot;
+  if (D.summary){
+    n4=D.summary.n4; n8=D.summary.n8; nOut=D.summary.nOut; nIso=D.summary.nIso;
+    hasDist=D.summary.hasDist; tot=D.summary.tot;
+  } else {
+    n4=n8=nOut=nIso=0; hasDist = D.grid.length && D.grid[0].d1 !== undefined;
+    D.grid.forEach(function(g){
+      if (g.t1 <= 240) n4++; else if (g.t1 <= 480) n8++; else nOut++;
+      if (hasDist && g.d1 > 8047) nIso++;   // 5 road miles
+    });
+    tot = D.grid.length;
+  }
+
+  // Depth layer (gOsha) is band-based, built above with the coverage bands.
+
+  function bindToggle(id, layer){
+    document.getElementById(id).addEventListener("change", function(e){
+      if (e.target.checked) map.addLayer(layer); else map.removeLayer(layer);
+    });
+  }
+  bindToggle("ly4", g4); bindToggle("ly8", g8); bindToggle("lyOut", gOut); bindToggle("lyOsha", gOsha);
+
+  // Projected band. Disjoint from t4, so no z-order handling is needed.
+  // The fieldset ships VISIBLE and is hidden only if the data is absent: un-hiding it after
+  // data.js parsed was shifting everything below it (measured CLS 0.08, attributed to FIELDSET).
+  if (!(B.t4_gain && D.projection)) document.getElementById("projFieldset").style.display = "none";
+  if (B.t4_gain && D.projection){
+    var P = D.projection;
+    document.getElementById("projNote").textContent = P.note || "";
+    document.getElementById("projStats").innerHTML =
+      '<div class="stat"><span>Residents within 4 min <b>today</b> (' + (P.stations_total - P.stations_new) + ' stations)</span><b>' + (D.popcov ? D.popcov.pct4.toFixed(1) + '%' : '-') + "</b></div>"
+     +'<div class="stat"><span>Residents within 4 min <b>with ' + P.stations_new + ' more</b> (' + P.stations_total + ' stations)</span><b style="color:#5b21b6">' + (D.siting ? D.siting.recommended_pct.toFixed(1) + '%' : '-') + "</b></div>"
+     +'<div class="stat"><span>Road-served <b>area</b> within 4 min, today &rarr; projected</span><b>' + P.area_pct_today.toFixed(1) + '% &rarr; ' + P.area_pct_proj.toFixed(1) + "%</b></div>"
+     +'<p class="small">The build barely moves <b>land area</b> (' + P.area_pct_today.toFixed(1) + '% to ' + P.area_pct_proj.toFixed(1) + '%) while more than doubling <b>population</b> coverage (' + (D.popcov ? D.popcov.pct4.toFixed(1) : '-') + '% to ' + (D.siting ? D.siting.recommended_pct.toFixed(1) : '-') + '%): the stations are sited where residents are, not to blanket empty terrain.</p>';
+    bindToggle("lyProj", gProj);
+  }
+  // Same as projFieldset: ships visible, hidden only when the distance data is absent.
+  if (hasDist) bindToggle("lyIso", gIso);
+  else document.getElementById("isoFieldset").style.display = "none";
+
+
+  // "Is my address covered?" Point-in-polygon against the same smoothed bands the map draws,
+  // so the answer always matches what the reader sees under the pin.
+  function inGeo(g, lat, lon){
+    if (!g) return false;
+    var polys = g.type === "Polygon" ? [g.coordinates] : (g.type === "MultiPolygon" ? g.coordinates : []);
+    var inside = false;
+    polys.forEach(function(rings){ rings.forEach(function(r){   // even-odd over every ring handles holes
+      for (var i = 0, j = r.length - 1; i < r.length; j = i++){
+        if ((r[i][1] > lat) !== (r[j][1] > lat) && lon < (r[j][0] - r[i][0]) * (lat - r[i][1]) / (r[j][1] - r[i][1]) + r[i][0]) inside = !inside;
+      }
+    }); });
+    return inside;
+  }
+  function addressAnswer(ll){
+    var la = ll.lat, lo = ll.lng, first, col;
+    if (inGeo(B.t4, la, lo)){ first = "Within the <b>4-minute</b> first-engine benchmark"; col = "#2e7d52"; }
+    else if (inGeo(B.t8, la, lo)){ first = "<b>4 to 8 minutes</b> from the nearest engine: outside the 4-minute benchmark"; col = "#b45309"; }
+    else if (inGeo(B.out, la, lo)){ first = "<b>Beyond 8 minutes</b> from the nearest engine"; col = "#b3261e"; }
+    else return "<div class='small' style='margin-top:.3rem'>Outside the road-served study grid: no travel-time estimate here.</div>";
+    var second = inGeo(B.d_none, la, lo) ? "No second company on this island"
+      : inGeo(B.d_in8, la, lo) ? "Second company within 8 minutes"
+      : inGeo(B.d_out8, la, lo) ? "Second company more than 8 minutes away" : "";
+    var gain = (D.siting && inGeo(B.t4_gain, la, lo)) ? "Would come inside 4 minutes with the " + D.siting.recommended + " recommended stations" : "";
+    return "<div style='margin-top:.35rem;padding-left:.5rem;border-left:4px solid " + col + "'>" + first + "</div>"
+      + [second, gain].filter(Boolean).map(function(t){ return "<div class='small' style='margin-top:.2rem'>" + t + "</div>"; }).join("")
+      + "<div class='small' style='margin-top:.3rem'>Map estimate of engine travel time from the smoothed drive-time bands, which lean generous: near a band edge it can read one band better than the road model. Dispatch and turnout time are additional.</div>";
+  }
+
+  // Address search (Nominatim, bounded to Maui County)
+  if (L.Control.geocoder){
+    var searchPin = null;
+    // US Census geocoder (TIGER street addresses) first, OSM/Nominatim fallback for places
+    var nominatim = L.Control.Geocoder.nominatim({geocodingQueryParams: {countrycodes: "us", viewbox: "-157.40,21.30,-155.90,20.50", bounded: 1}});
+    function inMaui(la, lo){ return la > 20.45 && la < 21.35 && lo > -157.45 && lo < -155.85; }
+    function censusOneline(q){
+      return new Promise(function(resolve){
+        var cbName = "_censusCb" + Date.now() + Math.floor(Math.random() * 1e5);
+        var t = setTimeout(function(){ resolve([]); }, 6000);
+        window[cbName] = function(resp){
+          clearTimeout(t);
+          resolve((((resp || {}).result || {}).addressMatches || []).filter(function(a){
+            return inMaui(a.coordinates.y, a.coordinates.x);
+          }));
+        };
+        var s = document.createElement("script");
+        s.src = "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=jsonp&callback=" + cbName + "&address=" + encodeURIComponent(q);
+        s.onerror = function(){ clearTimeout(t); resolve([]); };
+        document.head.appendChild(s);
+      });
+    }
+    function houseResult(a){
+      var ll = L.latLng(a.coordinates.y, a.coordinates.x);
+      return {name: a.matchedAddress, center: ll, bbox: L.latLngBounds(ll, ll), house: true};
+    }
+    // Tier 3: Photon fuzzy (typo-tolerant). If the user typed a house number,
+    // refine each candidate street back through Census for a house-level fix.
+    function tryPhoton(query, finish){
+      var houseNum = (query.match(/^\s*(\d+)/) || [])[1];
+      var fq = query.replace(/^\s*\d+\s*/, "").replace(/,?\s*(hi|hawaii)\b.*/i, "");
+      if (!/maui|molokai|lanai/i.test(fq)) fq += " maui";
+      fetch("https://photon.komoot.io/api/?q=" + encodeURIComponent(fq) + "&lat=20.8&lon=-156.4&limit=8")
+        .then(function(r){ return r.json(); })
+        .then(function(j){
+          var feats = (j.features || []).filter(function(f){
+            var c = f.geometry.coordinates;
+            return inMaui(c[1], c[0]);
+          });
+          var streetLevel = feats.map(function(f){
+            var p = f.properties;
+            var ll = L.latLng(f.geometry.coordinates[1], f.geometry.coordinates[0]);
+            var nm = [p.name || p.street, p.city].filter(Boolean).join(", ");
+            return {name: nm + " · street-level match", center: ll, bbox: L.latLngBounds(ll, ll)};
+          });
+          if (!houseNum || !feats.length) return finish(streetLevel);
+          // refine: house number + each candidate street through Census
+          var candidates = feats.slice(0, 3).map(function(f){
+            var p = f.properties;
+            var street = p.name || p.street;
+            if (!street) return Promise.resolve([]);
+            return censusOneline(houseNum + " " + street + ", " + (p.city || "") + ", HI");
+          });
+          Promise.all(candidates).then(function(lists){
+            var house = [], seen = {};
+            lists.forEach(function(l){ l.forEach(function(a){
+              if (!seen[a.matchedAddress]){ seen[a.matchedAddress] = 1; house.push(houseResult(a)); }
+            }); });
+            finish(house.concat(streetLevel));
+          });
+        })
+        .catch(function(){ finish([]); });
+    }
+    var censusThenOsm = {
+      geocode: function(query, cb, context){
+        var q = /\bhi\b|hawaii|\d{5}/i.test(query) ? query : query + ", HI";
+        function finish(results){ cb.call(context, results); }
+        // Tier 2: OSM/Nominatim (places, towns, POIs), then Photon fuzzy
+        function tryNominatim(){
+          nominatim.geocode(query, function(results){
+            if (results && results.length) finish(results);
+            else tryPhoton(query, finish);
+          }, context);
+        }
+        // Tier 1: US Census (exact street addresses)
+        censusOneline(q).then(function(m){
+          if (m.length) finish(m.map(houseResult));
+          else tryNominatim();
+        });
+      }
+    };
+    var gc = L.Control.geocoder({
+      position: "topleft", placeholder: "Is my address within 4 minutes?", defaultMarkGeocode: false, collapsed: false,
+      errorMessage: "No Maui County match. Check spelling and press Enter.",
+      geocoder: censusThenOsm
+    });
+    gc.on("markgeocode", function(e){
+      if (searchPin) map.removeLayer(searchPin);
+      var safe = String(e.geocode.name).replace(/[<>&"]/g, function(ch){
+        return {"<":"&lt;", ">":"&gt;", "&":"&amp;", '"':"&quot;"}[ch];
+      });
+      // A verdict only for a house-level Census match: a town or road match is one point standing in for a whole area.
+      var html = "<b>" + safe + "</b>" + (e.geocode.house ? addressAnswer(e.geocode.center)
+        : "<div class='small' style='margin-top:.3rem'>Type a full street address (house number and street) for a 4-minute answer.</div>");
+      searchPin = L.marker(e.geocode.center, {alt: "Searched address: " + e.geocode.name}).addTo(map)
+        .bindPopup(html, {maxWidth: 300}).openPopup();
+      // The popup is visual only; the status region reads the same answer to screen readers.
+      var tmp = document.createElement("div"); tmp.innerHTML = html;
+      document.getElementById("srAnswer").textContent = [e.geocode.name].concat([].map.call(tmp.querySelectorAll("div"), function(d){
+        return d.textContent.replace(/\.$/, "");
+      })).join(". ") + ".";
+      map.setView(e.geocode.center, Math.max(map.getZoom(), 13));
+    });
+    gc.addTo(map);
+    var gcInput = document.querySelector(".leaflet-control-geocoder-form input");
+    if (gcInput){
+      gcInput.setAttribute("aria-label", "Search an address in Maui County, then press Enter");
+      gcInput.id = "addrSearch";
+      // The search sits behind 28 marker tab stops; this skip link jumps straight to it.
+      document.getElementById("skipAddr").addEventListener("click", function(ev){ ev.preventDefault(); gcInput.focus(); });
+      // Enter is required (no per-keystroke geocoding); search after a typing pause too
+      var gcTimer = null;
+      gcInput.addEventListener("input", function(){
+        clearTimeout(gcTimer);
+        if (gcInput.value.trim().length >= 8 && typeof gc._geocode === "function"){
+          gcTimer = setTimeout(function(){ gc._geocode(); }, 1200);
+        }
+      });
+    }
+  }
+
+  // Share link: #osha opens the map with the two-in/two-out layer on
+  if (location.hash === "#osha" && !document.getElementById("lyOsha").disabled){
+    document.getElementById("lyOsha").checked = true;
+    map.addLayer(gOsha);
+  }
+
+  // On-map legend, rebuilt from the checkboxes on every change (guided views click them too).
+  var nRec = D.siting ? D.siting.recommended : "";
+  // The static fallback text in the projection fieldset follows the data, so the count cannot drift again.
+  if (nRec) {
+    document.querySelectorAll(".nRec").forEach(function(e){ e.textContent = nRec; });
+    document.querySelectorAll(".nTot").forEach(function(e){ e.textContent = nRec + D.stations.length; });
+  }
+  var KEY = {
+    ly4: [["#34d399", "Within 4 min, first engine"]],
+    ly8: [["#fbbf24", "Within 8 min, full alarm"]],
+    lyOut: [["#f87171", "Beyond 8 min"]],
+    lyDots: [["#34d399;border-radius:50%", "Residents within 4 min today"], ["#a78bfa;border-radius:50%", "Residents added by the " + nRec + " stations"], ["#ef4444;border-radius:50%", "Residents outside 4 min"]],
+    lyProj: [["#a78bfa", "Added by the " + nRec + " recommended stations"]],
+    lyOsha: [["#60a5fa", "2nd company within 8 min"], ["#f97316", "2nd company beyond 8 min"], ["#ef4444", "No 2nd company on the island"]],
+    lyIso: [["#e879f9", "More than 5 road miles from a station"]],
+    lyProp: [["#042f2e;border:2px dashed #34d399", "P: proposed site (modeled)"]],
+    lyFloor: [["#451a03;border:2px dashed #f59e0b", "F: island-floor site (modeled)"]],
+    lyFloorBand: [["#f59e0b", "Added by the island-floor plan"]],
+    lyArea: [["#083344;border:2px dashed #22d3ee", "R: response-time site (modeled)"]],
+    lyAreaBand: [["#22d3ee", "Added by the response-time plan"]]
+  };
+  var legend = L.control({position: "bottomleft"});
+  var legendRows;
+  legend.onAdd = function(){
+    // A <details>: open on desktop, folded on phones where it would cover a short map.
+    var d = L.DomUtil.create("details", "legend");
+    d.open = !window.matchMedia("(max-width:760px), (max-height:500px)").matches;   // same test as the stacked-layout CSS
+    d.innerHTML = "<summary>Legend</summary>";
+    legendRows = L.DomUtil.create("div", "", d);
+    L.DomEvent.disableClickPropagation(d); L.DomEvent.disableScrollPropagation(d);
+    return d;
+  };
+  legend.addTo(map);
+  function renderLegend(){
+    var rows = '<div><i style="background:#fff;border:2px solid #dc2626"></i>Fire station today</div>';
+    Object.keys(KEY).forEach(function(id){
+      var c = document.getElementById(id);
+      if (c && c.checked) KEY[id].forEach(function(k){ rows += '<div><i style="background:' + k[0] + '"></i>' + k[1] + "</div>"; });
+    });
+    legendRows.innerHTML = rows;
+  }
+  document.getElementById("panel").addEventListener("change", renderLegend);
+  renderLegend();
+
+  // Stations
+  D.stations.forEach(function(s){
+    var num = s.id.replace("E", "");
+    var m = L.marker([s.lat, s.lon], {zIndexOffset: 900, icon: L.divIcon({className:"", iconSize:[24,24], iconAnchor:[12,12],
+      html:'<div class="sta">'+num+"</div>"})});
+    var crewRows = (s.apparatus||[]).map(function(k){
+      var v = (s.crew||{})[k];
+      if (v === undefined) return "<tr><td>"+k+"</td><td class='small'>staff post</td></tr>";
+      var label = v===null ? '<em>crew: confirm</em>'
+        : v + " riding" + (k.indexOf("Engine")===0 ? " · 4 minimum" : "") + (v<4 ? " · <b style='color:#b3261e'>below NFPA 4</b>" : "");
+      return "<tr><td>"+k+"</td><td>"+label+"</td></tr>";
+    }).join("");
+    m.bindPopup("<h3>Station "+s.id.replace("E","")+" · "+s.name+"</h3>"
+      + "<div class='small'>"+s.island+"</div>"
+      + "<table>"+crewRows+"</table>"
+      + (s._confirm ? "<div class='small'>⚠ "+s._confirm+"</div>" : ""));
+    m.bindTooltip(s.id+" "+s.name);
+    m.addTo(map);   // after bindTooltip, so the layeradd handler above can name it
+  });
+
+  // Proposed (modeled) station sites, fewest-first, from the maximal-coverage solve.
+  var gProp = L.layerGroup(), propMarkers = [];
+  if (D.proposed && D.proposed.length){
+    document.getElementById("propFieldset").style.display = "";
+    D.proposed.forEach(function(p, i){
+      var m = L.marker([p.lat, p.lon], {zIndexOffset: 800, icon: L.divIcon({className:"", iconSize:[24,24], iconAnchor:[12,12],
+        html:'<div class="prop">P'+p.rank+"</div>"})});
+      m.bindPopup("<h3>Proposed site P"+p.rank+"</h3>"
+        + "<div class='small'>"+p.locator+" · "+p.island+"</div>"
+        + "<table>"
+        + "<tr><td>Residents brought inside 4 min</td><td><b>"+p.new_pop.toLocaleString()+"</b></td></tr>"
+        + "<tr><td>County coverage after this station</td><td>"+p.cum_pct.toFixed(1)+"%</td></tr>"
+        + "<tr><td>Coordinates</td><td>"+p.lat.toFixed(5)+", "+p.lon.toFixed(5)+"</td></tr>"
+        + "</table>"
+        + "<div class='small'>Modeled at a Census population centroid to test coverage, not a surveyed parcel. Real siting requires land, water supply, access, and staffing review.</div>");
+      m.bindTooltip("P"+p.rank+" proposed · "+p.locator+" (+"+p.new_pop.toLocaleString()+" within 4 min)");
+      propMarkers.push(m); gProp.addLayer(m);
+    });
+    // Declared before the "Why" note below reads REC; declaring it later printed "Why undefined:".
+    var N = D.proposed.length;
+    var REC = (D.siting && D.siting.recommended) || N;
+    var pn = document.getElementById("propNote");
+    pn.textContent = D.proposed_note || "";
+    if (D.siting && D.siting.recommended_basis){
+      var rb = document.createElement("p");
+      rb.className = "small";
+      rb.innerHTML = "<b>Why " + REC + ":</b> " + D.siting.recommended_basis;
+      pn.parentNode.appendChild(rb);
+    }
+    if (D.siting && D.siting.note_100pct){
+      var w = document.createElement("p");
+      w.className = "small";
+      w.innerHTML = "<b>On “full” coverage:</b> " + D.siting.note_100pct;
+      pn.parentNode.appendChild(w);
+    }
+
+    // Slider: show the first N proposed stations, so the marginal curve is legible.
+    // Defaults to the recommended count (the efficient knee), not the full build-out.
+    var shown = REC;
+    document.getElementById("propSlider").innerHTML =
+      '<label class="small" for="propN" style="display:block;margin:.4rem 0 .2rem">'
+      + 'Show the first <b id="propNval"></b> of ' + N + ' modeled sites</label>'
+      + '<input type="range" id="propN" min="1" max="' + N + '" value="' + REC + '" style="width:100%">'
+      + '<div class="stat"><span>County residents within 4 min</span><b id="propCum"></b></div>'
+      + '<div class="stat"><span>Efficient stopping point</span><b>' + REC + ' new stations</b></div>';
+    var slider = document.getElementById("propN");
+    function renderProp(){
+      shown = +slider.value;
+      document.getElementById("propNval").textContent = shown;
+      var p = D.proposed[shown - 1];
+      document.getElementById("propCum").textContent =
+        p.cum_pop.toLocaleString() + " (" + p.cum_pct.toFixed(1) + "%)";
+      propMarkers.forEach(function(m, i){
+        if (i < shown) { if (!gProp.hasLayer(m)) gProp.addLayer(m); }
+        else if (gProp.hasLayer(m)) gProp.removeLayer(m);
+      });
+    }
+    slider.addEventListener("input", renderProp);
+    renderProp();
+
+    var cb = document.getElementById("lyProp");
+    cb.addEventListener("change", function(){ cb.checked ? map.addLayer(gProp) : map.removeLayer(gProp); });
+    if (cb.checked) gProp.addTo(map);   // off by default now: plans show one at a time
+  }
+
+  // Island-floor (equity) plan: the alternative siting that guarantees every island a coverage
+  // floor. Distinct amber "F" pins; opt-in, off by default. Toggling it does not touch the
+  // efficiency pins, so the two sitings can be compared side by side.
+  var gFloor = L.layerGroup();
+  if (D.floor && D.floor.sites && D.floor.sites.length){
+    var F = D.floor;
+    document.getElementById("floorFieldset").style.display = "";
+    F.sites.forEach(function(s){
+      var m = L.marker([s.lat, s.lon], {zIndexOffset: 700, icon: L.divIcon({className:"", iconSize:[24,24], iconAnchor:[12,12],
+        html:'<div class="fpin">F'+s.rank+"</div>"})});
+      m.bindPopup("<h3>Floor-plan site F"+s.rank+"</h3>"
+        + "<div class='small'>"+s.locator+" · "+s.island+" (#"+s.island_rank+" on "+s.island+")</div>"
+        + "<table>"
+        + "<tr><td>Residents brought inside 4 min</td><td><b>"+s.new_pop.toLocaleString()+"</b></td></tr>"
+        + "<tr><td>Coordinates</td><td>"+s.lat.toFixed(5)+", "+s.lon.toFixed(5)+"</td></tr>"
+        + "</table>"
+        + "<div class='small'>Equity siting: chosen to lift its island to the floor, not for county-wide efficiency. Modeled at a Census population centroid, not a surveyed parcel.</div>");
+      m.bindTooltip("F"+s.rank+" floor · "+s.island+" · "+s.locator);
+      gFloor.addLayer(m);
+    });
+    var rows = F.plan.map(function(r){
+      return '<div class="stat"><span>'+r.island+' ('+r.stations+' new)</span><b>'
+        + r.today_pct.toFixed(1)+'% &rarr; <span style="color:#b45309">'+r.floor_pct.toFixed(1)+'%</span></b></div>';
+    }).join("");
+    document.getElementById("floorStats").innerHTML = rows
+      + '<div class="stat"><span><b>'+F.total+' stations total</b></span><b>county '+F.county_pct.toFixed(1)+'%</b></div>';
+    // Amber coverage band, shown only once its geometry exists in data.js (make_bands.py --floor).
+    if (B.t4_floor_gain){
+      document.getElementById("lyFloorBandWrap").style.display = "";
+      bindToggle("lyFloorBand", gFloorBand);
+    }
+
+    var fn = document.getElementById("floorNote");
+    fn.innerHTML = F.note;
+    if (F.eff_same_count_pct){
+      var t = document.createElement("p");
+      t.className = "small";
+      t.innerHTML = "<b>The trade:</b> the same " + F.total + " stations spent purely on efficiency reach "
+        + F.eff_same_count_pct.toFixed(1) + "% county but leave Molokai and Lanai near zero. The floor reaches "
+        + F.county_pct.toFixed(1) + "%. Equity costs about "
+        + (F.eff_same_count_pct - F.county_pct).toFixed(1) + " points to leave no island behind.";
+      document.getElementById("floorStats").appendChild(t);   // the trade is a finding: kept in view, not in the method fold
+    }
+    bindToggle("lyFloor", gFloor);
+  }
+
+  // Response-time (area) plan: the siting that maximises road-served AREA inside 4 minutes
+  // rather than residents. Distinct cyan "R" pins; opt-in, off by default. Toggling it does
+  // not touch the other two plans, so all three sitings can be compared side by side.
+  var gArea = L.layerGroup();
+  if (D.area && D.area.sites && D.area.sites.length){
+    var AR = D.area;
+    document.getElementById("areaFieldset").style.display = "";
+    AR.sites.forEach(function(s){
+      var m = L.marker([s.lat, s.lon], {zIndexOffset: 600, icon: L.divIcon({className:"", iconSize:[24,24], iconAnchor:[12,12],
+        html:'<div class="rpin">R'+s.rank+"</div>"})});
+      m.bindPopup("<h3>Response-time site R"+s.rank+"</h3>"
+        + "<div class='small'>"+s.locator+" · "+s.island+"</div>"
+        + "<table>"
+        + "<tr><td>Road-served cells brought inside 4 min</td><td><b>"+s.new_cells.toLocaleString()+"</b></td></tr>"
+        + "<tr><td>Road-served <b>area</b> covered after this station</td><td>"+s.cum_pct.toFixed(1)+"%</td></tr>"
+        + "<tr><td>Coordinates</td><td>"+s.lat.toFixed(5)+", "+s.lon.toFixed(5)+"</td></tr>"
+        + "</table>"
+        + "<div class='small'>Sited for <b>area</b> coverage, not resident coverage. Modeled coverage point on the road network, not a surveyed parcel. No land, water supply, access, staffing or cost review is implied.</div>");
+      m.bindTooltip("R"+s.rank+" response-time · "+s.island+" · "+s.locator);
+      gArea.addLayer(m);
+    });
+
+    // The 2x2. Every cell states its denominator, because an area figure beside a resident
+    // figure reads as a contradiction to anyone who does not know they have different bases.
+    var pop4 = D.popcov ? D.popcov.pct4 : null;
+    var projA = D.projection ? D.projection.area_pct_proj : null;
+    var popRec = D.siting ? D.siting.recommended_pct : null;
+    function fpc(v){ return (v === null || v === undefined) ? "n/a" : v.toFixed(1) + "%"; }
+    function row(label, a, r, hi){
+      return '<div class="stat"><span>'+label+'</span><b'+(hi?' style="color:#0e7490"':'')+'>'
+        + fpc(a) + ' <span class="small">area</span> / ' + fpc(r) + ' <span class="small">residents</span></b></div>';
+    }
+    document.getElementById("areaStats").innerHTML =
+       row('<b>Today</b>, ' + (D.stations ? D.stations.length : 14) + ' stations', AR.area_pct_today, pop4, false)
+      + row('<b>Population</b> plan, +' + (D.siting ? D.siting.recommended : "?"), projA, popRec, false)
+      + row('<b>Response-time</b> plan, +' + AR.total, AR.area_pct_plan, AR.resident_pct, true)
+      + '<p class="small"><b>Read the columns separately.</b> The left figure is the share of <b>road-served land area</b> within 4 minutes; the right is the share of <b>residents</b>. They have different denominators and are not comparable to each other. Comparing down a column is the point: it shows what each plan buys and what it gives up.</p>';
+
+    if (B.t4_area_gain){
+      document.getElementById("lyAreaBandWrap").style.display = "";
+      bindToggle("lyAreaBand", gAreaBand);
+    }
+    var an = document.getElementById("areaNote");
+    an.textContent = AR.note || "";
+    if (AR.knee_basis){
+      var kb = document.createElement("p");
+      kb.className = "small";
+      kb.innerHTML = "<b>Why " + AR.total + ":</b> " + AR.knee_basis;
+      an.parentNode.appendChild(kb);
+    }
+    // Show the flatness rather than only asserting it: a curve with no knee is the reason
+    // the count above is a policy choice.
+    if (AR.curve_ladder && AR.curve_ladder.length){
+      var cl = document.createElement("p");
+      cl.className = "small";
+      cl.innerHTML = "<b>No stopping point:</b> road-served <b>area</b> within 4 minutes as stations are added: "
+        + AR.curve_ladder.map(function(d){ return "+" + d.n + " &rarr; " + d.pct.toFixed(1) + "%"; }).join(" &middot; ")
+        + ". Every station buys roughly the same modest slice, so there is no natural place to stop. Even the full "
+        + AR.max_stations.toLocaleString() + "-station solve reaches only " + AR.max_pct.toFixed(1)
+        + "% of area, and " + AR.unreachable_cells.toLocaleString()
+        + " road-served cells cannot be reached within 4 minutes from any of the 1,756 <b>candidate</b> sites tested.";
+      an.parentNode.appendChild(cl);
+    }
+    bindToggle("lyArea", gArea);
+  }
+
+  // Coverage summary (cells are ~equal-area at this latitude; report shares of road-served cells)
+  function pct(n){ return (100*n/tot).toFixed(1)+"%"; }
+  var P = D.popcov;
+  // Resident figures lead the panel (findBox below); this block is land AREA only, labeled as a different base.
+  document.getElementById("sumbox").innerHTML =
+    (P ? '<p class="small">The resident figures lead this panel. The figures below are <b>land area</b>, a different base: they show how remote the road network is, not how many people are covered.</p>' : "")
+   +'<h3 class="subhead">By road-served land area</h3>'
+   +'<div class="stat"><span>Road-served area within 4-min first-engine travel</span><b>'+pct(n4)+"</b></div>"
+   +'<div class="stat"><span>In the 4-to-8 minute ring</span><b>'+pct(n8)+"</b></div>"
+   +'<div class="stat"><span>Beyond 8-min benchmark</span><b>'+pct(nOut)+"</b></div>"
+   +(hasDist ? '<div class="stat"><span>Beyond 5 road miles from any station</span><b>'+pct(nIso)+"</b></div>" : "")
+   +'<p class="small">Shares of road-served grid cells (~550 m), county-wide. NFPA 1710 measures compliance at the 90th percentile of incidents, which requires incident locations (county CAD, pending).</p>';
+
+  // Lead findings + guided views. Every figure reads from D; all three are RESIDENT shares, so
+  // no area figure sits beside them. A view only ticks the existing checkboxes, so the layer
+  // list below always tells the truth about what is on the map.
+  if (P){
+    var S = D.siting;
+    var fb = document.getElementById("findBox");
+    fb.innerHTML =
+      '<p class="lead"><b>' + P.out4.toLocaleString() + ' of ' + P.totpop.toLocaleString() + ' county residents</b> live beyond the national four-minute fire engine travel benchmark (NFPA 1710).</p>'
+     +'<div class="fig"><b style="color:#b3261e">' + P.pct4.toFixed(1) + '%</b><span>of residents are within 4 minutes of a first engine <b>today</b> (' + D.stations.length + ' stations)</span></div>'
+     +(S ? '<div class="fig"><b style="color:#5b21b6">' + S.recommended_pct.toFixed(1) + '%</b><span>would be, with <b>' + S.recommended + ' more stations</b> sited where people live</span></div>' : '')
+     +'<div class="fig"><b>' + P.pct2nd.toFixed(1) + '%</b><span>have a <b>second company</b> within 8 minutes, the depth a working fire needs</span></div>'
+     +'<p class="small" style="margin:.5rem 0 0">' + P.pct8.toFixed(1) + '% of residents are within 8-minute full-alarm travel. Shares of ' + P.totpop.toLocaleString() + ' county residents (2020 Census, ' + P.blocks.toLocaleString() + ' populated blocks); travel time from the nearest station over the OSM road network.</p>'
+     +'<p class="small" style="margin:.6rem 0 .3rem">Show on the map:</p>'
+     +'<div class="views" role="group" aria-label="Guided map views">'
+     +'<button type="button" data-h="today" data-v="ly4 ly8 lyOut">Coverage today</button>'
+     +(S ? '<button type="button" data-h="build" data-v="' + (D.resdots ? 'lyDots lyProp' : 'ly4 lyProj lyProp') + '">With ' + S.recommended + ' more stations</button>' : '')
+     +'<button type="button" data-h="depth" data-v="lyOsha">Second company</button></div>'
+     +'<p class="small" id="viewCue" role="status" style="margin:.3rem 0 0"></p>'
+     +'<p class="small" style="margin:.2rem 0 0">Each view has its own link: copy the address bar after you pick one.</p>';
+  }
+
+  // Station plans: one at a time. Picking a plan shows its fieldset(s) and ticks its pins and gain band.
+  var PLAN_LY = {pop: ["lyProj", "lyProp"], floor: ["lyFloor", "lyFloorBand"], area: ["lyArea", "lyAreaBand"]};
+  function showPlan(p){
+    document.querySelectorAll("#panel [data-plan]").forEach(function(f){ f.classList.toggle("planoff", f.getAttribute("data-plan") !== p); });
+    var r = document.querySelector("input[name=plan][value=" + p + "]"); if (r) r.checked = true;
+  }
+  function setPlan(p){
+    Object.keys(PLAN_LY).forEach(function(k){ PLAN_LY[k].forEach(function(id){
+      var c = document.getElementById(id); if (!c) return;
+      var on = k === p && c.closest("label").style.display !== "none";   // a band with no geometry stays off
+      if (c.checked !== on) c.click();
+    }); });
+    showPlan(p);
+  }
+  var PLAN_N = {pop: D.siting && D.siting.recommended, floor: D.floor && D.floor.total, area: D.area && D.area.total};
+  [["pop", "planPopLbl", "Population plan", " (recommended)"], ["floor", "planFloorLbl", "Island-floor plan", ""], ["area", "planAreaLbl", "Response-time plan", ""]].forEach(function(a){
+    var has = [].some.call(document.querySelectorAll("#panel [data-plan=" + a[0] + "]"), function(f){ return f.style.display !== "none"; });
+    if (!has){ document.querySelector("label[data-for=" + a[0] + "]").style.display = "none"; return; }
+    document.getElementById(a[1]).innerHTML = a[2] + ": <b>+" + PLAN_N[a[0]] + " stations</b>" + a[3];
+  });
+  document.querySelectorAll("input[name=plan]").forEach(function(r){
+    r.addEventListener("change", function(){ setPlan(r.value); });
+  });
+
+  // Guided views. Each ticks the real checkboxes, picks the matching plan, and frames what it is about.
+  function setHash(h){ history.replaceState(null, "", h ? "#" + h : location.pathname + location.search); }
+  var COUNTY_FIT = [[20.52, -157.35], [21.25, -155.95]];
+  var CUE = {
+    today: "Green: within 4 minutes. Gold: within 8. Red: beyond 8. Red-outlined squares are today's stations.",
+    build: D.resdots
+      ? "Each dot is a Census block, sized by its residents. Green: inside 4 minutes today. Violet: brought inside by the " + (D.siting ? D.siting.recommended : "") + " modeled stations. Red: still outside. Dashed P pins: the modeled sites."
+      : "Violet: the areas the " + (D.siting ? D.siting.recommended : "") + " modeled stations would bring inside 4 minutes. Dashed P pins: the modeled sites. The map zooms to where they are.",
+    depth: "Blue: a second company within 8 minutes. Orange: beyond 8. Red: no second company on the island."
+  };
+  var vBtns = document.querySelectorAll("#findBox .views button");
+  function applyView(btn, ev, keepHash){
+    var h = btn.getAttribute("data-h"), want = btn.getAttribute("data-v").split(" ");
+    document.querySelectorAll("#panel input[type=checkbox]:not(:disabled)").forEach(function(c){
+      if (c.checked !== (want.indexOf(c.id) >= 0)) c.click();
+    });
+    showPlan(h === "build" ? "pop" : "none");
+    vBtns.forEach(function(o){ o.setAttribute("aria-pressed", o === btn ? "true" : "false"); });
+    var fit = COUNTY_FIT;
+    if (h === "build" && typeof gProj.getBounds === "function"){   // the gain is slivers at county scale: frame it
+      fit = gProj.getBounds();
+      propMarkers.slice(0, REC).forEach(function(m){ fit.extend(m.getLatLng()); });
+    }
+    map.fitBounds(fit, {padding: [16, 16]});
+    document.getElementById("viewCue").textContent = CUE[h] || "";
+    if (!keepHash) setHash(h);
+    // Stacked layout: the buttons sit below the map, so bring the map into view after a tap.
+    if (ev && ev.isTrusted && window.matchMedia("(max-width:760px), (max-height:500px)").matches){
+      var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      map.getContainer().scrollIntoView({block: "start", behavior: still ? "auto" : "smooth"});
+    }
+  }
+  vBtns.forEach(function(btn){
+    btn.setAttribute("aria-pressed", "false");
+    btn.addEventListener("click", function(ev){ applyView(btn, ev); });
+  });
+  // Any hand change to a layer or plan means no guided view is active any more, so its link goes too.
+  document.getElementById("panel").addEventListener("change", function(e){
+    if (e.isTrusted && (e.target.type === "checkbox" || e.target.name === "plan")){
+      vBtns.forEach(function(o){ o.setAttribute("aria-pressed", "false"); });
+      document.getElementById("viewCue").textContent = "";
+      if (/^#(today|build|depth)$/.test(location.hash)) setHash("");
+    }
+  });
+  function viewFromHash(){
+    var hit = null;
+    vBtns.forEach(function(b){ if ("#" + b.getAttribute("data-h") === location.hash) hit = b; });
+    if (hit) applyView(hit);
+    else if (location.hash === "#osha"){ var o = document.getElementById("lyOsha"); if (!o.checked) o.click(); }
+    return hit;
+  }
+  // Shared link: #today, #build or #depth opens that view; no hash opens "Coverage today" without
+  // writing one; #osha keeps its own handler above. A second link pasted into the same tab works too.
+  if (!viewFromHash() && !location.hash && vBtns.length) applyView(vBtns[0], null, true);
+  window.addEventListener("hashchange", viewFromHash);
+
+})();
+</script>
+</body>
+</html>
