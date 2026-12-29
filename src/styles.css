@@ -1518,6 +1518,12 @@ body {
   line-height: 1.6;
 }
 
+@media (max-width: 580px) {
+  .article-body .table-fit { padding: 14px 10px; }
+  .article-body .table-fit th,
+  .article-body .table-fit td { padding: 10px 5px; font-size: 12px; letter-spacing: 0; }
+}
+
 /* TIMELINE */
 .timeline {
   margin: 28px 0;

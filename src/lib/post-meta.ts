@@ -147,6 +147,13 @@ export const POST_META: Record<string, PostMeta> = {
     photo: 'honolulu-recruitment.jpg',
     alt: 'On a balcony, a firefighter in a silver suit crouches at the rail as a hose stream hits a burning doorway, while another in dark turnout gear and breathing apparatus stands behind',
   },
+  police_and_fire_contracts_line_by_line: {
+    topic: 'Pay Equity',
+    stat: '$13,836',
+    statLabel: 'difference in first-step base pay between a Hawaii police officer and a firefighter, July 2026',
+    photo: 'dusk-shift.jpg',
+    alt: 'Two Marine Corps firefighters in proximity suits, silhouetted against the sky at dusk',
+  },
 }
 
 export function getPostMeta(slug: string): PostMeta | undefined {
