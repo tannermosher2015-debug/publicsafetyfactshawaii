@@ -16,7 +16,7 @@ export const POST_META: Record<string, PostMeta> = {
   'hawaii_s_two-tier_public_safety_system': {
     topic: 'Pay Equity',
     stat: '21.55%',
-    statLabel: "police's compounded across-the-board raise, 2025 to 2028, vs. about 11.5% in the firefighter award Honolulu approved and about 14.75% in Kauai's adopted settlement",
+    statLabel: "police's compounded across-the-board raise, 2025 to 2028, vs. about 11.5% in the March 2026 firefighter award and about 14.75% in the settlement terms Honolulu and Kauai approved",
     photo: 'pay-equity.jpg',
     alt: 'A U.S. Navy firefighter in a helmet and air mask holds a radio in front of fire Engine 108',
   },

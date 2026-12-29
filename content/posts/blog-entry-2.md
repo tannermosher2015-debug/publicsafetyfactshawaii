@@ -1,6 +1,6 @@
 ---
 date: "2026-05-15"
-updated: "2026-11-13"
+updated: "2026-12-29"
 title: "The Distance Between Recognition and Compensation"
 slug: "recognition_without_compensation_is_just_words"
 seoTitle: "Hawaii Firefighter Pay: Recognition vs. the Contract"
@@ -46,7 +46,7 @@ masthead: "Community Education · State of Hawaii · May 2026 · Public Safety C
 
 <p>This article is not asking for anger. It is asking for awareness. Hawaii's firefighters became firefighters because they love these communities. They will keep showing up because that is who they are. They are not asking the public to be outraged on their behalf.</p>
 
-<p>They are asking the community to understand what a proclamation leaves out. The same counties that issued statements celebrating Hawaii's firefighters are also parties to an arbitrated compensation package whose across-the-board raises trail the police award (about 11.5% compounded over four years, against 21.6% for police). Settlements since the award differ by employer. Kauai County adopted one on October 14, 2026 that continues step movement and adds 1.5% on July 1, 2027 and July 1, 2028. Maui's council approved a resolution in August 2026 authorizing settlement of the union's labor board cases, but we could not confirm its terms. In Honolulu the Council approved only the award's figures (Resolution 26-83 CD1, May 13, 2026), although the Fire Commission's August 19, 2026 minutes record the department describing 3, 3, 4 and 4 percent with step increases; we found no approval of the higher figures there, or of any settlement in Hawaii County or the State. The next contract cycle will come. The community gets to decide whether recognition and compensation are consistent with each other.</p>
+<p>They are asking the community to understand what a proclamation leaves out. The same counties that issued statements celebrating Hawaii's firefighters are also parties to an arbitrated compensation package whose across-the-board raises trail the police award (about 11.5% compounded over four years, against 21.6% for police). Settlements since the award differ by employer. Kauai County adopted one on October 14, 2026 that continues step movement and adds 1.5% on July 1, 2027 and July 1, 2028. Maui's council approved a resolution in August 2026 authorizing settlement of the union's labor board cases, but we could not confirm its terms. Honolulu's Council approved terms that do the same on August 12, 2026 (Resolution 26-179, 8 ayes, 1 absent). We found no settlement approved in Hawaii County or the State as of December 29, 2026, but the records we could open there are incomplete. The next contract cycle will come. The community gets to decide whether recognition and compensation are consistent with each other.</p>
 
 <div class="data-callout">
   <div class="callout-label">The Rest of the Picture</div>
@@ -57,7 +57,7 @@ masthead: "Community Education · State of Hawaii · May 2026 · Public Safety C
   <h3>Sources &amp; References</h3>
   <ul>
     <li>International Firefighters' Day proclamations issued by Hawaii counties</li>
-    <li>Statewide firefighter (BU 11) arbitration award of March 30, 2026 (3.00%, 3.00%, 2.50% and 2.50% across-the-board on July 1, 2025 to 2028), as approved in Honolulu City Council Resolution 26-83 CD1 (May 13, 2026); police (BU 12) arbitration award of September 24, 2025 (5% across-the-board each July 1, 2025 to 2028), Honolulu City Council Resolution 25-284; Kauai County Bill No. 3002 (Ordinance No. 1196, adopted October 14, 2026); Maui County Council Resolution 26-133 (August 25, 2026; terms not confirmed). See the Two-Tier article for more</li>
+    <li>Statewide firefighter (BU 11) arbitration award of March 30, 2026 (3.00%, 3.00%, 2.50% and 2.50% across-the-board on July 1, 2025 to 2028), as approved in Honolulu City Council Resolution 26-83 CD1 (May 13, 2026); police (BU 12) arbitration award of September 24, 2025 (5% across-the-board each July 1, 2025 to 2028), Honolulu City Council Resolution 25-284; Honolulu City Council Resolution 26-179 (adopted August 12, 2026); Kauai County Bill No. 3002 (Ordinance No. 1196, adopted October 14, 2026); Maui County Council Resolution 26-133 (August 25, 2026; terms not confirmed). See the Two-Tier article for more</li>
     <li>U.S. Bureau of Labor Statistics, Consumer Price Index, Honolulu Area, September 2026 (released October 14, 2026)</li>
     <li>HFFA Collective Bargaining Agreement 2021 to 2025, Section 20 (72 scheduled hours per nine-day work period, an average 56-hour week); the schedule is described in the Federal Exemption article</li>
     <li>Recruitment, cost-of-living, and family detail are carried in the linked companion articles</li>
