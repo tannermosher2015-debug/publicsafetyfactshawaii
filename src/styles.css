@@ -483,8 +483,7 @@ body {
 .compare-card .detail-list li .val {
   font-family: 'DM Mono', monospace;
   font-size: 12px;
-  white-space: nowrap;
-  flex-shrink: 0;
+  text-align: right;
 }
 
 /* DATA CALLOUT */
