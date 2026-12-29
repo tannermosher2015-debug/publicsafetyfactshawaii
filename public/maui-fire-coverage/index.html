@@ -113,6 +113,8 @@ footer a{color:var(--gold)}
 .planoff{display:none}
 /* Reserve the lead block's height so the panel does not jump when data.js fills it (desktop CLS was 0.09).
    shortcut: 37rem is the measured 591px at the 340px panel width; re-measure if the lead copy changes. */
+/* Phones: 20rem is just under the shortest measured fill (331px at 760px wide), so it never leaves a gap. */
+#findBox{min-height:20rem}
 @media (min-width:761px) and (min-height:501px){ #findBox{min-height:37rem} }
 .skip2{top:2.6rem}
 </style>
