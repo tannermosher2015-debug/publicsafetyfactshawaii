@@ -3,7 +3,7 @@ date: "2026-06-30"
 updated: "2026-12-29"
 title: "The Cost-of-Living Gap: What a Firefighter's Paycheck Actually Buys in Hawaii"
 slug: "cost_of_living_gap_hawaii_firefighter_pay"
-seoTitle: "The Cost-of-Living Gap in Hawaii Firefighter Pay"
+seoTitle: "Hawaii Firefighter Salary vs. the Cost of Living"
 metaDescription: "A Maui firefighter earns about $73,000 after probation; the median Maui home sold for $1.2M. What firefighter pay buys against Hawaii's cost of living."
 summary: "Hawaii is one of the most expensive places in the country to live, and firefighter wages have not kept pace with it. Here is what the numbers look like against housing and the state's own income guidelines, in plain dollars."
 categories:
