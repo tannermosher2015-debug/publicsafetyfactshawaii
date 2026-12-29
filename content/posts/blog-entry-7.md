@@ -37,6 +37,55 @@ masthead: "Community Education · State of Hawaii · June 2026 · Public Safety 
 
 <div class="divider">· ◆ ·</div>
 
+<h2 class="section-head">How Much Do Firefighters Make in Hawaii?</h2>
+
+<p>A firefighter in Hawaii earns a base salary of <strong>$73,272</strong> a year after probation, or $6,106 a month. A recruit in training earns <strong>$67,752</strong>. The top base salary for a Fire Fighter I is <strong>$104,316</strong>, a step the last published contract sets at 28 years of service. One state pay table covers the county fire departments and the state's airport firefighters, so the base salary is the same on Maui, Oahu, Kauai and Hawaii Island.</p>
+
+<div class="table-wrap table-fit">
+  <div class="table-label">Hawaii Firefighter Base Salary by Rank, Effective July 1, 2026</div>
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">Rank</th>
+        <th scope="col" class="right">First step</th>
+        <th scope="col" class="right">Top step</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Fire Fighter Recruit</td>
+        <td class="right">$67,752</td>
+        <td class="right">$67,752</td>
+      </tr>
+      <tr>
+        <td>Fire Fighter I</td>
+        <td class="right">$73,272</td>
+        <td class="right">$104,316</td>
+      </tr>
+      <tr>
+        <td>Fire Fighter II</td>
+        <td class="right">$79,212</td>
+        <td class="right">$112,800</td>
+      </tr>
+      <tr>
+        <td>Fire Fighter III</td>
+        <td class="right">$85,680</td>
+        <td class="right">$121,956</td>
+      </tr>
+      <tr>
+        <td>Fire Captain</td>
+        <td class="right">$100,236</td>
+        <td class="right">$142,668</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="table-note">Base pay only, before overtime, holiday pay and other extras. These are the two ends of each pay range, not averages. Recruits have a single rate. The ranges are SR 15, 17, 19, 21 and 25 on the state schedule, matched to ranks by the 2021 to 2025 firefighter agreement, the last one published.</p>
+</div>
+
+<p>The rest of this article is about what that salary buys. To see firefighter pay next to police pay, read <a href="/posts/police_and_fire_contracts_line_by_line">Two Contracts, Line by Line</a>.</p>
+
+<div class="divider">· ◆ ·</div>
+
 <h2 class="section-head">The Backdrop: One of the Most Expensive States in the Country</h2>
 
 <p>The county's own compensation consultants put it in writing. In the MGT compensation study prepared for Maui County, the cost of living in Maui County is described, citing livingcost.org data, as <strong>1.3 times higher</strong> than the U.S. average, with Hawaii ranked the <strong>4th most expensive state</strong> to live in. The study raised that fact in advising the County's Salary Commission how to choose a pay percentile for Maui County's directors and deputy directors. The same fact applies to everyone who buys groceries in the same stores.</p>
@@ -107,6 +156,7 @@ masthead: "Community Education · State of Hawaii · June 2026 · Public Safety 
   <li>Zillow Home Value Index, Hawaii, March 2026 (typical home value, all homes, mid-price tier); Realtors Association of Maui, March 2026 market statistics (single-family median sales price $1,200,000); Freddie Mac Primary Mortgage Market Survey, 30-year fixed, March 26, 2026 (6.38%) and April 2026 weekly readings (6.23% to 6.46%)</li>
   <li>Hawaii Housing Finance and Development Corporation, Maui County Affordable Sales Price Guidelines 2026 (one-person income levels at 60% and 70% of median)</li>
   <li>Hawaii Department of Human Resources Development, Bargaining Unit 11 (Firefighters) salary schedules effective July 1, 2015 and July 1, 2018 through July 1, 2028, including the reissued 2027 and 2028 schedules (firefighter wage figures)</li>
+  <li>Hawaii Fire Fighters Association, IAFF Local 1463, Bargaining Unit 11 agreement, July 1, 2021 to June 30, 2025: General Salary Information (rank and salary range list) and Section 32-A(O) (years of service for each step)</li>
   <li>U.S. Bureau of Labor Statistics, Consumer Price Index for All Urban Consumers, Urban Hawaii, all items, not seasonally adjusted, series CUURS49FSA0, July 2019, July 2025 and July 2026 (cost-of-living change)</li>
   <li>Dollar figures for multi-year scenarios are estimates based on stated assumptions; individual outcomes vary</li>
 </ul>
