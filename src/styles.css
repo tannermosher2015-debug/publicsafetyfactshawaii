@@ -13,6 +13,12 @@
 
 @import "tailwindcss" source("../");
 
+/* Georgia resized to the width of Source Serif 4, shown until the web font
+   arrives. Without it the text re-wraps on the swap and the page jumps. */
+@font-face { font-family: 'Source Serif 4 Fallback'; font-weight: 300 400; src: local('Georgia'); size-adjust: 107%; }
+@font-face { font-family: 'Source Serif 4 Fallback'; font-weight: 600 700; src: local('Georgia Bold'); size-adjust: 93.2%; }
+@font-face { font-family: 'Source Serif 4 Fallback'; font-weight: 300 400; font-style: italic; src: local('Georgia Italic'); size-adjust: 96.3%; }
+
 :root {
   /* Navy + gold palette — matches the PublicSafetyFactsHawaii logo. Gold is the
      accent on dark (navy) surfaces; navy is the accent on light surfaces. The
@@ -85,7 +91,7 @@ html {
 body {
   background: var(--paper);
   color: var(--ink);
-  font-family: 'Source Serif 4', Georgia, serif;
+  font-family: 'Source Serif 4', 'Source Serif 4 Fallback', Georgia, serif;
   font-weight: 400;
   line-height: 1.75;
   -webkit-font-smoothing: antialiased;
@@ -456,7 +462,7 @@ body {
   font-size: 13px;
   color: #ffffff;
   line-height: 1.4;
-  font-family: 'Source Serif 4', serif;
+  font-family: 'Source Serif 4', 'Source Serif 4 Fallback', serif;
   margin-bottom: 0;
 }
 
@@ -868,7 +874,7 @@ body {
   display: inline-flex;
   align-items: flex-start;
   gap: 9px;
-  font-family: 'Source Serif 4', Georgia, serif;
+  font-family: 'Source Serif 4', 'Source Serif 4 Fallback', Georgia, serif;
   font-style: italic;
   font-size: 13px;
   line-height: 1.45;
@@ -1653,7 +1659,7 @@ body {
   flex: 1 1 240px;
   min-width: 0;
   padding: 13px 14px;
-  font-family: 'Source Serif 4', Georgia, serif;
+  font-family: 'Source Serif 4', 'Source Serif 4 Fallback', Georgia, serif;
   font-size: 16px;
   color: var(--ink);
   background: var(--paper);
@@ -1762,7 +1768,7 @@ body {
 .faq-item[open] .faq-question { color: var(--fire); }
 
 .faq-answer {
-  font-family: 'Source Serif 4', Georgia, serif;
+  font-family: 'Source Serif 4', 'Source Serif 4 Fallback', Georgia, serif;
   font-size: 17px;
   line-height: 1.75;
   color: var(--ink);
@@ -1806,7 +1812,7 @@ body {
 }
 
 .related-link-summary {
-  font-family: 'Source Serif 4', Georgia, serif;
+  font-family: 'Source Serif 4', 'Source Serif 4 Fallback', Georgia, serif;
   font-size: 15px;
   color: var(--ash);
   margin-top: 4px;
@@ -2167,7 +2173,7 @@ body {
 }
 .post-byline {
   color: var(--smoke);
-  font-family: 'Source Serif 4', Georgia, serif;
+  font-family: 'Source Serif 4', 'Source Serif 4 Fallback', Georgia, serif;
   font-style: italic;
   font-size: 14px;
   letter-spacing: 0;
@@ -2549,7 +2555,7 @@ body {
   gap: 5px;
 }
 .psf-watch-headline {
-  font-family: 'Source Serif 4', serif;
+  font-family: 'Source Serif 4', 'Source Serif 4 Fallback', serif;
   font-weight: 600;
   font-size: clamp(16px, 1.9vw, 19px);
   line-height: 1.35;
@@ -2623,7 +2629,7 @@ body {
   gap: 6px;
 }
 .psf-numbers-label {
-  font-family: 'Source Serif 4', serif;
+  font-family: 'Source Serif 4', 'Source Serif 4 Fallback', serif;
   font-size: clamp(15px, 1.8vw, 17px);
   line-height: 1.45;
   color: var(--smoke);
