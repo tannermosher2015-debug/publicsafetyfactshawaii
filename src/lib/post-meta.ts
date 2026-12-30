@@ -73,7 +73,7 @@ export const POST_META: Record<string, PostMeta> = {
   cost_of_living_gap_hawaii_firefighter_pay: {
     topic: 'Cost of Living',
     stat: '~4.4×',
-    statLabel: "a post-probation Firefighter I's salary: the income needed to qualify for a loan (principal and interest only) on Maui's median single-family home",
+    statLabel: "a first-step Firefighter I's salary: the income needed to qualify for a loan (principal and interest only) on Maui's median single-family home",
     photo: 'cost-of-living.jpg',
     alt: 'Two firefighters in training walk a charged hose line with a nozzle',
   },

@@ -4,7 +4,7 @@ updated: "2026-12-29"
 title: "The Cost-of-Living Gap: What a Firefighter's Paycheck Actually Buys in Hawaii"
 slug: "cost_of_living_gap_hawaii_firefighter_pay"
 seoTitle: "Hawaii Firefighter Salary vs. the Cost of Living"
-metaDescription: "A Maui firefighter earns about $73,000 after probation; the median Maui home sold for $1.2M. What firefighter pay buys against Hawaii's cost of living."
+metaDescription: "A Maui Firefighter I starts at about $73,000; the median Maui home sold for $1.2M. What firefighter pay buys against Hawaii's cost of living."
 summary: "Hawaii is one of the most expensive places in the country to live, and firefighter wages have not kept pace with it. Here is what the numbers look like against housing and the state's own income guidelines, in plain dollars."
 categories:
   - Cost of Living
@@ -18,7 +18,7 @@ masthead: "Community Education · State of Hawaii · June 2026 · Public Safety 
 
 <div class="data-callout">
   <div class="callout-label">Correction, September 10, 2026: the wage comparison and starting pay</div>
-  <p>An earlier version of this article said a starting firefighter's wage grew about 23.3 percent from 2015 to 2025 while Hawaii prices rose about 35.3 percent, called the 12-point difference purchasing power lost, and put the 2025 shortfall at about $6,442 a year. That comparison was wrong. It set two different pay ranges against each other. Its 2015 figure, $53,364, does not appear on the state's July 1, 2015 firefighter salary schedule; the closest entry is $53,352, the first step of range SR-17, while that schedule's recruit rate was $49,320. Its 2025 figure, $65,780, matches the recruit rate, range SR-15, which the July 1, 2025 schedule lists at $65,784. Measured within the same range, the schedules show wages up about 33 percent over those ten years (SR-15: $49,320 to $65,784; SR-17, first step: $53,352 to $71,136), so the 12-point gap largely disappears. A gap between two growth rates is also not the same thing as the share of buying power lost. We have replaced the section headed "The Slow Erosion" with a comparison that holds one pay range constant and uses the federal price index for urban Hawaii, and we have corrected the summary at the end of the article to match. The earlier version also paired a 2024 Firefighter I figure (about $69,000) with a 2025 recruit figure. We have updated both to the state schedule in effect since July 1, 2026: <strong>$67,752</strong> for a recruit and <strong>$73,272</strong> for a Firefighter I after probation. At those figures, qualifying for Maui's median home took about four and a half times a Firefighter I's salary, not five (the November 12 update below restates this as about 4.4 times).</p>
+  <p>An earlier version of this article said a starting firefighter's wage grew about 23.3 percent from 2015 to 2025 while Hawaii prices rose about 35.3 percent, called the 12-point difference purchasing power lost, and put the 2025 shortfall at about $6,442 a year. That comparison was wrong. It set two different pay ranges against each other. Its 2015 figure, $53,364, does not appear on the state's July 1, 2015 firefighter salary schedule; the closest entry is $53,352, the first step of range SR-17, while that schedule's recruit rate was $49,320. Its 2025 figure, $65,780, matches the recruit rate, range SR-15, which the July 1, 2025 schedule lists at $65,784. Measured within the same range, the schedules show wages up about 33 percent over those ten years (SR-15: $49,320 to $65,784; SR-17, first step: $53,352 to $71,136), so the 12-point gap largely disappears. A gap between two growth rates is also not the same thing as the share of buying power lost. We have replaced the section headed "The Slow Erosion" with a comparison that holds one pay range constant and uses the federal price index for urban Hawaii, and we have corrected the summary at the end of the article to match. The earlier version also paired a 2024 Firefighter I figure (about $69,000) with a 2025 recruit figure. We have updated both to the state schedule in effect since July 1, 2026: <strong>$67,752</strong> for a recruit and <strong>$73,272</strong> for a Firefighter I at the first step. At those figures, qualifying for Maui's median home took about four and a half times a Firefighter I's salary, not five (the November 12 update below restates this as about 4.4 times).</p>
 </div>
 
 <div class="data-callout">
@@ -39,7 +39,7 @@ masthead: "Community Education · State of Hawaii · June 2026 · Public Safety 
 
 <h2 class="section-head">How Much Do Firefighters Make in Hawaii?</h2>
 
-<p>A firefighter in Hawaii earns a base salary of <strong>$73,272</strong> a year after probation, or $6,106 a month. A recruit in training earns <strong>$67,752</strong>. The top base salary for a Fire Fighter I is <strong>$104,316</strong>, a step the last published contract sets at 28 years of service. One state pay table covers the county fire departments and the state's airport firefighters, so the base salary is the same on Maui, Oahu, Kauai and Hawaii Island.</p>
+<p>A Fire Fighter I in Hawaii starts at a base salary of <strong>$73,272</strong> a year, or $6,106 a month. A recruit in training earns <strong>$67,752</strong>. The top base salary for a Fire Fighter I is <strong>$104,316</strong>, a step the last published contract sets at 28 years of service. One state pay table covers the county fire departments and the state's airport firefighters, so the base salary is the same on Maui, Oahu, Kauai and Hawaii Island.</p>
 
 <div class="table-wrap table-fit">
   <div class="table-label">Hawaii Firefighter Base Salary by Rank, Effective July 1, 2026</div>
@@ -101,7 +101,7 @@ masthead: "Community Education · State of Hawaii · June 2026 · Public Safety 
   <p>Statewide typical home (about $829,000) at 6.38%: roughly <strong>$222,000</strong> in gross annual income to qualify.<br><br>Maui median single-family home ($1,200,000) at 6.38%: roughly <strong>$321,000</strong> in gross annual income to qualify.<br><br><em>Assumptions: the full price is financed on a 30-year fixed loan, and only principal and interest count toward the 28% ratio (no down payment, property tax or insurance), so a real lender's figure would be higher. Sources: Zillow Home Value Index, Hawaii, March 2026 (all homes, mid-price tier); Realtors Association of Maui, March 2026 market statistics (single-family median sales price); Freddie Mac Primary Mortgage Market Survey, 30-year fixed average of 6.38% for March 26, 2026 (weekly readings ran from 6.23% to 6.46% in April 2026).</em></p>
 </div>
 
-<p>A Firefighter I on Maui earns <strong>$73,272</strong> a year after probation, and a recruit starts at <strong>$67,752</strong>, on the state schedule in effect since July 1, 2026. Set that against the numbers above. Qualifying for the statewide typical home takes about three times a Firefighter I's salary. Qualifying for Maui's median single-family home takes roughly <strong>4.4 times</strong> it, and about 4.7 times a recruit's. Even with overtime stacked on top, the Maui median is a long way beyond a single Firefighter I's income at the current price.</p>
+<p>A Firefighter I on Maui earns <strong>$73,272</strong> a year at the first step, and a recruit starts at <strong>$67,752</strong>, on the state schedule in effect since July 1, 2026. Set that against the numbers above. Qualifying for the statewide typical home takes about three times a Firefighter I's salary. Qualifying for Maui's median single-family home takes roughly <strong>4.4 times</strong> it, and about 4.7 times a recruit's. Even with overtime stacked on top, the Maui median is a long way beyond a single Firefighter I's income at the current price.</p>
 
 <div class="stat-row">
   <div class="stat-box">
@@ -110,11 +110,11 @@ masthead: "Community Education · State of Hawaii · June 2026 · Public Safety 
   </div>
   <div class="stat-box featured">
     <div class="stat-num">~4.4×</div>
-    <div class="stat-label">a post-probation Firefighter I's<br>salary needed to qualify for it</div>
+    <div class="stat-label">a first-step Firefighter I's<br>salary needed to qualify for it</div>
   </div>
   <div class="stat-box">
     <div class="stat-num">$73k</div>
-    <div class="stat-label">a post-probation Firefighter I's<br>approximate annual base pay</div>
+    <div class="stat-label">a first-step Firefighter I's<br>approximate annual base pay</div>
   </div>
 </div>
 
@@ -126,10 +126,10 @@ masthead: "Community Education · State of Hawaii · June 2026 · Public Safety 
 
 <div class="data-callout">
   <div class="callout-label">Maui County Income Guidelines · HHFDC 2026 (one-person household)</div>
-  <p>A single person at 60% of median: <strong>$62,160</strong>.<br>A single person at 70% of median: <strong>$72,520</strong>.<br>Recruit starting pay: <strong>$67,752</strong> ($4,768 below the 70% line).<br>Firefighter I pay (post-probation): <strong>$73,272</strong> ($752 above the 70% line).<br><br><em>Hawaii Housing Finance and Development Corporation, Maui County Affordable Sales Price Guidelines 2026 (one-person income levels); DHRD Bargaining Unit 11 salary schedule effective July 1, 2026.</em></p>
+  <p>A single person at 60% of median: <strong>$62,160</strong>.<br>A single person at 70% of median: <strong>$72,520</strong>.<br>Recruit starting pay: <strong>$67,752</strong> ($4,768 below the 70% line).<br>Firefighter I pay (first step): <strong>$73,272</strong> ($752 above the 70% line).<br><br><em>Hawaii Housing Finance and Development Corporation, Maui County Affordable Sales Price Guidelines 2026 (one-person income levels); DHRD Bargaining Unit 11 salary schedule effective July 1, 2026.</em></p>
 </div>
 
-<p>A person who runs into burning buildings for a living starts a career earning between the state's 60 and 70 percent income lines, and clears the 70 percent line by less than $1,000 after probation. That is not a rhetorical flourish. It is the state's own income schedule set next to the state's own wage schedule.</p>
+<p>A person who runs into burning buildings for a living starts a career earning between the state's 60 and 70 percent income lines, and clears the 70 percent line by less than $1,000 at the first step of Firefighter I. That is not a rhetorical flourish. It is the state's own income schedule set next to the state's own wage schedule.</p>
 
 <div class="divider">· ◆ ·</div>
 
